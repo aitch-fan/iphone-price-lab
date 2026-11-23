@@ -40,6 +40,8 @@ button,input,select{font:inherit;color:inherit}
 .hero h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;letter-spacing:-.035em;margin:16px 0 12px;font-weight:800}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{color:var(--ink-2);font-size:17px;max-width:640px;margin:0}
+.notice{display:flex;gap:10px;align-items:flex-start;max-width:640px;margin:18px 0 0;padding:12px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);color:var(--ink-2);font-size:13.5px;line-height:1.55}
+.notice svg{flex:0 0 auto;margin-top:2px;color:var(--good)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
 @media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
