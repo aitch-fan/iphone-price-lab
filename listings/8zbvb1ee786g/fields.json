@@ -1,0 +1,100 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 850000,
+  "capacity": 256,
+  "battery": 95,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": 1,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "850000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256g"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 95%"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 화이트 256g 애플케어 27년6월까지"
+  },
+  "applecare": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "아이폰 16 화이트 256g 애플케어 27년6월까지\n보시는 그대로입니다.\n케이블 구성품도 있습니다.\n상태 좋습니다.\n배터리 효율 95%",
+   "note": "게시글 당시 AppleCare 보증 언급. 연도·일자 미명시 부분은 추정하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "게시글 당시 AppleCare 보증 언급. 연도·일자 미명시 부분은 추정하지 않음"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "8zbvb1ee786g",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

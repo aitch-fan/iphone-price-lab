@@ -1,0 +1,75 @@
+{
+ "title": "애플 아이폰 15 프로 화이트 256GB",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "화이트 색상의 아이폰 15 프로 모델입니다 \n\n저장공간은 256GB 배터리 성능은 현재 91 입니다\n\n하자는 생활기스 제외 없습니다 \n\n유심칩만 꽂으면 바로 사용가능한 상태구\n지문방지 사생활 보호 필름을 붙혀놨습니다\n\n아주 깔끔하게 사용했습니다 연락주세요!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-19T12:21:44.976+09:00",
+ "boosted_at": "2026-11-19T12:21:44.974+09:00",
+ "favorite_count": 6,
+ "chat_count": 2,
+ "view_count": 31,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1795058367586e1f1cdad0fc0dc541d71cac7f07908a0f26f38603727b55f84acbedbb2f3c80e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1795058367588564a0fef17a8a9f4cbf63a2a740b24a98abfaf71fcaf5deebc53dd81dedeb1e30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179505836759008703dd544b7b39a90aca057f9cb04d52b4da12e6d852e59d53b06e8b5e5b1de0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1795058367586e1f1cdad0fc0dc541d71cac7f07908a0f26f38603727b55f84acbedbb2f3c80e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1295121171\\images\\01.webp",
+   "sha256": "956a6675469b862c8a7dab5b8e62afe8df4df8759d24602561f50f54325ab85b",
+   "size_bytes": 35240,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1795058367588564a0fef17a8a9f4cbf63a2a740b24a98abfaf71fcaf5deebc53dd81dedeb1e30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1295121171\\images\\02.webp",
+   "sha256": "6755643379d4f1476e923a4d47722ce1c3c1a2521cdbcc420086b7c3876de470",
+   "size_bytes": 135360,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179505836759008703dd544b7b39a90aca057f9cb04d52b4da12e6d852e59d53b06e8b5e5b1de0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1295121171\\images\\03.webp",
+   "sha256": "3f191c18cfade483925cc1f3359d6dde4e1e1671bfdb7f410a53656dcf8f0345",
+   "size_bytes": 67890,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/jb9cfv9qtgwq/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "jb9cfv9qtgwq",
+ "article_id": "jb9cfv9qtgwq",
+ "source_url": "https://www.daangn.com/kr/buy-sell/jb9cfv9qtgwq/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/jb9cfv9qtgwq/",
+ "legacy_article_id": "1295121171",
+ "input_locations": [
+  "user_message_url 4"
+ ],
+ "collected_at": "2026-11-19T17:02:07+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:02:07+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%ED%99%94%EC%9D%B4%ED%8A%B8-256gb-jb9cfv9qtgwq/",
+  "dbId": "1295121171"
+ },
+ "photo_download_errors": []
+}

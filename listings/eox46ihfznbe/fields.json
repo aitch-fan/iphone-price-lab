@@ -1,0 +1,97 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 530000,
+  "capacity": 128,
+  "battery": 86,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 924,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "530000.0"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 86%"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 블랙 126GB 중고 팝니다; 아이폰 16 128GB 블랙 팝니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "capacity": {
+   "source": "manual_text",
+   "quote": "제목 126GB와 본문 아이폰 16 128GB. 제목의 오타를 기록하고, 깨진 것은 필름",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1293915867\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "front_damage": {
+   "source": "manual_text",
+   "quote": "제목 126GB와 본문 아이폰 16 128GB. 제목의 오타를 기록하고, 깨진 것은 필름",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1293915867\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "설정 사진 86%, 사이클 924회",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1293915867\\raw.json",
+   "photo_index": 7,
+   "photo_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1293915867\\images\\07.webp",
+   "photo_sha256": "adde640aa77759448dca3f8463c615d9f8a832a55b77477a4d8ac07bfa1d4c9c"
+  }
+ },
+ "review_reasons": [
+  "용량 충돌/허용 용량 외 값",
+  "capacity: 미확인",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

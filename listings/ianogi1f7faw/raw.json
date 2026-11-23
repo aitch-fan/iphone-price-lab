@@ -1,0 +1,63 @@
+{
+ "title": "아이폰15프로 256G 실버",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15프로 256G 실버 색상입니다\n사자마자 케이스껴서 기스없고, 수리나 교체 이력도 없습니다.\n배터리기능 80프로 입니다\n기변으로 판매합니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-01T13:13:22.229+09:00",
+ "boosted_at": "2026-11-08T12:49:51.868+09:00",
+ "favorite_count": 5,
+ "chat_count": 5,
+ "view_count": 129,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17935062899774ba3893eb283400d8a1eae939d0380de933120819ce51040721d19a8d105fa360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17935062899837a7e973dde532678b1085bf2fad9599bd06a5d53ea51430b1723437ac2e369c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17935062899774ba3893eb283400d8a1eae939d0380de933120819ce51040721d19a8d105fa360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1283151045\\images\\01.webp",
+   "sha256": "c4f98873c334bc1928c7904be7c53fde7dff66675c3e3a68fb66e06ea0af7f27",
+   "size_bytes": 171058,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17935062899837a7e973dde532678b1085bf2fad9599bd06a5d53ea51430b1723437ac2e369c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1283151045\\images\\02.webp",
+   "sha256": "e1c94a4307b385a25d23ea37c7764043339d9e2505da458f0bc61e73c00aa5bf",
+   "size_bytes": 119278,
+   "width": 1206,
+   "height": 904
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/ianogi1f7faw/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "ianogi1f7faw",
+ "article_id": "ianogi1f7faw",
+ "source_url": "https://www.daangn.com/kr/buy-sell/ianogi1f7faw/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/ianogi1f7faw/",
+ "legacy_article_id": "1283151045",
+ "input_locations": [
+  "추가_첨부텍스트:line 218"
+ ],
+ "collected_at": "2026-11-19T17:06:48+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:06:48+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015%ED%94%84%EB%A1%9C-256g-%EC%8B%A4%EB%B2%84-ianogi1f7faw/",
+  "dbId": "1283151045"
+ },
+ "photo_download_errors": []
+}

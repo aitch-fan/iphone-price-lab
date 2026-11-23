@@ -1,0 +1,87 @@
+{
+ "title": "애플 아이폰 16 핑크 128기가",
+ "price_text": "510000.0",
+ "price_source": "public_html:product.price",
+ "description": "애플 아이폰 16 핑크 컬러 모델이에요.\n배터리 성능 상태 최대치 90프로이며 제조일은 2024년 7월이에요. 이년 좀 안 되게 썼어요. \n\n박스 있고 충전선은 없어요. 새 거 사자마자 뒷판을 깨먹어서 사진 참고하세요. 케이스 하면 안 보여 문제는 없었으며 원하시면 상태 좋은 캐이스티파이도 드릴게요. 목동14단지 오셔서 직거래하시면 됩니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-21T14:36:34.903+09:00",
+ "boosted_at": "2026-11-06T16:19:41.858+09:00",
+ "favorite_count": 11,
+ "chat_count": 8,
+ "view_count": 269,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792560723564d30b60df00e1f08b3313152ad1809183976e2321d2712726f165c06b6b2f20f80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792560723569e6acbaff03ce0f74b9ec0bb7f819c1fd2d6222edd598651e1c6807b9260ccbf30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179256072357373e16b0ed73f7f05bd9469481261b731111db4330a4248fc48c1fc5938b116f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792560723577350ce9a5a6d1d9f33d27307d3bc8652c66bada700b60ee0cfb021ecd1fe1daaf0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792560723564d30b60df00e1f08b3313152ad1809183976e2321d2712726f165c06b6b2f20f80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1274636092\\images\\01.webp",
+   "sha256": "69935d5c2fc901176dde444645e010bd75cd214e07f6a72f1faa38d03176b6d1",
+   "size_bytes": 111658,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792560723569e6acbaff03ce0f74b9ec0bb7f819c1fd2d6222edd598651e1c6807b9260ccbf30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1274636092\\images\\02.webp",
+   "sha256": "2387aa7cbb5732e403ee21c28a112fd4c07778c6ebaa82bda8020e8c8324e4ac",
+   "size_bytes": 275966,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179256072357373e16b0ed73f7f05bd9469481261b731111db4330a4248fc48c1fc5938b116f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1274636092\\images\\03.webp",
+   "sha256": "e79c3b5befa5b99425754e1c183aab0c5cfb2d7375d5b5f2263281742bf612a3",
+   "size_bytes": 148372,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792560723577350ce9a5a6d1d9f33d27307d3bc8652c66bada700b60ee0cfb021ecd1fe1daaf0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1274636092\\images\\04.webp",
+   "sha256": "de613ae1e14e484929c264e6ceb2e0aa0d91dc2a8be883afd829e1ffb7a2d1cf",
+   "size_bytes": 123398,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/u9igx5j76jq2/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "u9igx5j76jq2",
+ "article_id": "u9igx5j76jq2",
+ "source_url": "https://www.daangn.com/kr/buy-sell/u9igx5j76jq2/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/u9igx5j76jq2/",
+ "legacy_article_id": "1274636092",
+ "input_locations": [
+  "추가_첨부텍스트:line 284"
+ ],
+ "collected_at": "2026-11-19T17:07:08+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:07:08+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%95%91%ED%81%AC-128%EA%B8%B0%EA%B0%80-u9igx5j76jq2/",
+  "dbId": "1274636092"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,115 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 450000,
+  "capacity": 256,
+  "battery": null,
+  "front_damage": 2,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 1,
+  "note": "",
+  "battery_cycles": null,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": 1,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "display",
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "450000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "사제로 액정교체해서 싸게 판매합니다"
+  },
+  "front_damage": {
+   "source": "title; 사진 2",
+   "quote": "제목 액정 멍. 사진 2에 화면 상단 우측 검은 번짐이 보임"
+  },
+  "box": {
+   "source": "description; 사진 1",
+   "quote": "구성품은 사진과 같이 모두 포함. 사진 1에 기기와 박스가 보임"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "사제로 액정교체해서 싸게 판매합니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 256GB 블랙( 액정 멍); 새 상품과 같은 아이폰 16 프로 256GB 블랙입니다; 깔끔한 블랙 색상으로 어떤 스타일에도 잘 어울려요"
+  },
+  "functional_defect": {
+   "source": "title:Codex_reaudit_20261011",
+   "quote": "액정 멍"
+  },
+  "defect_types": {
+   "source": "title:Codex_reaudit_20261011",
+   "quote": "액정 멍"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "사제 수리 언급으로 부품 진품 여부까지 단정하지 않음",
+  "전면 터치 기능과 후면·테두리 상태 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+review+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "a2uw8somston",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

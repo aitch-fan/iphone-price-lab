@@ -1,0 +1,122 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 510000,
+  "capacity": 256,
+  "battery": 83,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "풀박스",
+  "battery_cycles": 913,
+  "color": "black",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "510000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "photo:2; Codex visual review 2026-11-02",
+   "quote": "성능 최대치 83%",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1253666361\\images\\02.webp",
+   "sha256": "68bb8caf696ec8c780e9536b6f953bb7af9d71101679598346b64ab03d2f952c",
+   "note": "Stored seller photo, not a physical-device inspection"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰 15 블랙 256GB 풀박스; 박스 구성품 그대로 가지고 있어요"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 블랙 256GB 풀박스; 아이폰 15 256GB 블랙 모델이에요"
+  },
+  "third_party_repair": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "공식 센터 및 사설 업체 등 수리이력 전혀 없습니다.",
+   "note": "전체 수리·교체 이력 없음이라는 판매자 진술"
+  },
+  "battery_replaced": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "공식 센터 및 사설 업체 등 수리이력 전혀 없습니다.",
+   "note": "전체 수리·교체 이력 없음이라는 판매자 진술"
+  },
+  "display_replaced": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "공식 센터 및 사설 업체 등 수리이력 전혀 없습니다.",
+   "note": "전체 수리·교체 이력 없음이라는 판매자 진술"
+  },
+  "camera_replaced": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "공식 센터 및 사설 업체 등 수리이력 전혀 없습니다.",
+   "note": "전체 수리·교체 이력 없음이라는 판매자 진술"
+  },
+  "film_included": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "보호필름 새거 2장도 같이 드립니다.",
+   "note": "원문 대조 보완"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "battery_cycles": {
+   "source": "photo:2; Codex visual review 2026-11-02",
+   "quote": "사이클 수 913",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1253666361\\images\\02.webp",
+   "sha256": "68bb8caf696ec8c780e9536b6f953bb7af9d71101679598346b64ab03d2f952c",
+   "note": "Stored seller photo, not a physical-device inspection"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [
+   2
+  ],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

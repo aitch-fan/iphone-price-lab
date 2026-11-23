@@ -1,0 +1,126 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 250000,
+  "capacity": 128,
+  "battery": 85,
+  "front_damage": null,
+  "back_damage": 2,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 985,
+  "color": null,
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "reboot",
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "250000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "back_damage": {
+   "source": "manual_text_review_20261107",
+   "quote": "후면 깨져있고",
+   "note": ""
+  },
+  "functional_defect": {
+   "source": "manual_text_review_20261107",
+   "quote": "5분 ~ 10분에 한번정도씩 재부팅",
+   "note": ""
+  },
+  "defect_types": {
+   "source": "manual_text_review_20261107",
+   "quote": "5분 ~ 10분에 한번정도씩 재부팅",
+   "note": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "battery": {
+   "source": "manual_photo_second_pass_20261108",
+   "photo_index": 3,
+   "photo_path": "final_project\\02_intake\\post_exam_received_20261107\\pages\\1258809529\\images\\03.webp",
+   "sha256": "e38b022d4510b50502909085a73e9373b0728b358fd1c2543036c9c939f1bd05",
+   "quote": "성능 최대치 85%",
+   "note": "해당 게시글 자체 사진에서 판독. 충전 잔량과 구분. 사진 촬영일/관측일의 실측 일치는 별도 확인되지 않음."
+  },
+  "battery_cycles": {
+   "source": "manual_photo_second_pass_20261108",
+   "photo_index": 3,
+   "photo_path": "final_project\\02_intake\\post_exam_received_20261107\\pages\\1258809529\\images\\03.webp",
+   "sha256": "e38b022d4510b50502909085a73e9373b0728b358fd1c2543036c9c939f1bd05",
+   "quote": "사이클 수 985",
+   "note": "해당 사진의 표시값만 기록. 가려진 값은 채우지 않음."
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "수리이력 생성은 있으나 부위/사설 여부는 미확인. 고장폰도 하자 표기해 유지하며 정상 매물로 바꾸지 않음.",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "battery: 미확인",
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ],
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "battery: 미확인",
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ]
+ }
+}

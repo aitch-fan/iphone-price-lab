@@ -1,0 +1,76 @@
+{
+ "title": "아이폰15 256GB 블랙",
+ "price_text": "510000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 256기가 블랙 색상입니다\n눈에 띄는 기스는 없습니다.\n수리 받은 적 없습니다\n\n성능 78%, 사이클 수 947회\n제조 23년9월, 첫 사용 23년11월\n거래는 등촌역 5번출구에서 가능합니다\n별도의 박스나 구성품은 없습니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-26T16:04:34.994+09:00",
+ "boosted_at": "2026-10-26T16:04:34.992+09:00",
+ "favorite_count": 2,
+ "chat_count": 1,
+ "view_count": 69,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179299764025533d25a34f1d7523a006d71bfc293d2fa14a88353e49fc6b43af2f9d42df1cf690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792997640259ba5ec8560b02ee3fc07d9a546031d4ba08a63b423ec4b0992a88b74a04b746bf0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792997653264e5ecd95b5a1cde0a18294e2c69850b649f3d1b4a2d13271c6a50b15c01489a570.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179299764025533d25a34f1d7523a006d71bfc293d2fa14a88353e49fc6b43af2f9d42df1cf690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1278620429\\images\\01.webp",
+   "sha256": "f9556ef6df5824f0c2b86fd3c7a33352b1e71c632316025a32f11dd217d2689d",
+   "size_bytes": 151666,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792997640259ba5ec8560b02ee3fc07d9a546031d4ba08a63b423ec4b0992a88b74a04b746bf0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1278620429\\images\\02.webp",
+   "sha256": "9febbe3caa1e680e65fa136f61d5a86449e6a655ac79701b3ead0427961a4f7d",
+   "size_bytes": 292396,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792997653264e5ecd95b5a1cde0a18294e2c69850b649f3d1b4a2d13271c6a50b15c01489a570.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1278620429\\images\\03.webp",
+   "sha256": "b68ff24fcaa75450d39cc3467fe07e1fe1a41fad9ee096813837f369abd1e181",
+   "size_bytes": 100674,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/efv2vbqsma4f/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "efv2vbqsma4f",
+ "article_id": "efv2vbqsma4f",
+ "source_url": "https://www.daangn.com/kr/buy-sell/efv2vbqsma4f/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/efv2vbqsma4f/",
+ "legacy_article_id": "1278620429",
+ "input_locations": [
+  "line 642"
+ ],
+ "collected_at": "2026-11-07T23:42:50+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:50+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-256gb-%EB%B8%94%EB%9E%99-efv2vbqsma4f/",
+  "dbId": "1278620429",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-256gb-%EB%B8%94%EB%9E%99-efv2vbqsma4f/"
+ },
+ "photo_download_errors": []
+}

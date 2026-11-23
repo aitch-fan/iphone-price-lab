@@ -1,0 +1,79 @@
+{
+ "title": "아이폰 16 프로 128 데저트 티타늄",
+ "price_text": "830000.0",
+ "price_source": "public_html:product.price",
+ "description": "액정 파손이나 기스 없습니다 \n수리 내역 없습니다\n배터리 효율 88%\n자급제이고 정상 작동,기능 이상 없습니다\n\n연락 주세요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-20T02:39:48.136+09:00",
+ "boosted_at": "2026-10-04T10:50:13.037+09:00",
+ "favorite_count": 9,
+ "chat_count": 3,
+ "view_count": 189,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789839505951929e2c3dbe5574b6eb3d7797ed419ecf531e2dd0292c1cfd8f75ca7ab27dbc0d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789905544120dc22de53fdc7be48653ac6d4a30ab9c1c42f5faf5691c0eacd89b5f8c297cf500.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789839505951929e2c3dbe5574b6eb3d7797ed419ecf531e2dd0292c1cfd8f75ca7ab27dbc0d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/afhh4pamj4yu/images/01.webp",
+   "sha256": "c144c56fb9ff4e6f70b8b0874eb522bdc20252c710595609bb0978ebb9120cf5",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 72962,
+   "size_bytes": 72962
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789905544120dc22de53fdc7be48653ac6d4a30ab9c1c42f5faf5691c0eacd89b5f8c297cf500.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/afhh4pamj4yu/images/02.webp",
+   "sha256": "64244ead73ff1590c30937703e4d2b535dabfa8bef35aa32853134b2db3faeff",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 112830,
+   "size_bytes": 112830
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/afhh4pamj4yu/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "afhh4pamj4yu",
+ "article_id": "afhh4pamj4yu",
+ "source_url": "https://www.daangn.com/kr/buy-sell/afhh4pamj4yu/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/afhh4pamj4yu/",
+ "legacy_article_id": "1250911072",
+ "collected_at": "2026-10-09T17:38:25+09:00",
+ "http_status": 200,
+ "input_sources": [
+  {
+   "file": "붙여넣은 텍스트.txt",
+   "location": "line 310"
+  }
+ ],
+ "input_locations": [
+  "추가URL_20261009!line310"
+ ],
+ "collection_batch": "20261009_additional",
+ "text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "text_review_method": "Codex full body review; automated draft followed by source corrections",
+ "photo_overview_indices": [
+  1,
+  2
+ ],
+ "photo_overview_method": "All new photographs inspected as contact sheets; no normal-condition guarantee",
+ "photo_reviewed_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

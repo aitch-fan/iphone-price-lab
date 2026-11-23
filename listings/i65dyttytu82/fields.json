@@ -1,0 +1,124 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 680000,
+  "capacity": 256,
+  "battery": 82,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 927,
+  "color": null,
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": 1,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "Chrome rendered product h3 + product JSON-LD",
+   "quote": "680000"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "manual_photo",
+   "quote": "설정 화면 성능 최대치 82%와 사이클 927회",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\raw.json",
+   "photo_index": 5,
+   "photo_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\images\\05.webp",
+   "photo_sha256": "e2c634e7402761518c1469158718544e9fef324809f8a5958b2c0fe0bf0ae38c"
+  },
+  "front_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "외관 스크레치 없고 수리 이력 또한 없습니다"
+  },
+  "back_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "외관 스크레치 없고 수리 이력 또한 없습니다"
+  },
+  "side_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "외관 스크레치 없고 수리 이력 또한 없습니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "수리 이력 없음. 자세히 적은 케이스·강화유리 포함.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "수리 이력 없음. 자세히 적은 케이스·강화유리 포함.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "case_included": {
+   "source": "manual_text",
+   "quote": "수리 이력 없음. 자세히 적은 케이스·강화유리 포함.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "film_included": {
+   "source": "manual_text",
+   "quote": "수리 이력 없음. 자세히 적은 케이스·강화유리 포함.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "설정 화면 성능 최대치 82%와 사이클 927회",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\raw.json",
+   "photo_index": 5,
+   "photo_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\i65dyttytu82\\images\\05.webp",
+   "photo_sha256": "e2c634e7402761518c1469158718544e9fef324809f8a5958b2c0fe0bf0ae38c"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인",
+  "color: 제목/본문 기기 색상 충돌"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

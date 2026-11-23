@@ -1,0 +1,100 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 390000,
+  "capacity": 128,
+  "battery": 87,
+  "front_damage": 0,
+  "back_damage": 2,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "blue",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "390000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 87퍼센트"
+  },
+  "front_damage": {
+   "source": "description:Codex_text_review",
+   "quote": "화면 전면은 기스나 흠집은 없으며"
+  },
+  "back_damage": {
+   "source": "description",
+   "quote": "뒷판 파손+카메라 부분 찍힘 있어 저렴하게 판매합니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 블루 128GB 배터리 87%"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "preserved_prior_reviews+Codex_text_correction_20261009",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "6hy9oyyzwfrc",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

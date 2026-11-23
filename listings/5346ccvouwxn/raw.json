@@ -1,0 +1,85 @@
+{
+ "title": "아이폰16화이트 풀박스 팝니다",
+ "price_text": "550000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰16화이트 풀박스 팝니다\n128기가 \n은평구 신사동 거래합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 은평구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-10T20:20:50.100+09:00",
+ "boosted_at": "2026-08-10T20:20:50.093+09:00",
+ "favorite_count": 0,
+ "chat_count": 1,
+ "view_count": 19,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/17863607734437fd37808286deeed8011969add3dc23e03f3be86812f47d403887a9e4b8a20120.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1786360773449e1e4b146522f8c58dcf1e8a602e8c153e57ba5bb6222c1d07fcd270c31b8c3e50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1786360773455a9557a49e8f6f844ded72cc6e0180a49a0ace3d58a9d2d9e5deee8adc98694440.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/17863607734437fd37808286deeed8011969add3dc23e03f3be86812f47d403887a9e4b8a20120.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1223818999\\images\\01.webp",
+   "sha256": "279088faf8a65febd6e16dca1e836afd4d64691a52ecf43027af6ed614634a6b",
+   "size_bytes": 47816,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1786360773449e1e4b146522f8c58dcf1e8a602e8c153e57ba5bb6222c1d07fcd270c31b8c3e50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1223818999\\images\\02.webp",
+   "sha256": "e995cbfe06647dacf63a560428febdc8aaa967323b93ca8fb3ead5adf1b2fd9a",
+   "size_bytes": 101902,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1786360773455a9557a49e8f6f844ded72cc6e0180a49a0ace3d58a9d2d9e5deee8adc98694440.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1223818999\\images\\03.webp",
+   "sha256": "5e2dc87576eb6e59c8b7e4bb626924332b05b65d7c234d7c3f38d548579fcf3e",
+   "size_bytes": 50338,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/5346ccvouwxn/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "5346ccvouwxn",
+ "article_id": "5346ccvouwxn",
+ "source_url": "https://www.daangn.com/kr/buy-sell/5346ccvouwxn/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/5346ccvouwxn/",
+ "legacy_article_id": "1223818999",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 1,
+   "row": 16,
+   "column": 3,
+   "reported_model": "16",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1223818999?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:17:32+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:17:32+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%92%80%EB%B0%95%EC%8A%A4-%ED%8C%9D%EB%8B%88%EB%8B%A4-5346ccvouwxn/",
+  "dbId": "1223818999",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%92%80%EB%B0%95%EC%8A%A4-%ED%8C%9D%EB%8B%88%EB%8B%A4-5346ccvouwxn/"
+ },
+ "photo_download_errors": []
+}

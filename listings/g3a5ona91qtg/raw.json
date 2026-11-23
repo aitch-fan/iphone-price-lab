@@ -1,0 +1,85 @@
+{
+ "title": "아이폰 16 화이트 256GB",
+ "price_text": "630000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 화이트 256GB 모델 자급제\n배터리 성능 86% 사설 수리x\n기스없고 상태 좋습니다\n폰 바꾸면서 팔아요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 마포구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-28T00:19:57.052+09:00",
+ "boosted_at": "2026-09-29T00:20:13.464+09:00",
+ "favorite_count": 6,
+ "chat_count": 1,
+ "view_count": 58,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17905221753431d01903d0daa287fff5b5c3a98e50a4b9ab58cb6a9732a57be3736755cd788750.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790522175349880f36d191210118632009ce935664d2cb222654d576a015006d3e21c52c72990.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790522175354d5d831eacebee96f6324af2d0b187678ba52aa72d1d9af0221e30496e304fe480.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17905221753431d01903d0daa287fff5b5c3a98e50a4b9ab58cb6a9732a57be3736755cd788750.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1256156366\\images\\01.webp",
+   "sha256": "3f3ceb6ebba5c9a3ac9e2228112282169656b389952465aedc464d5242df8058",
+   "size_bytes": 182380,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790522175349880f36d191210118632009ce935664d2cb222654d576a015006d3e21c52c72990.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1256156366\\images\\02.webp",
+   "sha256": "ad4953b73276a0b2d60abbb06a449746180411f9bea39da357769245e6ff7cb5",
+   "size_bytes": 121426,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790522175354d5d831eacebee96f6324af2d0b187678ba52aa72d1d9af0221e30496e304fe480.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1256156366\\images\\03.webp",
+   "sha256": "4f67327ac7a2681b2416b6ddc5ed5b18840342ff416cfd31a75d1df70c356fd2",
+   "size_bytes": 59876,
+   "width": 1212,
+   "height": 910
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/g3a5ona91qtg/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "g3a5ona91qtg",
+ "article_id": "g3a5ona91qtg",
+ "source_url": "https://www.daangn.com/kr/buy-sell/g3a5ona91qtg/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/g3a5ona91qtg/",
+ "legacy_article_id": "1256156366",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 2,
+   "column": 3,
+   "reported_model": "16",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1256156366?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:17:56+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:17:56+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%99%94%EC%9D%B4%ED%8A%B8-256gb-g3a5ona91qtg/",
+  "dbId": "1256156366",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%99%94%EC%9D%B4%ED%8A%B8-256gb-g3a5ona91qtg/"
+ },
+ "photo_download_errors": []
+}

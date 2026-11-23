@@ -1,0 +1,146 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 550000,
+  "capacity": 128,
+  "battery": 77,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 0,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 1020,
+  "color": "natural",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "필름 3장 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "550000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 : 77%"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "필름 3장 같이"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "1020 사이클"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로 128기가 내츄럴 티타늄 판매; - 아이폰 15 프로 내츄럴 티타늄 128g"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "위쪽 표시한 부분에 기스 / 사설업체에서 교환/교체한적 없습니다 / 기기만 / 케이스와 방탄필름 3장 같이",
+   "note": "사설수리 부정을 긍정1로 추출하지 않음. 공식 수리 이력은 별도 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292629169\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "side_damage": {
+   "source": "manual_text",
+   "quote": "위쪽 표시한 부분에 기스 / 사설업체에서 교환/교체한적 없습니다 / 기기만 / 케이스와 방탄필름 3장 같이",
+   "note": "사설수리 부정을 긍정1로 추출하지 않음. 공식 수리 이력은 별도 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292629169\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "위쪽 표시한 부분에 기스 / 사설업체에서 교환/교체한적 없습니다 / 기기만 / 케이스와 방탄필름 3장 같이",
+   "note": "사설수리 부정을 긍정1로 추출하지 않음. 공식 수리 이력은 별도 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292629169\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "case_included": {
+   "source": "manual_text",
+   "quote": "위쪽 표시한 부분에 기스 / 사설업체에서 교환/교체한적 없습니다 / 기기만 / 케이스와 방탄필름 3장 같이",
+   "note": "사설수리 부정을 긍정1로 추출하지 않음. 공식 수리 이력은 별도 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292629169\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "film_included": {
+   "source": "manual_text",
+   "quote": "위쪽 표시한 부분에 기스 / 사설업체에서 교환/교체한적 없습니다 / 기기만 / 케이스와 방탄필름 3장 같이",
+   "note": "사설수리 부정을 긍정1로 추출하지 않음. 공식 수리 이력은 별도 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292629169\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "functional_defect: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

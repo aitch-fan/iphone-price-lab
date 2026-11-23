@@ -1,0 +1,104 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 649000,
+  "capacity": 256,
+  "battery": 89,
+  "front_damage": 0,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 0,
+  "third_party_repair": null,
+  "note": "구성품은 이사오면서 박스를 버리는 바람에 폰 단품이구요; 하단 스피커 오른쪽에 살짝 긁힘이 있고, 8번째 사진에 상단부분에 살짝 \n찍힘이 존재합니다.",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "649000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256g"
+  },
+  "battery": {
+   "source": "description:Codex_text_review",
+   "quote": "배터리 효율은 90프로에서 1프로 빠진 \n89프로라"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "화면은 실 기스조차 없이 깨끗하고, 배터리 효율은 90프로에서 1프로 빠진"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 256화이트 A급; 아이폰16 256g 화이트 모델입니다"
+  },
+  "box": {
+   "source": "description:Codex_text_review",
+   "quote": "구성품은 이사오면서 박스를 버리는 바람에 폰 단품이구요"
+  },
+  "side_damage": {
+   "source": "description:Codex_text_review",
+   "quote": "하단 스피커 오른쪽에 살짝 긁힘이 있고, 8번째 사진에 상단부분에 살짝 \n찍힘이 존재합니다."
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_text_review",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "; 직접 검수: 대신 케이스 안 쓴거 몇 개 더 챙겨드리겠습니다!",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "ssverh2p19ax",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 650000,
+  "capacity": 256,
+  "battery": 92,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 507,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": 2,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "650000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "photo:7; Codex visual review 2026-11-02",
+   "quote": "성능 최대치 92%",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1252686203\\images\\07.webp",
+   "sha256": "b61983f545a2669c55e4f81b0f5acf94de55c4f89ad99614a675f8d42097ee60",
+   "note": "Stored seller photo, not a physical-device inspection"
+  },
+  "front_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "기스 찍힘 전혀없음"
+  },
+  "back_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "기스 찍힘 전혀없음"
+  },
+  "side_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "기스 찍힘 전혀없음"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 화이트 256GB; 화이트 색상의 아이폰 16 256GB"
+  },
+  "other_cosmetic_damage": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "후면카메라 금간거",
+   "note": "카메라 유리 파손을 본체 뒷판 파손으로 확대하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "battery_cycles": {
+   "source": "photo:7; Codex visual review 2026-11-02",
+   "quote": "사이클 수 507",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1252686203\\images\\07.webp",
+   "sha256": "b61983f545a2669c55e4f81b0f5acf94de55c4f89ad99614a675f8d42097ee60",
+   "note": "Stored seller photo, not a physical-device inspection"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [
+   7
+  ],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

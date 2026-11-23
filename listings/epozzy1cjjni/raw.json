@@ -1,0 +1,118 @@
+{
+ "title": "아이폰 15 프로 256GB 내츄럴 티타늄",
+ "price_text": "600000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 256GB 내츄럴 티타늄 색상이에요. 사진에서 보이는 것처럼 깔끔한 상태를 유지하고 있어요.배터리는 79%입니다 \n넉넉한 저장 공간으로 사진, 동영상, 앱을 마음껏 담아보세요. 매력적인 골드 색상으로 특별함을 더해보세요.\n궁금한거 문의 주시면 자세하게 말씀드릴게용",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-06T16:22:49.034+09:00",
+ "boosted_at": "2026-10-06T16:22:49.027+09:00",
+ "favorite_count": 6,
+ "chat_count": 7,
+ "view_count": 76,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17912710012265182edd03f8bb8c6a357312aa420c5badd87e0fe102b79626af40c5d3c106b7a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791271001230c180c46aad8dae192d760258724570e908e318d65465cdd6e631130b17b0d8e70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17912710012341bc229bc6b865b50d114b85bce536c9c00d6a9ef2839eef146cc5af918d96bc80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791271001237a6fe9b5e4b4bce6ead6d84efa560b213e3060252bc63bfdab30ad165f53a17780.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17912710012404c74500203820c8bcc19d419b637c27f5009d62aa598ae420b12930485d6c7a20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17912710012265182edd03f8bb8c6a357312aa420c5badd87e0fe102b79626af40c5d3c106b7a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/epozzy1cjjni/images/01.webp",
+   "sha256": "34517a6da5ce27c64e5ef1033a8681e2b9ed5d61eeb491b6ba97a686640336a7",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 183338,
+   "size_bytes": 183338
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791271001230c180c46aad8dae192d760258724570e908e318d65465cdd6e631130b17b0d8e70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/epozzy1cjjni/images/02.webp",
+   "sha256": "4734a47bbd5a57cc80b2aa08874aaa73a7a26efdf8a42844236afd4b584646c3",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 294742,
+   "size_bytes": 294742
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17912710012341bc229bc6b865b50d114b85bce536c9c00d6a9ef2839eef146cc5af918d96bc80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/epozzy1cjjni/images/03.webp",
+   "sha256": "3e693842b4e99ce0c04d05f2f4367023a01c9e549a6edb76002d3457aa696187",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 144500,
+   "size_bytes": 144500
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791271001237a6fe9b5e4b4bce6ead6d84efa560b213e3060252bc63bfdab30ad165f53a17780.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/epozzy1cjjni/images/04.webp",
+   "sha256": "a1a852cea4f4cbd7d3aefc205f5e95eb116df2c5f35b34419005fd457cc61439",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 140840,
+   "size_bytes": 140840
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17912710012404c74500203820c8bcc19d419b637c27f5009d62aa598ae420b12930485d6c7a20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/epozzy1cjjni/images/05.webp",
+   "sha256": "c01f54a92b97c4d995253e4e63c8f72b404d34cba8c0170d4b4aff8af35cac2a",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 121454,
+   "size_bytes": 121454
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/epozzy1cjjni/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "epozzy1cjjni",
+ "article_id": "epozzy1cjjni",
+ "source_url": "https://www.daangn.com/kr/buy-sell/epozzy1cjjni/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/epozzy1cjjni/",
+ "legacy_article_id": "1262810486",
+ "collected_at": "2026-10-09T17:37:01+09:00",
+ "http_status": 200,
+ "input_sources": [
+  {
+   "file": "붙여넣은 텍스트.txt",
+   "location": "line 48"
+  }
+ ],
+ "input_locations": [
+  "추가URL_20261009!line48"
+ ],
+ "collection_batch": "20261009_additional",
+ "text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "text_review_method": "Codex full body review; automated draft followed by source corrections",
+ "photo_overview_indices": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "photo_overview_method": "All new photographs inspected as contact sheets; no normal-condition guarantee",
+ "photo_reviewed_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 5,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

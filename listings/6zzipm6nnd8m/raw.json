@@ -1,0 +1,85 @@
+{
+ "title": "아이폰 15 프로 128GB 화이트 티타늄",
+ "price_text": "410000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 128G 화이트 티티늄 모델입니다. \n\n2023년 11월 제조 상품이에요. \n\n배터리와 전면 액정 교체했습니다\n- 사설\n\n후면 유리 파손되어 가격에 반영했습니다.\n부품용으로 쓰셔도 좋고 후면 유리만 교체해서 사용하시면 현역으로도 잘 사용하실거에요!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 용산구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-03T14:56:39.964+09:00",
+ "boosted_at": "2026-10-03T14:56:39.964+09:00",
+ "favorite_count": 2,
+ "chat_count": 3,
+ "view_count": 101,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17910068888201bb09113fb8f91128edede89f33ed1fe981fc347bb28ca66111bed7d1fa1d7c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791006888825d5a8b89df4fd6fbac0fb8fb7d4d8bf2e7d48c69f2e07b3544086dd3c1edb81250.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17910068888309cca05c64bb34cad24f00d67d22d0431c6a58b9a2113c49877b7cc8914d24bc40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17910068888201bb09113fb8f91128edede89f33ed1fe981fc347bb28ca66111bed7d1fa1d7c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1260300311\\images\\01.webp",
+   "sha256": "cf865e6b4410dd1838fcfc656d9a3e933b6712aacb0e50230813060d1ab99cb7",
+   "size_bytes": 286802,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791006888825d5a8b89df4fd6fbac0fb8fb7d4d8bf2e7d48c69f2e07b3544086dd3c1edb81250.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1260300311\\images\\02.webp",
+   "sha256": "b6031bbeacc28906ab17e05922a8b88c3ac1a30394088264eea1849232fb3ea9",
+   "size_bytes": 272302,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17910068888309cca05c64bb34cad24f00d67d22d0431c6a58b9a2113c49877b7cc8914d24bc40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1260300311\\images\\03.webp",
+   "sha256": "fad3264348b9ea8184111ac2da757e2b6ff5b51c09410e581f18cd470df884b5",
+   "size_bytes": 163014,
+   "width": 810,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/6zzipm6nnd8m/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "6zzipm6nnd8m",
+ "article_id": "6zzipm6nnd8m",
+ "source_url": "https://www.daangn.com/kr/buy-sell/6zzipm6nnd8m/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/6zzipm6nnd8m/",
+ "legacy_article_id": "1260300311",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 1,
+   "row": 4,
+   "column": 2,
+   "reported_model": "15pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1260300311?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:16:41+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:16:41+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-128gb-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8B%B0%ED%83%80%EB%8A%84-6zzipm6nnd8m/",
+  "dbId": "1260300311",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-128gb-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8B%B0%ED%83%80%EB%8A%84-6zzipm6nnd8m/"
+ },
+ "photo_download_errors": []
+}

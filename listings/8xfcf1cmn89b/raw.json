@@ -1,0 +1,64 @@
+{
+ "title": "아이폰 16 핑크 256",
+ "price_text": "690000.0",
+ "price_source": "public_html:product.price",
+ "description": "매력적인 핑크 색상의 아이폰 16 256 모델이에요. 사진에서 보시는 것처럼 깔끔한 상태를 유지하고 있어요. 배터리 성능은 90%로 아직 넉넉하게 사용 가능하답니다. 이 아이폰으로 일상을 더욱 특별하게 만들어 보세요.\n\n상태좋습니다~",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-30T23:34:25.297+09:00",
+ "boosted_at": "2026-10-24T15:53:37.915+09:00",
+ "favorite_count": 16,
+ "chat_count": 7,
+ "view_count": 278,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/179077875994097494a8194c7c3cdfc3d6f473b7a3ca841af82845b2a2cf34934d19ec1af0cb40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790778759942306ec0b10af199fce263b6b612a49b5cc582d7bb5b266969c873e519799d0ac90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/179077875994097494a8194c7c3cdfc3d6f473b7a3ca841af82845b2a2cf34934d19ec1af0cb40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1258432037\\images\\01.webp",
+   "sha256": "7c4112448e0ff1d951ff5b557af1a48e7ed65f9f481142b1b0ec058359703d85",
+   "size_bytes": 69304,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790778759942306ec0b10af199fce263b6b612a49b5cc582d7bb5b266969c873e519799d0ac90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1258432037\\images\\02.webp",
+   "sha256": "678877dc2d414ddd13fa9289b17c701e3ef3ae37e6f1d69e1506597dc05521ce",
+   "size_bytes": 151876,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/8xfcf1cmn89b/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "8xfcf1cmn89b",
+ "article_id": "8xfcf1cmn89b",
+ "source_url": "https://www.daangn.com/kr/buy-sell/8xfcf1cmn89b/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/8xfcf1cmn89b/",
+ "legacy_article_id": "1258432037",
+ "input_locations": [
+  "line 992"
+ ],
+ "collected_at": "2026-11-07T23:44:35+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:44:35+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%95%91%ED%81%AC-256-8xfcf1cmn89b/",
+  "dbId": "1258432037",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%95%91%ED%81%AC-256-8xfcf1cmn89b/"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,169 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 630000,
+  "capacity": 128,
+  "battery": 79,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 1055,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": "usa",
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": 0,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "630000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "구성품은 없지만 박스도 있구요"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15프로 미국발 무음📸 네추럴 티타늄 컬러 128GB"
+  },
+  "cable_included": {
+   "source": "manual_text_review_20261107",
+   "quote": "구성품은 없지만 박스도 있구요",
+   "note": ""
+  },
+  "third_party_repair": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 한 번 한 적 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "battery_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 한 번 한 적 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "display_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 한 번 한 적 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "camera_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 한 번 한 적 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "front_damage": {
+   "source": "manual_text_review_20261107",
+   "quote": "기스, 찍힘 그 어떤 것도 없어요",
+   "note": "판매자 무기스 진술; 사진 전수 실물 검증은 아님"
+  },
+  "back_damage": {
+   "source": "manual_text_review_20261107",
+   "quote": "기스, 찍힘 그 어떤 것도 없어요",
+   "note": "판매자 무기스 진술; 사진 전수 실물 검증은 아님"
+  },
+  "side_damage": {
+   "source": "manual_text_review_20261107",
+   "quote": "기스, 찍힘 그 어떤 것도 없어요",
+   "note": "판매자 무기스 진술; 사진 전수 실물 검증은 아님"
+  },
+  "market_variant": {
+   "source": "manual_text_review_20261107",
+   "quote": "미국발",
+   "note": "제목의 미국발 명시를 근거로 기록; 카메라 무음만으로 추정하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "battery": {
+   "source": "manual_photo_second_pass_20261108",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\post_exam_received_20261107\\pages\\1247357812\\images\\10.webp",
+   "sha256": "3d6c306fe65f2ced283e0e26c4fab1445dd006441cad7b1e152b6e4404842d17",
+   "quote": "성능 최대치 79%",
+   "note": "해당 게시글 자체 사진에서 판독. 충전 잔량과 구분. 사진 촬영일/관측일의 실측 일치는 별도 확인되지 않음."
+  },
+  "battery_cycles": {
+   "source": "manual_photo_second_pass_20261108",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\post_exam_received_20261107\\pages\\1247357812\\images\\10.webp",
+   "sha256": "3d6c306fe65f2ced283e0e26c4fab1445dd006441cad7b1e152b6e4404842d17",
+   "quote": "사이클 수 1055",
+   "note": "해당 사진의 표시값만 기록. 가려진 값은 채우지 않음."
+  }
+ },
+ "review_reasons": [
+  "front_damage: 보호필름 하자와 기기 하자 구분 필요"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "battery: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인",
+   "front_damage: 보호필름 하자와 기기 하자 구분 필요"
+  ],
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "battery: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인",
+   "front_damage: 보호필름 하자와 기기 하자 구분 필요"
+  ]
+ }
+}

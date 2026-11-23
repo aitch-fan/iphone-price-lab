@@ -1,0 +1,100 @@
+{
+ "title": "아이폰 15프로 512gb",
+ "price_text": "690000.0",
+ "price_source": "public_html:product.price",
+ "description": "사용하면서 크게 문제 없었는데 돈이 급해서 초기화 한번 하고 팝니다\n중고 특성상 환불 안 됩니다\n예민하신 분들은 피해주세요\n수리 이력 없고 카메라는 정상입니다\n찍힘은 앞면은 없고 카메라부근과 테두리는 사진정도 스크래치 있어요\n급하게 초기화해서 기억이 뚜렷하게 안 납니다만 배터리 성능은 70프로대였던 걸로 기억합니다\n네고는 사절하겠습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "경기도 부천시",
+ "listed_age_text": "",
+ "posted_at": "2026-10-27T18:16:07.042+09:00",
+ "boosted_at": "2026-10-27T18:16:07.040+09:00",
+ "favorite_count": 7,
+ "chat_count": 0,
+ "view_count": 36,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1793092509731a7068b739ccf227d319b3440feef64ba32955a010a91ee4c8ef4f093bccc78110.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17930925097373c5013c875f1e194cdb105f8056c9201f344a9edffe16dd39d51d53f5abbfeff0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179309250974186aa478a16152a7321906e0bf6ca28ab13b8b319b8f99106ad70525b71f5c8220.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17930925097453f1119570990062585d9c4eb2f780076e4dda4b0df7b91e9d8927d48d8fd10cc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179309250975023232d45eb4f3d528ea08436c6e6169dde18b65e81df3a352d01ece972ab88dc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1793092509731a7068b739ccf227d319b3440feef64ba32955a010a91ee4c8ef4f093bccc78110.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1279539596\\images\\01.webp",
+   "sha256": "c004868476c99caa5090f237ac744b739a13b650ed65a73bef803103d2746c9a",
+   "size_bytes": 250738,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17930925097373c5013c875f1e194cdb105f8056c9201f344a9edffe16dd39d51d53f5abbfeff0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1279539596\\images\\02.webp",
+   "sha256": "f98053e8e17aa20d88c37485f8f9575d1162109c02b3021414c0cb7339190b92",
+   "size_bytes": 267888,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179309250974186aa478a16152a7321906e0bf6ca28ab13b8b319b8f99106ad70525b71f5c8220.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1279539596\\images\\03.webp",
+   "sha256": "a3289e724d10f820665dde17f16ddce6dec962960e5226afcb3a95e1ba5dc70f",
+   "size_bytes": 81286,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17930925097453f1119570990062585d9c4eb2f780076e4dda4b0df7b91e9d8927d48d8fd10cc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1279539596\\images\\04.webp",
+   "sha256": "3e4cc155b7506a554d940642702b87f8fd45a3bc77730495d2df9dce52379650",
+   "size_bytes": 95144,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179309250975023232d45eb4f3d528ea08436c6e6169dde18b65e81df3a352d01ece972ab88dc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1279539596\\images\\05.webp",
+   "sha256": "f89153ca1f8bbd0ce408552ccc7ef99bed0dca6658747ff4cc5471b752458f7c",
+   "size_bytes": 177908,
+   "width": 1079,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/egg226j17ux7/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "egg226j17ux7",
+ "article_id": "egg226j17ux7",
+ "source_url": "https://www.daangn.com/kr/buy-sell/egg226j17ux7/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/egg226j17ux7/",
+ "legacy_article_id": "1279539596",
+ "input_locations": [
+  "line 228"
+ ],
+ "collected_at": "2026-11-07T23:16:01+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:16:01+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-512gb-egg226j17ux7/",
+  "dbId": "1279539596",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-512gb-egg226j17ux7/"
+ },
+ "photo_download_errors": []
+}

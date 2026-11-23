@@ -1,0 +1,61 @@
+{
+ "title": "(미사용풀박스)아이폰16Pro 256GB 네추럴티타늄 팝니다",
+ "price_text": "1100000.0",
+ "price_source": "public_html:product.price",
+ "description": "제목 내용 그대로 리퍼후, 미사용 풀박스 상태 입니다\n\n실기스 등 아무런 흠집 없고 새거라고 보시면 될것 같습니다. 리퍼받고 정상작동여부만 확인하고 봉인해두었습니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-07T16:13:22.438+09:00",
+ "boosted_at": "2026-08-07T16:13:22.436+09:00",
+ "favorite_count": 1,
+ "chat_count": 2,
+ "view_count": 49,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/178608664236382ac76f1bc15eb4421a4f23d1d35d4e6ab359cd2f22a9025dc9dcd25acaefb380.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/17860866423694d5a9ecb3903a5cbd272d17cdcd923f47940a77c242f5faf6a28fcafe7bb4eae0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/178608664236382ac76f1bc15eb4421a4f23d1d35d4e6ab359cd2f22a9025dc9dcd25acaefb380.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/q73ukq7outzm/images/01_7ccf8c4ba15b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 99804,
+   "sha256": "4ec4fa438621df31f2bd315433c6ede4ebc0f656cc80083fc242755dab526a9b"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/17860866423694d5a9ecb3903a5cbd272d17cdcd923f47940a77c242f5faf6a28fcafe7bb4eae0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/q73ukq7outzm/images/02_02a68f047f04.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 99322,
+   "sha256": "a001fd628c91efb1d8b5db5990ab3961b063063a15f6998437f5d6f1d7f8a5b9"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/q73ukq7outzm/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "q73ukq7outzm",
+ "article_id": "q73ukq7outzm",
+ "source_url": "https://www.daangn.com/kr/buy-sell/q73ukq7outzm/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/q73ukq7outzm/?share=true",
+ "input_locations": [
+  "조민서!F237"
+ ],
+ "collected_at": "2026-10-06T16:46:56+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

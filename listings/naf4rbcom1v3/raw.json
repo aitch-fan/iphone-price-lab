@@ -1,0 +1,76 @@
+{
+ "title": "[고장]아이폰 15 128GB(자주 재부팅 됨)",
+ "price_text": "250000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 128기가에요\n후면 깨져있고 수리이력 생성되어 있습니다.\n* 5분 ~ 10분에 한번정도씩 재부팅 돼요\n\n수리해서 사용하거나 부품용으로 쓰실분 있으면 연락 주세요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-01T14:41:56.267+09:00",
+ "boosted_at": "2026-10-01T14:41:56.264+09:00",
+ "favorite_count": 2,
+ "chat_count": 1,
+ "view_count": 25,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790833118970b58cfaa0b075b6f9194db991355605b0bb0cfe64b03a3294c3db5db47e92ec890.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790833118978a02cd908999a91e642acd0954d664b0343181cbeb20577e2909436d7e7c5036d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790833118985d75f06c08cb7556c25fd0de06fe5a11573cdf2e6ffa6b7509ca9bb19127a85eb0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790833118970b58cfaa0b075b6f9194db991355605b0bb0cfe64b03a3294c3db5db47e92ec890.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1258809529\\images\\01.webp",
+   "sha256": "a91660db4a4719837e8732ffe93f60b378702173dd98fa4a5cd8e4014c69eed3",
+   "size_bytes": 189842,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790833118978a02cd908999a91e642acd0954d664b0343181cbeb20577e2909436d7e7c5036d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1258809529\\images\\02.webp",
+   "sha256": "d9d970667827cfc4591b232230330bb05de5aaca0dad87d5a9a5ca4d8291f5bb",
+   "size_bytes": 130812,
+   "width": 1170,
+   "height": 878
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790833118985d75f06c08cb7556c25fd0de06fe5a11573cdf2e6ffa6b7509ca9bb19127a85eb0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1258809529\\images\\03.webp",
+   "sha256": "e38b022d4510b50502909085a73e9373b0728b358fd1c2543036c9c939f1bd05",
+   "size_bytes": 141746,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/naf4rbcom1v3/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "naf4rbcom1v3",
+ "article_id": "naf4rbcom1v3",
+ "source_url": "https://www.daangn.com/kr/buy-sell/naf4rbcom1v3/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/naf4rbcom1v3/",
+ "legacy_article_id": "1258809529",
+ "input_locations": [
+  "line 1028"
+ ],
+ "collected_at": "2026-11-07T23:44:46+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:44:46+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EA%B3%A0%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%8F%B0-15-128gb-%EC%9E%90%EC%A3%BC-%EC%9E%AC%EB%B6%80%ED%8C%85-%EB%90%A8-naf4rbcom1v3/",
+  "dbId": "1258809529",
+  "href": "https://www.daangn.com/kr/buy-sell/%EA%B3%A0%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%8F%B0-15-128gb-%EC%9E%90%EC%A3%BC-%EC%9E%AC%EB%B6%80%ED%8C%85-%EB%90%A8-naf4rbcom1v3/"
+ },
+ "photo_download_errors": []
+}

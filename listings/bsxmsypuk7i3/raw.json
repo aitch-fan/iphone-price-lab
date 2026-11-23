@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 15 블루 256GB / 배터리 100% / 사이클 1회 / 풀박스",
+ "price_text": "780000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 블루 256GB / 배터리 100% / 사이클 1회 / 풀박스\n\n애플 공식 서비스센터에서 리퍼받은 새 기기입니다.\n\n교체받은 당일 다른 휴대폰으로 기변하게 되어\n유심 설정을 위해 잠시 전원 및 설정만 진행한 후 바로 해제했고, 이후 실사용 없이 보관만 했습니다.\n\n* 모델: 아이폰 15\n* 용량: 256GB\n* 색상: 블루\n* 배터리 성능: 100%\n* 배터리 사이클: 1회\n* 상태: 실사용 없음으로 새제품컨디션\n* 구성: 풀박스 (박스 + 케이블 포함)\n\n원하시면 직거래 시 현장에서\n배터리 성능 및 사이클, 설정 화면, 보증 관련 화면 등 직접 확인 가능합니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-13T09:54:48.757+09:00",
+ "boosted_at": "2026-09-15T13:02:17.287+09:00",
+ "favorite_count": 5,
+ "chat_count": 0,
+ "view_count": 60,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789268809488404e4c0385b2c67b877114dd8b89063133e02ba1802e6a7163082e3f450ff3c40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17892608633716362fc77f0461ae179511241e1c7f35795884466da9b29a8090c4d16f75b71760.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789268809488404e4c0385b2c67b877114dd8b89063133e02ba1802e6a7163082e3f450ff3c40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/bsxmsypuk7i3/images/01_a3f8122f6f25.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 85540,
+   "sha256": "448095d3c16cd1c988b6110acf02d55479d9152902d3d2a2a70d386996fc253a"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17892608633716362fc77f0461ae179511241e1c7f35795884466da9b29a8090c4d16f75b71760.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/bsxmsypuk7i3/images/02_661b606a8891.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 70516,
+   "sha256": "efc1aa62abe03636047870b8dfa7e1179d3a537b2441bfa410b03eee44962094"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/bsxmsypuk7i3/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "bsxmsypuk7i3",
+ "article_id": "bsxmsypuk7i3",
+ "source_url": "https://www.daangn.com/kr/buy-sell/bsxmsypuk7i3/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/bsxmsypuk7i3/?share=true",
+ "input_locations": [
+  "조민서!D265"
+ ],
+ "collected_at": "2026-10-06T16:48:23+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

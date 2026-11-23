@@ -1,0 +1,109 @@
+{
+ "title": "아이폰 15 128gb 블루",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 128기가 블루 색상입니다 테두리에 있는 흠집 감안해서 조금 더 저렴하게 판매합니다\n\n배터리 효율은 84퍼, 흠집들은 사진에 올려뒀습니다\n\n중고로 샀던 거라 박스 및 구성품은 없고 케이스 새것 하나 같이 드립니다\n\n사진 속 흠집들 외에는 화면도 깔끔합니다 \n\n페이스 아이디 포함 여러 기능 이상 X\n\n네고 X\n\n거래장소는 너무 먼 곳 아니면 최대한 맞춰드릴 수 있으니 편하게 연락주세요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 용산구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-29T12:40:39.000+09:00",
+ "boosted_at": "2026-09-29T12:40:38.987+09:00",
+ "favorite_count": 1,
+ "chat_count": 0,
+ "view_count": 16,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027373018a5594bac6536ff3d7046ea9c8e08e7d04565f4c13cae6e2e622a6976584ab0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027379abb92506c83de4443793e3d8b8dbb26e401d05eb5f6ec67ea9eea9ce8e24bc490.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027385f8d61d66cf17172daaf3e99a09f51c48e4c97832a1e9c37b649f07b7b7f56bf00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17906530273906587cb79ab47694d90e01e147dfb90a9b3d3f86d0ab99798f36801c646258bf70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027398ec822b8813abe8fea85edb48eb8808aec0cd880498b10b9ec6d188246c45d4f80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027373018a5594bac6536ff3d7046ea9c8e08e7d04565f4c13cae6e2e622a6976584ab0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1257171174\\images\\01.webp",
+   "sha256": "d8c8e16b2dd83bbc5849ce288c943ab935f168eb236274a0d1d24011824755c7",
+   "size_bytes": 328118,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027379abb92506c83de4443793e3d8b8dbb26e401d05eb5f6ec67ea9eea9ce8e24bc490.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1257171174\\images\\02.webp",
+   "sha256": "279495af9259783f91f339971b45a725fe7d8bb57c17e3e441b554ff261b2a2f",
+   "size_bytes": 136678,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027385f8d61d66cf17172daaf3e99a09f51c48e4c97832a1e9c37b649f07b7b7f56bf00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1257171174\\images\\03.webp",
+   "sha256": "9b590f622468236da7c59ac60c69bd8693e5fceedec96b35ee94f5ca6a9b07e9",
+   "size_bytes": 144366,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17906530273906587cb79ab47694d90e01e147dfb90a9b3d3f86d0ab99798f36801c646258bf70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1257171174\\images\\04.webp",
+   "sha256": "9474a137112fe93cc8d856cc6f000d9916da38c45a2d1798fcb3bfefec7a9bef",
+   "size_bytes": 118350,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790653027398ec822b8813abe8fea85edb48eb8808aec0cd880498b10b9ec6d188246c45d4f80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1257171174\\images\\05.webp",
+   "sha256": "f039326cb6438e5f808a728ffdfe1451b3cbc035d07cff57c47ed797913a530f",
+   "size_bytes": 126986,
+   "width": 810,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/g5fz99not6fa/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "g5fz99not6fa",
+ "article_id": "g5fz99not6fa",
+ "source_url": "https://www.daangn.com/kr/buy-sell/g5fz99not6fa/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/g5fz99not6fa/",
+ "legacy_article_id": "1257171174",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 3,
+   "column": 1,
+   "reported_model": "15",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1257171174?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:17:58+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:17:58+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-128gb-%EB%B8%94%EB%A3%A8-g5fz99not6fa/",
+  "dbId": "1257171174",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-128gb-%EB%B8%94%EB%A3%A8-g5fz99not6fa/"
+ },
+ "photo_download_errors": []
+}

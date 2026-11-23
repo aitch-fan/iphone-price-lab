@@ -1,0 +1,105 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 750000,
+  "capacity": 128,
+  "battery": 86,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "배터리 최고 성능 86%이고 기기 수리 이력 없습니다",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": 0,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이스도 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "750000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128gb"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 최고 성능 86%"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "배터리 최고 성능 86%이고 기기 수리 이력 없습니다"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이스도 같이"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 상단부에 스크래치가 좀 있어서 마지막 사진에 최대한 담아보았는데 너무 자잘자잘해서 사진에 전부 담기지는 않았습니다; 액정 스크래치에 예민하시면 신경 쓰일 거라 참고 부탁드립니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16프로 128gb 화이트 티타늄 (박스와; 아이폰 16프로 128gb 화이트 티타늄입니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: 카메라 보호 필름 부착된 상태고, 원하시면 사용하던 다이소 맥세이프 투명케이스도 같이 드려요; film_included: 카메라 보호 필름 부착된 상태고, 원하시면 사용하던 다이소 맥세이프 투명케이스도 같이 드려요",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "8jkyy5aphrd3",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

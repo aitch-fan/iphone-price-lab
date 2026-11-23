@@ -1,0 +1,117 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 900000,
+  "capacity": 256,
+  "battery": 88,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "수리이력 X; 테두리 약간 찍힘 있으나",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "900000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 88%"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정은 생활기스 약간 있습니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16프로 256GB 내추럴티타늄; 아이폰 16 프로 256 내추럴티타늄 판매합니다"
+  },
+  "other_cosmetic_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "카메라 맨오른쪽 렌즈 겉 테두리 약간 찍힘",
+   "note": "카메라 링 찍힘을 휴대폰 측면 프레임으로 분류하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "카메라 링 찍힘을 휴대폰 측면 프레임으로 분류하지 않음"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "3dh9wwunyj1q",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

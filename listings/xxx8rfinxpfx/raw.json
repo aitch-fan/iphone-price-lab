@@ -1,0 +1,85 @@
+{
+ "title": "아이폰 16 프로 블랙 256GB",
+ "price_text": "1050000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로 블랙 256GB입니다.\n\n스크래치나 기스는 없습니다.\n\n가격 네고 불가능합니다.\n",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-02T14:29:01.318+09:00",
+ "boosted_at": "2026-08-02T14:29:01.316+09:00",
+ "favorite_count": 5,
+ "chat_count": 3,
+ "view_count": 116,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/b59ce591620b32bceae9ecb3c9dcd05cde98662675256bd91e9ac4c21e473e44_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/b59ce591620b32bceae9ecb3c9dcd05cde98662675256bd91e9ac4c21e473e44_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/b59ce591620b32bceae9ecb3c9dcd05cde98662675256bd91e9ac4c21e473e44_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/b59ce591620b32bceae9ecb3c9dcd05cde98662675256bd91e9ac4c21e473e44_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/xxx8rfinxpfx/images/01_76228ffb5a20.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 114464,
+   "sha256": "522db8283577f280be9925966bb9ca75cbaf0c96b57899a18cf8475b0783854c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/b59ce591620b32bceae9ecb3c9dcd05cde98662675256bd91e9ac4c21e473e44_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/xxx8rfinxpfx/images/02_c90c46d80a89.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 114118,
+   "sha256": "747964cbc78c49bd4eb13ac91aa816fafd34fa7fae62ed5e4c1a2369f1e417fd"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/b59ce591620b32bceae9ecb3c9dcd05cde98662675256bd91e9ac4c21e473e44_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/xxx8rfinxpfx/images/03_a2f9a35115f4.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 163454,
+   "sha256": "e63fc1d643c03d50a311c1927bb7cf863a85a966f16888177ec71c712805f198"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/xxx8rfinxpfx/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "xxx8rfinxpfx",
+ "article_id": "xxx8rfinxpfx",
+ "source_url": "https://www.daangn.com/kr/buy-sell/xxx8rfinxpfx/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/xxx8rfinxpfx/?share=true",
+ "input_locations": [
+  "조민서!F231"
+ ],
+ "collected_at": "2026-10-06T16:46:37+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  3
+ ],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 3,
+  "detail_photo_indices": [
+   3
+  ],
+  "overview_photo_indices": [],
+  "photo_observations": [
+   {
+    "article_id": "xxx8rfinxpfx",
+    "index": 3,
+    "fields": {
+     "battery": 87,
+     "battery_cycles": 733
+    },
+    "note": ""
+   }
+  ]
+ }
+}

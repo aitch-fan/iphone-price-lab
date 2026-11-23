@@ -1,0 +1,103 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 760000,
+  "capacity": 128,
+  "battery": 90,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "박스포함",
+  "battery_cycles": 585,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": "2024-10",
+  "used_months": 25,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16pro"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "760000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 90%"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "사이클수 585"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "<박스포함>아이폰16pro 화이트티타늄 128GB"
+  },
+  "first_use_month": {
+   "source": "description",
+   "quote": "첫 사용일 2024.10\n"
+  },
+  "used_months": {
+   "source": "derived:first_use_month,collected_at",
+   "quote": "첫 사용일 2024.10\n"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "모서리 기스났어요 ㅠ)"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "<박스포함>아이폰16pro 화이트티타늄 128GB"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "third_party_repair: 미확인",
+  "표시 76만원 유지. 쿨거래 75만원 조건부 제안 별도 보존"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [],
+  "price_notes": "표시 76만원 유지. 쿨거래 75만원 조건부 제안 별도 보존",
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

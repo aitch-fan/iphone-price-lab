@@ -1,0 +1,61 @@
+{
+ "title": "아이폰16프로 256기가 내추럴티타늄",
+ "price_text": "1120000.0",
+ "price_source": "public_html:product.price",
+ "description": "\n아이폰16프로 256기가 입니다.\n\n쿠팡에서 반품상품으로 자급제 구매하였으나\n제가 첫 사용자입니다.\n\n상태는 기스없는 상태로 A급이며\n강화유리 부착되어 있습니다.\n\n애플 정품케이스와 투명케이스 함께 드려요.\n\n배터리 사이클은 60이며, 성능 100%입니다.\n\n26.8.11까지 보증기간 남아있습니다.\n\n양천구 직거래 가능하며\n금일 거래시 110에 드려요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "경기도 부천시",
+ "listed_age_text": "",
+ "posted_at": "2026-07-10T10:15:16.770+09:00",
+ "boosted_at": "2026-07-10T10:15:16.769+09:00",
+ "favorite_count": 3,
+ "chat_count": 1,
+ "view_count": 21,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202607/62632ed20d9e0e14b5b7ccb6463cc3ca7cfcfbca32f0c88326fb120738f524aa_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/62632ed20d9e0e14b5b7ccb6463cc3ca7cfcfbca32f0c88326fb120738f524aa_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/62632ed20d9e0e14b5b7ccb6463cc3ca7cfcfbca32f0c88326fb120738f524aa_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/5gcknmpinrqo/images/01_0c6383160c5b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 479298,
+   "sha256": "a73fe5b96cd239402176357ab27d378edf891f02c96ba895fa7088f5b5f21559"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/62632ed20d9e0e14b5b7ccb6463cc3ca7cfcfbca32f0c88326fb120738f524aa_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/5gcknmpinrqo/images/02_2fee2b51389e.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 265036,
+   "sha256": "4513b706306b9594529d78f57e5f823d56354cab87b16ef25bb552aa0f8d768f"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/5gcknmpinrqo/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "5gcknmpinrqo",
+ "article_id": "5gcknmpinrqo",
+ "source_url": "https://www.daangn.com/kr/buy-sell/5gcknmpinrqo/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/5gcknmpinrqo/?share=true",
+ "input_locations": [
+  "조민서!F222"
+ ],
+ "collected_at": "2026-10-06T16:46:06+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

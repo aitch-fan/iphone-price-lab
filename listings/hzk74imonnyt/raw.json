@@ -1,0 +1,71 @@
+{
+ "title": "아이폰16프로 256기가",
+ "price_text": "850000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 256기가\n배터리 89퍼 남았고\n충전구 옆에 미세한 기스 외에는 외관 깔끔하고 성능에도 문제 없습니다\n\n박스있습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-21T18:42:08.476+09:00",
+ "boosted_at": "2026-09-21T18:42:08.474+09:00",
+ "favorite_count": 5,
+ "chat_count": 2,
+ "view_count": 78,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178998351483403deb112702c3dbe29960ad598ccfca4dd743da6129db3fd89af788ab5f5ba9b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178998351483003deb112702c3dbe29960ad598ccfca4dd743da6129db3fd89af788ab5f5ba9b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178998355281803deb112702c3dbe29960ad598ccfca4dd743da6129db3fd89af788ab5f5ba9b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178998351483403deb112702c3dbe29960ad598ccfca4dd743da6129db3fd89af788ab5f5ba9b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/hzk74imonnyt/images/01_6c84477e769a.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 54658,
+   "sha256": "c2adf2a8dcce96b65d6846075710648472631374b3bdce2dc3e26043c9dd78cb"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178998351483003deb112702c3dbe29960ad598ccfca4dd743da6129db3fd89af788ab5f5ba9b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/hzk74imonnyt/images/02_3dde6d9d5576.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 91702,
+   "sha256": "2f15751392d9b25d8d304a03087c60870e6ad2e29eccb9b7c6bff340c4679aa5"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178998355281803deb112702c3dbe29960ad598ccfca4dd743da6129db3fd89af788ab5f5ba9b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/hzk74imonnyt/images/03_d6afec38bdc1.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 120404,
+   "sha256": "ca158b61e8f6395d0981818661f459db0958659522ce58fef70a33cfb76b7879"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/hzk74imonnyt/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "hzk74imonnyt",
+ "article_id": "hzk74imonnyt",
+ "source_url": "https://www.daangn.com/kr/buy-sell/hzk74imonnyt/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/hzk74imonnyt/?share=true",
+ "input_locations": [
+  "조민서!F181"
+ ],
+ "collected_at": "2026-10-06T16:44:04+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

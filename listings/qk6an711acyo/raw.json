@@ -1,0 +1,52 @@
+{
+ "title": "아이폰15프로 512기가",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15프로 512기가 팔아요~\n\n수리이력없습니다!\n기스 없이 깨끗하게 사용했습니다~\n\n원하시면 케이스 함께드려요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-25T17:28:30.336+09:00",
+ "boosted_at": "2026-11-05T21:55:52.499+09:00",
+ "favorite_count": 16,
+ "chat_count": 9,
+ "view_count": 285,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17929168156581dedf4db15f668e49d8a925d3a8a845b17a4b613dde68e2749645a0fb1b0e9c80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17929168156581dedf4db15f668e49d8a925d3a8a845b17a4b613dde68e2749645a0fb1b0e9c80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1277857912\\images\\01.webp",
+   "sha256": "5a36562119a34a638cbd86e11800ad9f7f0821abeeadf003ee94f56c8eafcbd3",
+   "size_bytes": 181924,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/qk6an711acyo/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "qk6an711acyo",
+ "article_id": "qk6an711acyo",
+ "source_url": "https://www.daangn.com/kr/buy-sell/qk6an711acyo/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/qk6an711acyo/",
+ "legacy_article_id": "1277857912",
+ "input_locations": [
+  "line 615"
+ ],
+ "collected_at": "2026-11-07T23:42:42+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:42+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015%ED%94%84%EB%A1%9C-512%EA%B8%B0%EA%B0%80-qk6an711acyo/",
+  "dbId": "1277857912",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015%ED%94%84%EB%A1%9C-512%EA%B8%B0%EA%B0%80-qk6an711acyo/"
+ },
+ "photo_download_errors": []
+}

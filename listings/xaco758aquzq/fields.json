@@ -1,0 +1,115 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 1050000,
+  "capacity": 256,
+  "battery": 90,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박",
+  "battery_cycles": null,
+  "color": "desert",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "충전기 하나 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "1050000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 90%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰16프로 256기가 데저트티타늄 풀박"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "충전기 하나 같이"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰16프로 256기가 데저트티타늄 풀박"
+  },
+  "functional_defect": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "상태 이상이나 기능 이상 절대 없습니다"
+  },
+  "front_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스나 찍힘 전혀 없구요"
+  },
+  "back_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스나 찍힘 전혀 없구요"
+  },
+  "side_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스나 찍힘 전혀 없구요"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "cable_included: 박스에 필름 충전기, 충전 줄도 드립니다; 각 하나씩과 충전줄 새거, 고급 충전기 하나 같이 드립니다; film_included: 박스에 필름 충전기, 충전 줄도 드립니다",
+  "case_included": null,
+  "cable_included": 1,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "xaco758aquzq",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

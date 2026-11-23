@@ -1,0 +1,88 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 480000,
+  "capacity": 256,
+  "battery": 78,
+  "front_damage": 2,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "480000.0"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리성능 78프로"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "사설 수리이력은 없"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 파손된폰입니다; 화면멍 페이스아이디 카메라 전부 정상작동됩니다"
+  },
+  "capacity": {
+   "source": "title",
+   "quote": "256"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15프로 화이트 256"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

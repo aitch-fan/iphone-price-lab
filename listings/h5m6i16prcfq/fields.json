@@ -1,0 +1,120 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 855000,
+  "capacity": 1024,
+  "battery": 90,
+  "front_damage": 2,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "수리이력없; ✔️박스있으나 충전선 없음; 액정 살짝 깨짐",
+  "battery_cycles": 768,
+  "color": "black",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "855000.0"
+  },
+  "battery": {
+   "source": "photo:8:Codex_direct_visual_review",
+   "quote": "성능 최대치 90%, 사이클 수 768회; 배터리 화면 제조일 2024-07, 처음 사용 2024-09"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "✔️박스있으나 충전선 없음"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 살짝 깨짐"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16프로 1테라 블랙티타늄; ✔️기종 : 아이폰 16프로 1테라 블랙티타늄"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "capacity": {
+   "source": "photo:7:Codex_direct_visual_review",
+   "quote": "설정 정보 iPhone 16 Pro, 전체 공간 1.02TB. 분석 저장용량 1TB=1024GB로 통일"
+  },
+  "battery_cycles": {
+   "source": "photo:8:Codex_direct_visual_review",
+   "quote": "성능 최대치 90%, 사이클 수 768회; 배터리 화면 제조일 2024-07, 처음 사용 2024-09"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_full_text_review+Codex_photo_review",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "cable_included: ✔️박스있으나 충전선 없음; 직접 검수: 박스있으나 충전선 없음",
+  "case_included": null,
+  "cable_included": 0,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "h5m6i16prcfq",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

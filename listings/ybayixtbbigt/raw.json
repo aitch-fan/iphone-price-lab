@@ -1,0 +1,73 @@
+{
+ "title": "아이폰15 블루 256GB",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "폰을 새로 바꿔서 팔아요..!!!\n배터리 성능 79%고 항상 필름 끼고 써서 액정에 기스는 없지만 뒷면 기준으로 오른쪽 모서리에 사진 처럼 찍힘이 조금 있어요..! 그거 외엔 다 멀쩡해요 !\n핸드폰을 갑자기 바꿔서 투명 케이스 2개랑 강화유리 필름 2개인지 1개인지 같이 드려요 !\n박스도 있어서 필요하시면 넣어서 드려요 !\n\n돈만 잘 입금해주시면 구매 원하시는 방향으로 다 맞춰드려용-♥",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 은평구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-19T23:59:25.154+09:00",
+ "boosted_at": "2026-09-19T23:59:25.152+09:00",
+ "favorite_count": 2,
+ "chat_count": 1,
+ "view_count": 58,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17898292283294f982beb19efd99874a937abf3ee3972c92c1a14d4132fe58f76116f9cf434e20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789829665492ae6529407e9886469b7064e27d6af3b84c299a208b08ba056b41fde0e85557a40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17898292283294f982beb19efd99874a937abf3ee3972c92c1a14d4132fe58f76116f9cf434e20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1250875818\\images\\01.webp",
+   "sha256": "26c00c4d40c54e2ff1b6e62f484954b56b55e15bf7f74c363dea6ed2d49a670b",
+   "size_bytes": 291648,
+   "width": 1212,
+   "height": 910
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789829665492ae6529407e9886469b7064e27d6af3b84c299a208b08ba056b41fde0e85557a40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1250875818\\images\\02.webp",
+   "sha256": "330943d2109219a64ffcf4869ff65daf198cb6f3deaee4cf8edfd5daf8442f73",
+   "size_bytes": 109628,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/ybayixtbbigt/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "ybayixtbbigt",
+ "article_id": "ybayixtbbigt",
+ "source_url": "https://www.daangn.com/kr/buy-sell/ybayixtbbigt/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/ybayixtbbigt/",
+ "legacy_article_id": "1250875818",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 9,
+   "column": 1,
+   "reported_model": "15",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1250875818?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:27+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:27+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-%EB%B8%94%EB%A3%A8-256gb-ybayixtbbigt/",
+  "dbId": "1250875818",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-%EB%B8%94%EB%A3%A8-256gb-ybayixtbbigt/"
+ },
+ "photo_download_errors": []
+}

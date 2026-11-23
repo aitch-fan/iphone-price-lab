@@ -1,0 +1,112 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 1050000,
+  "capacity": 512,
+  "battery": 90,
+  "front_damage": 0,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": 0,
+  "warranty_end": "2025-11-28",
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "1050000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "512GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능: 90%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 화이트 512GB 풀박스; 구성품 모두 포함된 풀박스 상태로 준비했어요"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정기스 없어요"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 화이트 512GB 풀박스; 새 상품 같은 아이폰 16 프로 화이트 색상 512GB 모델이에요"
+  },
+  "applecare": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "보증 만료일: 25년 11월 28일(애케플x, 일반보증)",
+   "note": "일반 보증 만료일이며 AppleCare 만료일로 해석하지 않음"
+  },
+  "warranty_end": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "보증 만료일: 25년 11월 28일(애케플x, 일반보증)",
+   "note": "일반 보증 만료일이며 AppleCare 만료일로 해석하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "일반 보증 만료일이며 AppleCare 만료일로 해석하지 않음"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "ncmuk7a1fc6s",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

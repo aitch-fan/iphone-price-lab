@@ -1,0 +1,101 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 750000,
+  "capacity": 256,
+  "battery": 80,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "모서리에 티안나는 찍힘있습니다 사진참조",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "750000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리성능80%"
+  },
+  "third_party_repair": {
+   "source": "description:Codex_text_review",
+   "quote": "사설 수리내역,교체내역은 없습니다"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "모서리에 티안나는 찍힘있습니다 사진참조"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15프로 네추럴티타늄 256GB"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "현재 액정 사용감만 있어 등급 미확정. 사설 수리·교체내역 없다는 후속 문장 확인",
+  "front_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "preserved_prior_reviews+Codex_text_correction_20261009",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: 신지모루 필름과 애플정품 클리어+실리콘+케이스티파이 케이스 드려요(셋다사용감있음); film_included: 신지모루 필름과 애플정품 클리어+실리콘+케이스티파이 케이스 드려요(셋다사용감있음)",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "7wiepvr5t9wa",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

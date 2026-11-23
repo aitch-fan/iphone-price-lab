@@ -1,0 +1,81 @@
+{
+ "title": "아이폰 15 프로 256GB 블랙",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 256GB 블랙  자급제폰 판매합니다.\n배터리 효율 : 81%\n싸이클 수 : 1012\n케이스티파이 포함",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-26T19:24:23.902+09:00",
+ "boosted_at": "2026-09-26T19:24:23.898+09:00",
+ "favorite_count": 2,
+ "chat_count": 4,
+ "view_count": 49,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17904181373941ca58a109b05983ec00fea1daca83d76d7e73e1877d500124a6b54e2f3fd75940.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/179041813739953bc2d6e8d63c4504ad35fa643c641081290e030febd3874baad4eb0526b24d00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790418137402ed0cc20fa54613842172e8791be7f8022cd4288b97b6849e5b8c123494d85b360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17904181374050cf4bc4085527d6dcd441c0a8117c34fb34f5ce0d813a4b373faad531433660e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17904181373941ca58a109b05983ec00fea1daca83d76d7e73e1877d500124a6b54e2f3fd75940.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/4jtpcqy5nm7o/images/01_8dcac3406e45.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 66326,
+   "sha256": "70655a0fbc6664fe24ce3cd51d92efceda07b1bfca8f80bf9ce4d271b115292f"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/179041813739953bc2d6e8d63c4504ad35fa643c641081290e030febd3874baad4eb0526b24d00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/4jtpcqy5nm7o/images/02_82e928485203.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 57268,
+   "sha256": "67d94c1334c89aff6d591f029bf39b28a0becae9241853e9935c6f2f09bb6f10"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790418137402ed0cc20fa54613842172e8791be7f8022cd4288b97b6849e5b8c123494d85b360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/4jtpcqy5nm7o/images/03_9e4cbfd1c998.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 144498,
+   "sha256": "82b0985de894bc7cd4452ecfb2a68a49bdd7d38d833bc6fe6897876fa8a9873f"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17904181374050cf4bc4085527d6dcd441c0a8117c34fb34f5ce0d813a4b373faad531433660e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/4jtpcqy5nm7o/images/04_ff7fe7925fd4.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 175780,
+   "sha256": "0e6ced8e51ad0178e16ad661f030189d86e847a4d536b1a2a66801886d6ddcac"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/4jtpcqy5nm7o/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "4jtpcqy5nm7o",
+ "article_id": "4jtpcqy5nm7o",
+ "source_url": "https://www.daangn.com/kr/buy-sell/4jtpcqy5nm7o/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/4jtpcqy5nm7o/?share=true",
+ "input_locations": [
+  "조민서!D85"
+ ],
+ "collected_at": "2026-10-06T16:36:46+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 4,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

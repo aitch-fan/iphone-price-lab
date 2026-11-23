@@ -1,0 +1,95 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 600000,
+  "capacity": 256,
+  "battery": 79,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "600000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리는 79%"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로 256GB 내츄럴 티타늄; 아이폰 15 프로 256GB 내츄럴 티타늄 색상이에요"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "제목·첫 문장의 내추럴과 본문의 골드 표현 혼재. 내추럴은 명시된 색상명이며 사진 추가 확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_text_review",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "epozzy1cjjni",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

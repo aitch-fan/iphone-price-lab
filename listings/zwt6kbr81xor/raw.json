@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 15 프로 256GB 블랙티타늄 초S 급",
+ "price_text": "750000.0",
+ "price_source": "public_html:product.price",
+ "description": "새 제품 같은 아이폰 15 프로 256GB 블랙티타늄이에요\n구성품 모두 그대로 있어요\n사진에서 보시는 것처럼 깔끔한 상태\n\n초S급 기스 하나 없습니다\n\n등촌역 직거래 혹은 전국 우체국 택배 환영합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-30T14:07:00.671+09:00",
+ "boosted_at": "2026-08-30T14:07:00.669+09:00",
+ "favorite_count": 4,
+ "chat_count": 6,
+ "view_count": 48,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/2c50fe20bc9f8e624604fe85142722adc1cc2b426b07d41f9a62fdc4864bf025_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/2c50fe20bc9f8e624604fe85142722adc1cc2b426b07d41f9a62fdc4864bf025_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/2c50fe20bc9f8e624604fe85142722adc1cc2b426b07d41f9a62fdc4864bf025_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/zwt6kbr81xor/images/01_c34a00e851ca.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 161282,
+   "sha256": "e20cb79c67d10e9618a5369ced716fb0a94ea3506a870f79ff7acdbe809c6fb5"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/2c50fe20bc9f8e624604fe85142722adc1cc2b426b07d41f9a62fdc4864bf025_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/zwt6kbr81xor/images/02_2de95801aa7d.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 251156,
+   "sha256": "12833228df616cd95dd5a56ac1ed7237385345cc821d1db7bda32c8353a19e3c"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/zwt6kbr81xor/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "zwt6kbr81xor",
+ "article_id": "zwt6kbr81xor",
+ "source_url": "https://www.daangn.com/kr/buy-sell/zwt6kbr81xor/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/zwt6kbr81xor/?share=true",
+ "input_locations": [
+  "조민서!D234"
+ ],
+ "collected_at": "2026-10-06T16:46:45+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

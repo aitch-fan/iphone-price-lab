@@ -1,0 +1,101 @@
+{
+ "title": "아이폰 16 256GB 블랙",
+ "price_text": "600000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 256GB 블랙 색상이에요. 2024년 9월 제조, 10월에 처음 사용했어요. 배터리 성능은 87% 남아있고, 사용 횟수는 789회입니다. 깔끔한 디자인으로 어디에나 잘 어울려요.\n사진처럼 기스 조금씯 있습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-19T07:46:05.140+09:00",
+ "boosted_at": "2026-09-22T13:25:02.757+09:00",
+ "favorite_count": 7,
+ "chat_count": 3,
+ "view_count": 193,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178ba568-d122-46af-97a0-037d8bd7c6cc.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/3ed0f3c4-7d67-45a9-a0c7-6855f5a40798.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/556cffc9-3611-4248-ab78-6eb722e3f690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/e5ebce5b-d9d6-4b7e-9288-178087eda5cb.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/8490e223-42a0-481e-b7c1-ec26cc0332be.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/c186fbcb-6f20-4acb-80d1-3b0bf3f4590c.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178ba568-d122-46af-97a0-037d8bd7c6cc.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/e8teb6ju4php/images/01_1d0768889fa4.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 142312,
+   "sha256": "6fec7de6ec0d1fc5394aff0c821a74eca61899632b025673bc3618069da68612"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/3ed0f3c4-7d67-45a9-a0c7-6855f5a40798.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/e8teb6ju4php/images/02_60bea16182a3.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 218796,
+   "sha256": "0d2cc39792e2205407b2ff2d75cc7f4fae80d4145f487e9dafb1f7f7ed1fb0b4"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/556cffc9-3611-4248-ab78-6eb722e3f690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/e8teb6ju4php/images/03_ddb8afae7caa.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 564560,
+   "sha256": "1edd66f0f23dd0ff61d26ace7342538018c646d4ff645a7667f9159b2ddba5c8"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/e5ebce5b-d9d6-4b7e-9288-178087eda5cb.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/e8teb6ju4php/images/04_8ee4f768d7a1.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 270260,
+   "sha256": "62b4c4fff9f19a16736a389bfde46f2fe113bee5609a0ec3714e88f1924ac21c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/8490e223-42a0-481e-b7c1-ec26cc0332be.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/e8teb6ju4php/images/05_c4ff9c496a45.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 150348,
+   "sha256": "8a80f45c634fd1c7910725156b06ae7ef182113fb558415f2f69f175c7f45344"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/c186fbcb-6f20-4acb-80d1-3b0bf3f4590c.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 6,
+   "saved": true,
+   "path": "articles/e8teb6ju4php/images/06_1bca7f98cf32.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 150648,
+   "sha256": "1abe485ae5e3579152e27bc404fe41cec140ca7a8780affe8bfaed910f9f1939"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/e8teb6ju4php/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "e8teb6ju4php",
+ "article_id": "e8teb6ju4php",
+ "source_url": "https://www.daangn.com/kr/buy-sell/e8teb6ju4php/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/e8teb6ju4php/?share=true",
+ "input_locations": [
+  "조민서!E15"
+ ],
+ "collected_at": "2026-10-06T16:28:31+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 6,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

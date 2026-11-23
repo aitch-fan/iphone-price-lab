@@ -1,0 +1,116 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 580000,
+  "capacity": 256,
+  "battery": 94,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "a/s 한번도 한적 없고 애지중지 이용하였습니다; 사진에 빨간색 원부분에 미세하게 스크래치; 사진 7에서 측면 위치 확인",
+  "battery_cycles": 280,
+  "color": "white",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "580000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 화이트 256GB 싸게팝니다"
+  },
+  "third_party_repair": {
+   "source": "description:Codex_text_review",
+   "quote": "a/s 한번도 한적 없고 애지중지 이용하였습니다"
+  },
+  "battery_replaced": {
+   "source": "description:Codex_text_review",
+   "quote": "a/s 한번도 한적 없고 애지중지 이용하였습니다"
+  },
+  "display_replaced": {
+   "source": "description:Codex_text_review",
+   "quote": "a/s 한번도 한적 없고 애지중지 이용하였습니다"
+  },
+  "camera_replaced": {
+   "source": "description:Codex_text_review",
+   "quote": "a/s 한번도 한적 없고 애지중지 이용하였습니다"
+  },
+  "battery": {
+   "source": "photo:1:Codex_detail_review",
+   "quote": "설정 사진 1: 성능 최대치 94%, 사이클 수 280"
+  },
+  "battery_cycles": {
+   "source": "photo:1:Codex_detail_review",
+   "quote": "설정 사진 1: 성능 최대치 94%, 사이클 수 280"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "side_damage": {
+   "source": "description+photo_overview:7",
+   "quote": "사진에 빨간색 원부분에 미세하게 스크래치; 사진 7에서 측면 위치 확인"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_text_review+Codex_photo_detail",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "jvhhfumsyd2o",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

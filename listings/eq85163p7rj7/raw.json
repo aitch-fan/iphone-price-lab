@@ -1,0 +1,66 @@
+{
+ "title": "아이폰 16프로 256GB 블랙티타늄",
+ "price_text": "830000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰16pro 256gb\n\n\n배터리 성능 87%에 사이클수 766이고,\n깨끗하게 사용해서 관리상태 최상입니다!\n수리이력없습니다\n\n이번에 기변하게 되면서 판매합니다!\n미사용한 신지모루 강화유리 필름(액정용.카메라용)도 같이 드리겠습니다!\n\n\n구매계획 있으신분들은 \n편하게 문의주세요!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-05T17:17:25.612+09:00",
+ "boosted_at": "2026-10-08T12:26:27.404+09:00",
+ "favorite_count": 2,
+ "chat_count": 4,
+ "view_count": 48,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179118806318794c47d5ed640ca1af86d9aaaee773f99fc8da99990a2633281de8fdbdf05a6bd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179118806318794c47d5ed640ca1af86d9aaaee773f99fc8da99990a2633281de8fdbdf05a6bd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/eq85163p7rj7/images/01.webp",
+   "sha256": "0622919f515c37de37261497df124a3aa4ffc6a91d95872a1e6322bbbf185c41",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 200020,
+   "size_bytes": 200020
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/eq85163p7rj7/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "eq85163p7rj7",
+ "article_id": "eq85163p7rj7",
+ "source_url": "https://www.daangn.com/kr/buy-sell/eq85163p7rj7/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/eq85163p7rj7/",
+ "legacy_article_id": "1262036456",
+ "collected_at": "2026-10-09T17:37:24+09:00",
+ "http_status": 200,
+ "input_sources": [
+  {
+   "file": "붙여넣은 텍스트.txt",
+   "location": "line 120"
+  }
+ ],
+ "input_locations": [
+  "추가URL_20261009!line120"
+ ],
+ "collection_batch": "20261009_additional",
+ "text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "text_review_method": "Codex full body review; automated draft followed by source corrections",
+ "photo_overview_indices": [
+  1
+ ],
+ "photo_overview_method": "All new photographs inspected as contact sheets; no normal-condition guarantee",
+ "photo_reviewed_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 1,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "title": "아이폰 16 프로 256GB 화이트",
+ "price_text": "780000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 아이폰 16프로 256GB 화이트 색상이에요. 구성품은 사진에 보이는 박스와 휴대폰 본체입니다. 케이스와 필름 계속 끼고 사용해서 기스 전혀 없는 S급입니다 17나오기 바로 직전에 사 사용기간도 짧습니다.\n박스는 있으나 충전기는 따로 없습니다.\n배터리 성능은 88프로입니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 마포구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-05T19:29:22.779+09:00",
+ "boosted_at": "2026-11-05T19:29:22.779+09:00",
+ "favorite_count": 3,
+ "chat_count": 2,
+ "view_count": 39,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17938744647318bfcb9d9d99353bf9627e51a9aefd1f6426480c6a841fbc8748e0f22618f16410.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793874464734ab6f61004a4a3e6a2209eebfbe615f0a068a4949b7998087ec48462a320a14ff0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793874464736c17396933c86495dff998f045606c0d0656f9b1403d7caa379efc5f22c113b030.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179387446473852ca0e962a56fcf5abb3296525d00d405af28790a7d1197a2250c956b97ba4f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17938744647318bfcb9d9d99353bf9627e51a9aefd1f6426480c6a841fbc8748e0f22618f16410.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1286340942\\images\\01.webp",
+   "sha256": "126a3ad734d3c7025000b9e5cb9830b6ce24540cf71c97e8301766865575d8c8",
+   "size_bytes": 334310,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793874464734ab6f61004a4a3e6a2209eebfbe615f0a068a4949b7998087ec48462a320a14ff0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1286340942\\images\\02.webp",
+   "sha256": "a5261a7887473e84d90744603117335a338300b3e84bf0db7d7a517fc3d8dee7",
+   "size_bytes": 240212,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793874464736c17396933c86495dff998f045606c0d0656f9b1403d7caa379efc5f22c113b030.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1286340942\\images\\03.webp",
+   "sha256": "56870a972510c015596c1fca8a4b4c8997a55f21ca0293660d9080cf84d10239",
+   "size_bytes": 207302,
+   "width": 1320,
+   "height": 990
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179387446473852ca0e962a56fcf5abb3296525d00d405af28790a7d1197a2250c956b97ba4f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1286340942\\images\\04.webp",
+   "sha256": "8128c5209f45ae9f7bb67d8480765ca2d0a0f68660a7b29f5455f3a654a3a0e9",
+   "size_bytes": 214884,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/ypgb74m4nzje/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "ypgb74m4nzje",
+ "article_id": "ypgb74m4nzje",
+ "source_url": "https://www.daangn.com/kr/buy-sell/ypgb74m4nzje/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/ypgb74m4nzje/",
+ "legacy_article_id": "1286340942",
+ "input_locations": [
+  "line 126"
+ ],
+ "collected_at": "2026-11-07T23:15:45+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:15:45+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-256gb-%ED%99%94%EC%9D%B4%ED%8A%B8-ypgb74m4nzje/",
+  "dbId": "1286340942",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-256gb-%ED%99%94%EC%9D%B4%ED%8A%B8-ypgb74m4nzje/"
+ },
+ "photo_download_errors": []
+}

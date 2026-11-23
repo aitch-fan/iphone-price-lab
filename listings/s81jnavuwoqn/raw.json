@@ -1,0 +1,88 @@
+{
+ "title": "아이폰 15 프로 128GB 블랙",
+ "price_text": "570000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 128GB 블랙 \n상태s급 강화유리 케이스 \n기스하나없어요 교체수리이력없음\n배터리만 77프로 입니다\n ",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-02T15:21:20.517+09:00",
+ "boosted_at": "2026-11-02T15:21:20.516+09:00",
+ "favorite_count": 2,
+ "chat_count": 4,
+ "view_count": 53,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/bb8ef37b-537a-4165-8e17-e9fb01483e8f.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/f98ecec6-b256-4798-b08a-b6e0a3a81c55.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/2ee48f6f-41a3-4d8e-a9f7-34d3f0ee1a69.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/43759819-23e1-414c-bfd4-758d613593d8.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/bb8ef37b-537a-4165-8e17-e9fb01483e8f.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1284125559\\images\\01.webp",
+   "sha256": "4d6d21519bf0ffea7c3578c6321ce9e4f3836d90912896977341ff928922d35e",
+   "size_bytes": 185636,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/f98ecec6-b256-4798-b08a-b6e0a3a81c55.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1284125559\\images\\02.webp",
+   "sha256": "7351e6703682b128e09bd63df7877a3585fa7a3407f25a98aa4c20e903175ee2",
+   "size_bytes": 63478,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/2ee48f6f-41a3-4d8e-a9f7-34d3f0ee1a69.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1284125559\\images\\03.webp",
+   "sha256": "4907a8f4d0d41790770c06b5d33826a91c502978b6231b69fc73f6663b2d45aa",
+   "size_bytes": 76996,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/43759819-23e1-414c-bfd4-758d613593d8.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1284125559\\images\\04.webp",
+   "sha256": "567834a3d4c86f2754b1107517848e87d09f995d62a1b90fc165dab687f0bb24",
+   "size_bytes": 223960,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/s81jnavuwoqn/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "s81jnavuwoqn",
+ "article_id": "s81jnavuwoqn",
+ "source_url": "https://www.daangn.com/kr/buy-sell/s81jnavuwoqn/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/s81jnavuwoqn/",
+ "legacy_article_id": "1284125559",
+ "input_locations": [
+  "line 33"
+ ],
+ "collected_at": "2026-11-07T23:15:31+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:15:31+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-128gb-%EB%B8%94%EB%9E%99-s81jnavuwoqn/",
+  "dbId": "1284125559",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-128gb-%EB%B8%94%EB%9E%99-s81jnavuwoqn/"
+ },
+ "photo_download_errors": []
+}

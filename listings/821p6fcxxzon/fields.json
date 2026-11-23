@@ -1,0 +1,123 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 550000,
+  "capacity": 256,
+  "battery": 92,
+  "front_damage": null,
+  "back_damage": 0,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "풀박스; 모든 기능 정상",
+  "battery_cycles": null,
+  "color": "desert",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "display_spot",
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16프로"
+  },
+  "price": {
+   "source": "Chrome rendered product h3 + product JSON-LD",
+   "quote": "550000"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "아이폰16프로 256"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능92 프로"
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "화면 좌측 핫픽셀 1개 명시, 다른 기능 정상 문구와 구분.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\821p6fcxxzon\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "functional_defect": {
+   "source": "manual_text",
+   "quote": "화면 좌측 핫픽셀 1개 명시, 다른 기능 정상 문구와 구분.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\821p6fcxxzon\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "화면 좌측 핫픽셀 1개 명시, 다른 기능 정상 문구와 구분.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\821p6fcxxzon\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리한적없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리한적없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리한적없"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰16프로 256(급처) 데저트티타늄"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "back_damage": {
+   "source": "manual_text",
+   "quote": "화면 좌측 핫픽셀 1개 명시, 다른 기능 정상 문구와 구분.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\821p6fcxxzon\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "defect_types": {
+   "source": "manual_text",
+   "quote": "화면 좌측 핫픽셀 1개 명시, 다른 기능 정상 문구와 구분.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\821p6fcxxzon\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "side_damage: 미확인",
+  "back_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

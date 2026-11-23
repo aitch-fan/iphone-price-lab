@@ -1,0 +1,133 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 480000,
+  "capacity": 128,
+  "battery": 89,
+  "front_damage": 2,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 352,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "display_output",
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이스도 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": 1,
+  "cable_included": 1,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "480000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능은 89%"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이스도 같이"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "사이클 수는 352"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "박스도 같이 보관중입니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "⭐️급처완전할인 / 아이폰 16프로 128GB 화이트티타늄; 아이폰 16 프로 128GB 실버 모델이에요"
+  },
+  "front_damage": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "화면 안나오는곳",
+   "note": "원문 대조 보완"
+  },
+  "functional_defect": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "화면 안나오는곳",
+   "note": "원문 대조 보완"
+  },
+  "defect_types": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "화면 안나오는곳",
+   "note": "원문 대조 보완"
+  },
+  "back_damage": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "테두리,뒷판 ,카메라 파손,기스 하자 없어요",
+   "note": "원문 대조 보완"
+  },
+  "side_damage": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "테두리,뒷판 ,카메라 파손,기스 하자 없어요",
+   "note": "원문 대조 보완"
+  },
+  "third_party_repair": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "사설이력없음",
+   "note": "원문 대조 보완"
+  },
+  "cable_included": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "충전기 선 새거그대로있어요",
+   "note": "원문 대조 보완"
+  },
+  "case_included": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "케이스티파이 케이스도 같이드릴게요",
+   "note": "원문 대조 보완"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요",
+  "back_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요",
+  "side_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

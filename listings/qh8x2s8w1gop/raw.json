@@ -1,0 +1,76 @@
+{
+ "title": "아이폰 15 프로 블루 티타늄",
+ "price_text": "580000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 블루 티타늄 색상입니다\n액정에 생활 기스가 조금 있으니 사진 확인 부탁드려요\n\n- 배터리 성능 최대치 89%\n- 사이클 수 683회",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-23T15:48:03.590+09:00",
+ "boosted_at": "2026-10-23T15:48:03.589+09:00",
+ "favorite_count": 1,
+ "chat_count": 1,
+ "view_count": 19,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792738051453820b8d5fe0e550e6182f630c91cecd613382cfbf9453f821dde1a6626b223e3b0.jpg?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792738051445820b8d5fe0e550e6182f630c91cecd613382cfbf9453f821dde1a6626b223e3b0.jpg?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792738051437820b8d5fe0e550e6182f630c91cecd613382cfbf9453f821dde1a6626b223e3b0.jpg?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792738051453820b8d5fe0e550e6182f630c91cecd613382cfbf9453f821dde1a6626b223e3b0.jpg?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1276238103\\images\\01.webp",
+   "sha256": "c4611f0c49a9769dc79cb66f8e75fd27e5d13154a77bb2296d12e184f6a8008b",
+   "size_bytes": 263882,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792738051445820b8d5fe0e550e6182f630c91cecd613382cfbf9453f821dde1a6626b223e3b0.jpg?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1276238103\\images\\02.webp",
+   "sha256": "57db48df8b355a05a5b0a8dfb5931179ba178dd139b4ef49924cbc6fc5dc5d8f",
+   "size_bytes": 383214,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792738051437820b8d5fe0e550e6182f630c91cecd613382cfbf9453f821dde1a6626b223e3b0.jpg?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1276238103\\images\\03.webp",
+   "sha256": "1205a34376d8cd6a8471ddc7aaa8f549545b4d61b05859a7543a3a07afaf8a21",
+   "size_bytes": 394028,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/qh8x2s8w1gop/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "qh8x2s8w1gop",
+ "article_id": "qh8x2s8w1gop",
+ "source_url": "https://www.daangn.com/kr/buy-sell/qh8x2s8w1gop/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/qh8x2s8w1gop/",
+ "legacy_article_id": "1276238103",
+ "input_locations": [
+  "line 549"
+ ],
+ "collected_at": "2026-11-07T23:42:21+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:21+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%EB%B8%94%EB%A3%A8-%ED%8B%B0%ED%83%80%EB%8A%84-qh8x2s8w1gop/",
+  "dbId": "1276238103",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%EB%B8%94%EB%A3%A8-%ED%8B%B0%ED%83%80%EB%8A%84-qh8x2s8w1gop/"
+ },
+ "photo_download_errors": []
+}

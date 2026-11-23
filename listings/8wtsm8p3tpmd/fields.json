@@ -1,0 +1,149 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 380000,
+  "capacity": 128,
+  "battery": 85,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "박스 있; 모든 기능 정상",
+  "battery_cycles": 800,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "display_line_dead_pixels",
+  "first_use_month": "2024-08",
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null,
+  "sale_scope": "phone_parts"
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "380000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128G"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "구성품 박스 있습니다"
+  },
+  "functional_defect": {
+   "source": "manual_text",
+   "quote": "화면 녹색 줄 / 하단 데드셀 / 부품용",
+   "note": "일반 정상 진술의 액정 예외 우선. 찍힘/깨짐 없음만으로 미세기스0까지 추정하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15프로 128G 블랙 (패널고장); 아이폰 15 프로 128GB 블랙 티타늄 색상이에요"
+  },
+  "defect_types": {
+   "source": "manual_text",
+   "quote": "화면 녹색 줄 / 하단 데드셀 / 부품용",
+   "note": "일반 정상 진술의 액정 예외 우선. 찍힘/깨짐 없음만으로 미세기스0까지 추정하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "sale_scope": {
+   "source": "manual_text",
+   "quote": "화면 녹색 줄 / 하단 데드셀 / 부품용",
+   "note": "일반 정상 진술의 액정 예외 우선. 찍힘/깨짐 없음만으로 미세기스0까지 추정하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery": {
+   "source": "manual_photo",
+   "quote": "사진 성능최대치85% / 사이클수800 / 최초사용2024-08",
+   "note": "해당 게시글 사진의 표시값. 촬영일/기기·게시글 동일성·관측일 실측 일치는 독립 인증되지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\raw.json",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\images\\10.webp",
+   "photo_sha256": "192fef9e90626a2e741c9993937488513f99eac6d78ab09ebc21ab42604794cf"
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "사진 성능최대치85% / 사이클수800 / 최초사용2024-08",
+   "note": "해당 게시글 사진의 표시값. 촬영일/기기·게시글 동일성·관측일 실측 일치는 독립 인증되지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\raw.json",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\images\\10.webp",
+   "photo_sha256": "192fef9e90626a2e741c9993937488513f99eac6d78ab09ebc21ab42604794cf"
+  },
+  "first_use_month": {
+   "source": "manual_photo",
+   "quote": "사진 성능최대치85% / 사이클수800 / 최초사용2024-08",
+   "note": "해당 게시글 사진의 표시값. 촬영일/기기·게시글 동일성·관측일 실측 일치는 독립 인증되지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\raw.json",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1289264858\\images\\10.webp",
+   "photo_sha256": "192fef9e90626a2e741c9993937488513f99eac6d78ab09ebc21ab42604794cf"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

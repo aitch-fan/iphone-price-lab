@@ -1,0 +1,64 @@
+{
+ "title": "(리퍼미사용)애플 아이폰 16 블랙 256GB",
+ "price_text": "750000.0",
+ "price_source": "public_html:product.price",
+ "description": "10/20일 수령 후 미사용, 풀리퍼 아이폰 16 블랙 256GB입니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-24T12:58:46.580+09:00",
+ "boosted_at": "2026-11-06T18:08:12.846+09:00",
+ "favorite_count": 12,
+ "chat_count": 8,
+ "view_count": 126,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17928142372704a4a83356a443ba73ab511ac8b10e6f08bc181f95e60a25aac412435a8a277080.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792814237275830615d9cb54cfbe4312d513de86c74aaf42f12e4509d5df298c269a9961fa7b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17928142372704a4a83356a443ba73ab511ac8b10e6f08bc181f95e60a25aac412435a8a277080.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1276824192\\images\\01.webp",
+   "sha256": "d346a99461f0b8fcda56b0c872ba2c8d8083c2aa754551ba8615154001593f8d",
+   "size_bytes": 72678,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792814237275830615d9cb54cfbe4312d513de86c74aaf42f12e4509d5df298c269a9961fa7b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1276824192\\images\\02.webp",
+   "sha256": "4a2787bc75df50e65d9fd93d82657b2a9866b1905efb0da3cc3c475b8cd8420d",
+   "size_bytes": 63916,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/cn2cxqf2a5om/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "cn2cxqf2a5om",
+ "article_id": "cn2cxqf2a5om",
+ "source_url": "https://www.daangn.com/kr/buy-sell/cn2cxqf2a5om/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/cn2cxqf2a5om/",
+ "legacy_article_id": "1276824192",
+ "input_locations": [
+  "user_message_url 21"
+ ],
+ "collected_at": "2026-11-09T18:11:56+09:00",
+ "collection_batch": "user_urls_20261109",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-09T18:11:56+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EB%A6%AC%ED%8D%BC%EB%AF%B8%EC%82%AC%EC%9A%A9-%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-16-%EB%B8%94%EB%9E%99-256gb-cn2cxqf2a5om/",
+  "dbId": "1276824192",
+  "href": "https://www.daangn.com/kr/buy-sell/%EB%A6%AC%ED%8D%BC%EB%AF%B8%EC%82%AC%EC%9A%A9-%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-16-%EB%B8%94%EB%9E%99-256gb-cn2cxqf2a5om/"
+ },
+ "photo_download_errors": []
+}

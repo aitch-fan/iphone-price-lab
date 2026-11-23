@@ -1,0 +1,63 @@
+{
+ "title": "아이폰16 블루 256",
+ "price_text": "620000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰16 블루 256\n\n용량 : 256\n사이클수 : 469\n배터리효율 : 84\n구성품 : 아이폰, 충전케이블\n\n케이스끼고 깨끗하게 사용했어요!\n작동 모두 잘 되고 하자 없습니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 성북구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-12T21:54:14.014+09:00",
+ "boosted_at": "2026-11-18T09:05:18.073+09:00",
+ "favorite_count": 24,
+ "chat_count": 5,
+ "view_count": 337,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794484544089e0cb90330b161cac6edd8c5a23151d0333e840ef64a8d4d4954a2ac4e04bc2440.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794484544097027ce06292b15c320173b15e1ff9fccb462864c4a5ff1818fbb0ee3c6d246c150.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794484544089e0cb90330b161cac6edd8c5a23151d0333e840ef64a8d4d4954a2ac4e04bc2440.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1291017441\\images\\01.webp",
+   "sha256": "65293715e079df8ffbf3bf6076d815bc9911d8cb8452c16a9dff24c1828524f5",
+   "size_bytes": 59924,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794484544097027ce06292b15c320173b15e1ff9fccb462864c4a5ff1818fbb0ee3c6d246c150.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1291017441\\images\\02.webp",
+   "sha256": "18bacd1efbb8da06a8245de8cd3702f06e47d846aea51e23e03521984801805a",
+   "size_bytes": 72122,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/54yyn8ugtx3a/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "54yyn8ugtx3a",
+ "article_id": "54yyn8ugtx3a",
+ "source_url": "https://www.daangn.com/kr/buy-sell/54yyn8ugtx3a/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/54yyn8ugtx3a/",
+ "legacy_article_id": "1291017441",
+ "input_locations": [
+  "오늘 제출 15"
+ ],
+ "collected_at": "2026-11-21T01:11:48+09:00",
+ "collection_batch": "user_urls_20261121",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-21T01:11:48+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016-%EB%B8%94%EB%A3%A8-256-54yyn8ugtx3a/",
+  "dbId": "1291017441"
+ },
+ "photo_download_errors": []
+}

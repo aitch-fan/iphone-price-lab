@@ -1,0 +1,129 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 900000,
+  "capacity": 256,
+  "battery": 86,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "수리 이력 X",
+  "battery_cycles": 511,
+  "color": "black",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "900000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리 이력 X"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리 이력 X"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리 이력 X"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리 이력 X"
+  },
+  "front_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "액정이나 카메라 후면 기스 전혀없습니다"
+  },
+  "back_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "액정이나 카메라 후면 기스 전혀없습니다"
+  },
+  "box": {
+   "source": "description",
+   "quote": "사진에는 없지만 박스도 있어요"
+  },
+  "battery": {
+   "source": "photo:5",
+   "quote": "성능 최대치 86%"
+  },
+  "battery_cycles": {
+   "source": "photo:5",
+   "quote": "사이클 수 511"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "고장 및 기능 이상 X"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "블랙 특성상 테투리와 충전부 점같은 미세한 흔적이 있어 저렴하게 드립니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 256GB 블랙 최상급; 아이폰 16 프로 256GB 블랙 판매합니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [],
+ "needs_review": false,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_photo_review+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: 항상 케이스 씌우고 사용하였습다 다른 정보는 사진 참조 부탁드립니다",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "4ne5mq6mh52z",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

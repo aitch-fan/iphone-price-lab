@@ -1,0 +1,122 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 310000,
+  "capacity": 128,
+  "battery": null,
+  "front_damage": 2,
+  "back_damage": 2,
+  "side_damage": null,
+  "box": 0,
+  "third_party_repair": 1,
+  "note": "",
+  "battery_cycles": null,
+  "color": null,
+  "battery_replaced": 1,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "310000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128기가"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 왼쪽 밑에 깨짐으로 "
+  },
+  "back_damage": {
+   "source": "description",
+   "quote": "후면 유리 파손 있습니다"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "배터리는 사설에서 한 번 갈았습니다 / 구성품 단품 / 다른 성능 문제 없습니다",
+   "note": "외부 유리 파손과 터치/카메라 기능 정상 판매자 진술을 구분. 교체 배터리 성능은 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290719795\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_replaced": {
+   "source": "manual_text",
+   "quote": "배터리는 사설에서 한 번 갈았습니다 / 구성품 단품 / 다른 성능 문제 없습니다",
+   "note": "외부 유리 파손과 터치/카메라 기능 정상 판매자 진술을 구분. 교체 배터리 성능은 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290719795\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "배터리는 사설에서 한 번 갈았습니다 / 구성품 단품 / 다른 성능 문제 없습니다",
+   "note": "외부 유리 파손과 터치/카메라 기능 정상 판매자 진술을 구분. 교체 배터리 성능은 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290719795\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "functional_defect": {
+   "source": "manual_text",
+   "quote": "배터리는 사설에서 한 번 갈았습니다 / 구성품 단품 / 다른 성능 문제 없습니다",
+   "note": "외부 유리 파손과 터치/카메라 기능 정상 판매자 진술을 구분. 교체 배터리 성능은 미확인.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290719795\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

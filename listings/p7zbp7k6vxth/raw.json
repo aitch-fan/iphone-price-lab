@@ -1,0 +1,61 @@
+{
+ "title": "아이폰15프로 1테라 실버 자급제",
+ "price_text": "850000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 화이트 색상의 아이폰 15 프로 1TB 모델이에요\n사진에서 보이는 구성품 (미사용 정품케이블) 그대로 보내드려요\n새 제품 가격은 부담스러웠던 분들께 좋은 기회일 거예요\n대용량이라 문서 작업이나 영상 시청 등 다용도로 활용하기 좋은 스마트폰입니다\n\n\n\n상기 내용은 AI설명 입니다~!😊\n자급제로 구매했었고 갤럭시와 투폰사용자라 실사용 많지 않았기에 특별한 상처나 기스 없고, 밧데리성능 79% 입니다. \n수리내역 일절 없는 상태이며 완충시 하루는 무난히 사용가능하며 제 기준 보통 아이폰 정품 배터리 교체는 65%정도에 해왔으나 더이상 업무적으로 애플폰이 필요 없게되어 판매 결정 하였습니다. \n대용량 아이폰 저렴하게 판매하오니 직거래만 하고 가격 시세비례 낮게 책정하여 흥정은 죄송합니다. \n혹시 택배거래 원하신다면 선금+GS편의점반값택배 가능합니다. 감사합니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-26T06:23:01.901+09:00",
+ "boosted_at": "2026-08-26T06:23:01.900+09:00",
+ "favorite_count": 3,
+ "chat_count": 1,
+ "view_count": 27,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/17876926589849c8c02bf378bc3f8ed8060821938e893e5f21f720699acb2481f71d7c51654a60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787692658991b32f1ee8c588f434d259c5c2a89bf3ace212ec4aa80bd40e515ed45820cf52c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/17876926589849c8c02bf378bc3f8ed8060821938e893e5f21f720699acb2481f71d7c51654a60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/p7zbp7k6vxth/images/01_a1bc7b26fe07.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 80114,
+   "sha256": "0ddd075bdd9f8af272f8ffd58b8299b8f96a47e70346b1a3a6efd2db712be428"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787692658991b32f1ee8c588f434d259c5c2a89bf3ace212ec4aa80bd40e515ed45820cf52c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/p7zbp7k6vxth/images/02_801f36f4dab3.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 103204,
+   "sha256": "1c1fc9be0251565c34dddbd3989581ff137a786299dd0d2e8701b007115b744e"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/p7zbp7k6vxth/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "p7zbp7k6vxth",
+ "article_id": "p7zbp7k6vxth",
+ "source_url": "https://www.daangn.com/kr/buy-sell/p7zbp7k6vxth/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/p7zbp7k6vxth/?share=true",
+ "input_locations": [
+  "조민서!D218"
+ ],
+ "collected_at": "2026-10-06T16:45:52+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

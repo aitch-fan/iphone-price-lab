@@ -1,0 +1,122 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 480000,
+  "capacity": 128,
+  "battery": 81,
+  "front_damage": 1,
+  "back_damage": 2,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": null,
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 Pro"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "480000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 81%"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "화면이랑 외부 생활기스 많음"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "수리·침수 이력이 없고 기능 모두 정상"
+  },
+  "back_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "뒷유리만 파손 상태, 화면이랑 외부 생활기스 많음; 수리·침수 이력이 없고 기능 모두 정상",
+   "note": "원문에 명시된 부위·손상 또는 수리 내용을 보완. 필름 파손은 본체 파손과 구분"
+  },
+  "third_party_repair": {
+   "source": "title/description:Codex_final_reaudit_20261012",
+   "quote": "아이폰 15 Pro 128GB\n아이폰 15 프로 128GB, 배터리 81%, \n뒷유리만 파손 상태, 화면이랑 외부 생활기스 많음.\n수리·침수 이력이 없고 기능 모두 정상.",
+   "note": "전체 수리 이력 없음이라는 판매자 진술 / 검수 해석: 수리·침수 이력 없"
+  },
+  "battery_replaced": {
+   "source": "title/description:Codex_final_reaudit_20261012",
+   "quote": "아이폰 15 Pro 128GB\n아이폰 15 프로 128GB, 배터리 81%, \n뒷유리만 파손 상태, 화면이랑 외부 생활기스 많음.\n수리·침수 이력이 없고 기능 모두 정상.",
+   "note": "전체 수리 이력 없음이라는 판매자 진술 / 검수 해석: 수리·침수 이력 없"
+  },
+  "display_replaced": {
+   "source": "title/description:Codex_final_reaudit_20261012",
+   "quote": "아이폰 15 Pro 128GB\n아이폰 15 프로 128GB, 배터리 81%, \n뒷유리만 파손 상태, 화면이랑 외부 생활기스 많음.\n수리·침수 이력이 없고 기능 모두 정상.",
+   "note": "전체 수리 이력 없음이라는 판매자 진술 / 검수 해석: 수리·침수 이력 없"
+  },
+  "camera_replaced": {
+   "source": "title/description:Codex_final_reaudit_20261012",
+   "quote": "아이폰 15 Pro 128GB\n아이폰 15 프로 128GB, 배터리 81%, \n뒷유리만 파손 상태, 화면이랑 외부 생활기스 많음.\n수리·침수 이력이 없고 기능 모두 정상.",
+   "note": "전체 수리 이력 없음이라는 판매자 진술 / 검수 해석: 수리·침수 이력 없"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "side_damage: 미확인",
+  "원문에 명시된 부위·손상 또는 수리 내용을 보완. 필름 파손은 본체 파손과 구분",
+  "전체 수리 이력 없음이라는 판매자 진술"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "2nhibrb6idab",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

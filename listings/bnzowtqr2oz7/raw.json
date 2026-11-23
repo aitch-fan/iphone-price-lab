@@ -1,0 +1,97 @@
+{
+ "title": "아이폰 15 256가가",
+ "price_text": "520000.0",
+ "price_source": "public_html:product.price",
+ "description": "보증종료\n배터리 85%\n수리이력 없으며 모든 기능 정상입니다\n액정 무기스\n바디 후면 기스 안보입니다\n기기 단품입니다\n사당역 직거래합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 용산구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-11T11:23:48.851+09:00",
+ "boosted_at": "2026-10-11T11:23:48.850+09:00",
+ "favorite_count": 8,
+ "chat_count": 4,
+ "view_count": 69,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17916852794363f3e662fe8219c1cdac6e087939a6c94e15797a87e01b4f3484fef1be86b50e60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791685279444edc3a65f3948d247256026822776ed26d28cdf126e5330aed6d84c0e1838bd200.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179168527945183248811b5cc0c8324e88df00f18815e98071580add53b17a7c90307f2fc2b990.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17916852794589889b79a86ad32fa8c495e910d5a60c811791d43017ccc5c76a7e74aec577f480.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17916852794363f3e662fe8219c1cdac6e087939a6c94e15797a87e01b4f3484fef1be86b50e60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1266767040\\images\\01.webp",
+   "sha256": "c1e3ac2b29faa1da700216d7411e2c91557da22fbd481a5dc072dc5da50e70de",
+   "size_bytes": 322456,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791685279444edc3a65f3948d247256026822776ed26d28cdf126e5330aed6d84c0e1838bd200.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1266767040\\images\\02.webp",
+   "sha256": "d494a18085146dc9354b15a3be82d79ba17c8dd07f5dd82c9482edd24fbf69d8",
+   "size_bytes": 247968,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179168527945183248811b5cc0c8324e88df00f18815e98071580add53b17a7c90307f2fc2b990.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1266767040\\images\\03.webp",
+   "sha256": "6e5991d4087da04a7473b82833811c03c90b62c758291c5e5e23125569cd61b6",
+   "size_bytes": 159360,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17916852794589889b79a86ad32fa8c495e910d5a60c811791d43017ccc5c76a7e74aec577f480.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1266767040\\images\\04.webp",
+   "sha256": "2f5d8983c8faa60964f6ab94748bb0fbce04490b8663d763c9856409da8e2208",
+   "size_bytes": 120086,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/bnzowtqr2oz7/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "bnzowtqr2oz7",
+ "article_id": "bnzowtqr2oz7",
+ "source_url": "https://www.daangn.com/kr/buy-sell/bnzowtqr2oz7/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/bnzowtqr2oz7/",
+ "legacy_article_id": "1266767040",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 1,
+   "row": 15,
+   "column": 2,
+   "reported_model": "15pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1266767040?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:17:27+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:17:27+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-256%EA%B0%80%EA%B0%80-bnzowtqr2oz7/",
+  "dbId": "1266767040",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-256%EA%B0%80%EA%B0%80-bnzowtqr2oz7/"
+ },
+ "photo_download_errors": []
+}

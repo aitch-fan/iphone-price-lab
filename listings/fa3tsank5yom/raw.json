@@ -1,0 +1,79 @@
+{
+ "title": "iPhone 15 Pro 스페이스 그레이 팔아요",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "핸드폰을 바꾸고 나서 필요가 없어졌어요.\n앞뒤 액정 깨져 있어용\n사진참고!\n자세한 건 채팅 주세요~~\n중고 특성상 반품은 어려워요😊",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-25T03:20:39.408+09:00",
+ "boosted_at": "2026-08-25T03:20:39.406+09:00",
+ "favorite_count": 0,
+ "chat_count": 3,
+ "view_count": 98,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787595622337a066f340908f613c5a2cfb747bc37c0a57815aa2de1617a817b304d64bac04190.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787595622342f417d2cdde1a289a20a6ced087f7557cfdf41d2b78b8207606175083e2534cb10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787595622346b312fa3e2e50309f2978d877f7b4b3d93ae83a15f2cb60c71f890a600c8d2f430.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787595622337a066f340908f613c5a2cfb747bc37c0a57815aa2de1617a817b304d64bac04190.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/fa3tsank5yom/images/01_bee6bee5b580.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 228184,
+   "sha256": "d882e3f6b38d2eadac3e139473ba571a3598f61f8422b130da7597e64734ded4"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787595622342f417d2cdde1a289a20a6ced087f7557cfdf41d2b78b8207606175083e2534cb10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/fa3tsank5yom/images/02_f6804e770d0a.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 249286,
+   "sha256": "188dfbec66e07c8f0f2bd73a445f227249efeb137455850fb8d0710d81a9b8d1"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787595622346b312fa3e2e50309f2978d877f7b4b3d93ae83a15f2cb60c71f890a600c8d2f430.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/fa3tsank5yom/images/03_c9e1d34b3a24.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 385624,
+   "sha256": "c33ab49fea041faa91d733fcd12497575b821a5dad4e12ec6a9fac0aeecb225e"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/fa3tsank5yom/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "fa3tsank5yom",
+ "article_id": "fa3tsank5yom",
+ "source_url": "https://www.daangn.com/kr/buy-sell/fa3tsank5yom/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/fa3tsank5yom/?share=true",
+ "input_locations": [
+  "조민서!D11"
+ ],
+ "collected_at": "2026-10-06T16:27:17+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  2,
+  3
+ ],
+ "review_batch_keys": [
+  "photo_reviews_batch3.json:fa3tsank5yom"
+ ],
+ "battery_screen_manufacture_month": "2023-09",
+ "battery_screen_first_use_month": "2024-01",
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

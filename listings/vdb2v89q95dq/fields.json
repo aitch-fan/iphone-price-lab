@@ -1,0 +1,112 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 600000,
+  "capacity": 128,
+  "battery": 88,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 500,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "600000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128g"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "구성품은 사진에 보이는 본체와 박스입니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "애플 아이폰 16 128g 블랙팝니다"
+  },
+  "battery": {
+   "source": "image:2:Codex_reaudit_20261011",
+   "quote": "사진 2 직접 판독: battery=88",
+   "note": "",
+   "path": "~\\Documents\\ChatGPT\\산업수학 프로젝트\\outputs\\01a10f3e-a87a-7ed0-aeb4-0879327d27de\\jominseo\\articles\\vdb2v89q95dq\\images\\02_d52e14bff255.webp"
+  },
+  "battery_cycles": {
+   "source": "image:2:Codex_reaudit_20261011",
+   "quote": "사진 2 직접 판독: battery_cycles=500",
+   "note": "",
+   "path": "~\\Documents\\ChatGPT\\산업수학 프로젝트\\outputs\\01a10f3e-a87a-7ed0-aeb4-0879327d27de\\jominseo\\articles\\vdb2v89q95dq\\images\\02_d52e14bff255.webp"
+  },
+  "other_cosmetic_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "나름 깔끔하게 쓴다곤 했는데 곳곳 흠집이 있네요 감안해서 싸게 올려봅니다",
+   "note": "본문에 명시된 경미한 손상. 정확한 부위가 없거나 카메라 링 등 기타 부위로만 기록. 심한 정도로 임의 상향하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "본문에 명시된 경미한 손상. 정확한 부위가 없거나 카메라 링 등 기타 부위로만 기록. 심한 정도로 임의 상향하지 않음"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "vdb2v89q95dq",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

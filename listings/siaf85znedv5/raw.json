@@ -1,0 +1,100 @@
+{
+ "title": "아이폰 15 프로 화이트 512GB",
+ "price_text": "570000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 화이트 색상의 아이폰 15 프로 512GB 모델이에요 배터리 성능 86퍼입니다\n\n사진으로 보시는 것처럼 세 개의 카메라 렌즈가 특징이며, 뛰어난 성능을 자랑하는 스마트폰입니다. 선물하기에도 좋은 매력적인 제품이에요\n\n충전선 있고 구성품 모두 포함된 풀박스\n\n사설수리 이력 없습니다\n\n케이스 보호필름 장척하고 사용해서 깨끗상태 유지입니다\n\n다만 0.9배 이하 및 3배 이상 카메라는 문제 없는데 그 사이 배율은 카메라에 마지막 사진처럼 멍이 있어 싸게 올립니다(렌즈 세개 중 하나가 아마 문제가 있나 싶습니다) 참고해주세요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-13T17:18:42.993+09:00",
+ "boosted_at": "2026-11-04T01:44:49.910+09:00",
+ "favorite_count": 14,
+ "chat_count": 10,
+ "view_count": 552,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789287358345af4e51b0438422d9cb9650266ce214ac614ab48f3d5f06ecd826e54eb970c8bd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178928738769738a11afd1650536295a90af18aa8d89e8d79b3e3a22e8890f7ecf62de730112d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789287649611729b955f769ee47a658b2167666a3ca20ecbf978895325b0d8ee66e46c58ad590.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789287673514d2a0902f557cdd3c66cb40fa1d1d6e60b043b2ab572bdadcc68d76d8da4ce0100.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178928767351802c7fe8228c07d5a444675a4a35558251edd24585da3c78dc05ced6fd1085b8f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789287358345af4e51b0438422d9cb9650266ce214ac614ab48f3d5f06ecd826e54eb970c8bd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1246298713\\images\\01.webp",
+   "sha256": "c2b384d355f6f2e2c58b96cbeecad262e721a0db29fb1107c915b19aac2ab5e9",
+   "size_bytes": 152822,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178928738769738a11afd1650536295a90af18aa8d89e8d79b3e3a22e8890f7ecf62de730112d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1246298713\\images\\02.webp",
+   "sha256": "a4a17c762686214e4fe3918610d1301a1a829e407d50942f2921b1134a893b11",
+   "size_bytes": 45776,
+   "width": 664,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789287649611729b955f769ee47a658b2167666a3ca20ecbf978895325b0d8ee66e46c58ad590.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1246298713\\images\\03.webp",
+   "sha256": "c64ca88cec3e28426f58335386744c0c306dd20ea5777b61e3611519f2b5b225",
+   "size_bytes": 161924,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789287673514d2a0902f557cdd3c66cb40fa1d1d6e60b043b2ab572bdadcc68d76d8da4ce0100.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1246298713\\images\\04.webp",
+   "sha256": "030345edbbc27afa59c79b1c74f5cf7a6f5fcc09821559295fdd7103c89a71cd",
+   "size_bytes": 615460,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178928767351802c7fe8228c07d5a444675a4a35558251edd24585da3c78dc05ced6fd1085b8f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1246298713\\images\\05.webp",
+   "sha256": "ccec309b59deb55b723b40713579fadd5b08e9c6e40f9bde35cc764b7e4a1a2c",
+   "size_bytes": 542038,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/siaf85znedv5/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "siaf85znedv5",
+ "article_id": "siaf85znedv5",
+ "source_url": "https://www.daangn.com/kr/buy-sell/siaf85znedv5/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/siaf85znedv5/",
+ "legacy_article_id": "1246298713",
+ "input_locations": [
+  "line 1094"
+ ],
+ "collected_at": "2026-11-07T23:45:07+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:45:07+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%ED%99%94%EC%9D%B4%ED%8A%B8-512gb-siaf85znedv5/",
+  "dbId": "1246298713",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%ED%99%94%EC%9D%B4%ED%8A%B8-512gb-siaf85znedv5/"
+ },
+ "photo_download_errors": []
+}

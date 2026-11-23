@@ -1,0 +1,52 @@
+{
+ "title": "새 제품 Apple iPhone 15 블랙 128기가",
+ "price_text": "780000.0",
+ "price_source": "public_html:product.price",
+ "description": "iPhone 15 블랙 128기가 새제품 \n판매합니다. 포장도 안뜯은 새거\n쿠팡 최저가 90\n전 80만원 판매합니다.\n흥정 에눌 불가합니다.\n거래는 까치산역 근처에서 합니다.\n직거래만 가능해요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-22T09:21:30.948+09:00",
+ "boosted_at": "2026-10-29T16:25:22.193+09:00",
+ "favorite_count": 5,
+ "chat_count": 0,
+ "view_count": 131,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178998969296549fccaab7f11a4f3a9df49575f24ac6ec316f33dbecd5d69e45fff948e4969360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178998969296549fccaab7f11a4f3a9df49575f24ac6ec316f33dbecd5d69e45fff948e4969360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1252469521\\images\\01.webp",
+   "sha256": "a101595ecf010c3ebc6bf722b0d3a85a6c4359bcd41c8940480207931c96a27c",
+   "size_bytes": 126548,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/97so4ci11i2q/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "97so4ci11i2q",
+ "article_id": "97so4ci11i2q",
+ "source_url": "https://www.daangn.com/kr/buy-sell/97so4ci11i2q/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/97so4ci11i2q/",
+ "legacy_article_id": "1252469521",
+ "input_locations": [
+  "line 1088"
+ ],
+ "collected_at": "2026-11-07T23:45:05+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:45:05+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%83%88-%EC%A0%9C%ED%92%88-apple-iphone-15-%EB%B8%94%EB%9E%99-128%EA%B8%B0%EA%B0%80-97so4ci11i2q/",
+  "dbId": "1252469521",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%83%88-%EC%A0%9C%ED%92%88-apple-iphone-15-%EB%B8%94%EB%9E%99-128%EA%B8%B0%EA%B0%80-97so4ci11i2q/"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,113 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 890000,
+  "capacity": 256,
+  "battery": 100,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "blue",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "890000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 교체 (효율 100%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "-애플 정품 박스 같이 드리나 충전선은 잃어버려 사용하던 C to C 호환 충전선으로 드립니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15 프로 256GB 블루티타늄 (배터리 100% / 외관 S급); 아이폰 15 프로 256GB 블루티타늄 모델; 배터리 효율 100%에 외관 상태 깨끗하고 단종된 블루티타늄 256GB 모델이라 충분히 메리트 있는 제품입니다"
+  },
+  "functional_defect": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "센터에서 전체 점검도 함께 받았으며, 이상 없음 진단 받았습니다"
+  },
+  "front_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스나 찍힘 없이 깨끗합니다"
+  },
+  "back_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스나 찍힘 없이 깨끗합니다"
+  },
+  "side_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "구매 직후부터 케이스티파이 케이스 사용했고, 사생활보호 강화유리 사용하여 기스나 찍힘 없이 깨끗합니다; 카메라도 강화유리 사용하여 찍힘 없고 상태 좋습니다; 배터리 효율 100%에 외관 상태 깨끗하고 단종된 블루티타늄 256GB 모델이라 충분히 메리트 있는 제품입니다",
+   "note": "전체 외관 무기스 진술에서 누락된 부위 보완"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인",
+  "전체 외관 무기스 진술에서 누락된 부위 보완"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "cable_included: -애플 정품 박스 같이 드리나 충전선은 잃어버려 사용하던 C to C 호환 충전선으로 드립니다",
+  "case_included": null,
+  "cable_included": 1,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "7ivkv9sre5du",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "title": "(리퍼 미사용) 아이폰16프로 화이트 티타늄 256GB",
+ "price_text": "1150000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰16프로 256GB 화이트 티타늄\n\n26/09/22 리퍼폰 수령함\n화면 스티커도 안뗐습니다.\n\n\n까치산역 마곡역 직거래만 합니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-22T12:04:19.378+09:00",
+ "boosted_at": "2026-09-22T12:04:19.377+09:00",
+ "favorite_count": 0,
+ "chat_count": 2,
+ "view_count": 12,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/6fa20796-a124-4ccc-8dde-62662d8755e8.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/6bdc98ba-33ed-463e-8147-b42198c8b1d2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/6fa20796-a124-4ccc-8dde-62662d8755e8.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/w27puj68vn1s/images/01_fd3f04a1ba45.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 374968,
+   "sha256": "d2f9b0216d2cb349ee9c9b3890fa762db5c2f773bb26b33e4d5ad5d5386f5452"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/6bdc98ba-33ed-463e-8147-b42198c8b1d2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/w27puj68vn1s/images/02_517480d3d2ad.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 647346,
+   "sha256": "0b0a7d19b2f523dbe679191516445edda6b633ef56fc547137ad50bc9a27139e"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/w27puj68vn1s/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "w27puj68vn1s",
+ "article_id": "w27puj68vn1s",
+ "source_url": "https://www.daangn.com/kr/buy-sell/w27puj68vn1s/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/w27puj68vn1s/?share=true",
+ "input_locations": [
+  "조민서!F274"
+ ],
+ "collected_at": "2026-10-06T16:48:54+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 660000,
+  "capacity": 256,
+  "battery": 86,
+  "front_damage": 2,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "display_spot",
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "660000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256gb"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리성능 86%"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리한 적 x"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리한 적 x"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리한 적 x"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리한 적 x"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16프로 256gb 네추럴티타늄"
+  },
+  "front_damage": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "우측 상단 작은 멍 있음.",
+   "note": "원문 대조 보완"
+  },
+  "functional_defect": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "우측 상단 작은 멍 있음.",
+   "note": "원문 대조 보완"
+  },
+  "defect_types": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "우측 상단 작은 멍 있음.",
+   "note": "원문 대조 보완"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 보호필름 하자와 기기 하자 구분 필요",
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

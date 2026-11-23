@@ -1,0 +1,119 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 650000,
+  "capacity": 256,
+  "battery": 85,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "수리이력 x; 박스있",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "650000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "아이폰15프로 256"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 용량 85%"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리이력 x"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리이력 x"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리이력 x"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리이력 x"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "박스있음"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정에 생활기스 다수 있습니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15프로 256 티타늄화이트"
+  },
+  "other_cosmetic_damage": {
+   "source": "manual_text_review_20261109",
+   "quote": "위 아래 각각 기스있고",
+   "note": "위아래 위치가 측면인지 상하단인지 본문만으로 확대하지 않음."
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+all_photo_overview+selected_original_size_review",
+ "review_metadata": {
+  "review_date_kst": "2026-11-09",
+  "text_reviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "photos_all_overviewed": true,
+  "photo_scope": "All150 new photos overviewed; selected originals reopened for evidence. Not exhaustive physical function, fine-scratch or serial verification.",
+  "condition_notes": "",
+  "training_hold_reason": null
+ }
+}

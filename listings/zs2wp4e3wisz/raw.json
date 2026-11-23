@@ -1,0 +1,85 @@
+{
+ "title": "아이폰15 핑크 128gb / 배터리 82",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "배터리 성능 82%\n\n모서리,카메라 렌즈 옆 찍힘 빼고 기스나 흠집 없이 깨끗합니다.\n카메라 렌즈는 멀쩡해서, 촬영시 문제 없습니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 서대문구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-22T09:15:15.429+09:00",
+ "boosted_at": "2026-09-23T11:14:00.803+09:00",
+ "favorite_count": 7,
+ "chat_count": 2,
+ "view_count": 115,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790035944746c771524118a23d42d8e348971f0f7055db3f8ca234d6582eecf54aa2af3b1e6b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790035934198582e8670943d225b5a7553e3ee05139d46092adf3eba5b815572f5a63f1ea33b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17900359342012144d963a64267c69704d0c6e92549e0bbe31ba3333822c05d1d1844e82ea94e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790035944746c771524118a23d42d8e348971f0f7055db3f8ca234d6582eecf54aa2af3b1e6b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1252466327\\images\\01.webp",
+   "sha256": "3713a2b3097defbc9ea8be0188439c7ea28f539f185ce71ca9fa21349f32f54f",
+   "size_bytes": 71358,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790035934198582e8670943d225b5a7553e3ee05139d46092adf3eba5b815572f5a63f1ea33b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1252466327\\images\\02.webp",
+   "sha256": "363b4ed0326db84f8bd77c9e366e91e032ee88719be6af6522058ba71e438826",
+   "size_bytes": 45210,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17900359342012144d963a64267c69704d0c6e92549e0bbe31ba3333822c05d1d1844e82ea94e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1252466327\\images\\03.webp",
+   "sha256": "b38fe22c8c0f2a280858f6cdb81dac78fa858a81cf57fb65bea3d5d4b90e556e",
+   "size_bytes": 92446,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/zs2wp4e3wisz/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "zs2wp4e3wisz",
+ "article_id": "zs2wp4e3wisz",
+ "source_url": "https://www.daangn.com/kr/buy-sell/zs2wp4e3wisz/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/zs2wp4e3wisz/",
+ "legacy_article_id": "1252466327",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 6,
+   "column": 1,
+   "reported_model": "15",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1252466327?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:14+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:14+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-%ED%95%91%ED%81%AC-128gb-%EB%B0%B0%ED%84%B0%EB%A6%AC-82-zs2wp4e3wisz/",
+  "dbId": "1252466327",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-%ED%95%91%ED%81%AC-128gb-%EB%B0%B0%ED%84%B0%EB%A6%AC-82-zs2wp4e3wisz/"
+ },
+ "photo_download_errors": []
+}

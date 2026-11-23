@@ -1,0 +1,99 @@
+{
+ "title": "아이폰 16 프로 블랙 512GB S급",
+ "price_text": "850000.0",
+ "price_source": "public_html:product.price",
+ "description": "애플 아이폰 16 프로 블랙 색상이에요.\n512GB의 넉넉한 용량을 가지고 있어요.\n제품 박스도 함께 포함되어 있어요.\n고화질 영상 촬영을 즐기시는 분들께 추천해요.\n배터리성능 89퍼 \n필름, 케이스 끼고 1년반 썼어요\n기스없이 깨끗합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-05T21:01:29.241+09:00",
+ "boosted_at": "2026-11-10T16:16:32.880+09:00",
+ "favorite_count": 10,
+ "chat_count": 5,
+ "view_count": 181,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034651291eae55eb2fc643328eada7f3e154c442ae61a185bf0d9e02238042cf24046a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034650d958b9d15d5475edc9c4cadb39e69cec0dbe8f007bed54258e6cf7fb98ac186e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034633c0c38a632a5f5bfdde4af13be155a198e1b198a542b56eebe3e5a5c90b7f56960.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034639a5d542576dd434c043e410ef8425d68d0f6777464f8e3bcfc3696f18783b93c90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034645a833c8dbab410c484f370a27492078dcd05770070c5dbcd3c66cdb9b5a0042d20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034651291eae55eb2fc643328eada7f3e154c442ae61a185bf0d9e02238042cf24046a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1286402367\\images\\01.webp",
+   "sha256": "23c2e08040d3f5e0c5734b985a0f36edf55b1e0a22ceacf5788620aaa68ab3f9",
+   "size_bytes": 87450,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034650d958b9d15d5475edc9c4cadb39e69cec0dbe8f007bed54258e6cf7fb98ac186e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1286402367\\images\\02.webp",
+   "sha256": "7edc526fd5fe6c81692c7f90506421515a24973811c56aa7148b2daee43b0eaa",
+   "size_bytes": 100094,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034633c0c38a632a5f5bfdde4af13be155a198e1b198a542b56eebe3e5a5c90b7f56960.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1286402367\\images\\03.webp",
+   "sha256": "f493e93cac16214daba39f1e8fba259c0de2387b19a5376af8d4101153cadcb5",
+   "size_bytes": 135412,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034639a5d542576dd434c043e410ef8425d68d0f6777464f8e3bcfc3696f18783b93c90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1286402367\\images\\04.webp",
+   "sha256": "10c048c97695495988dbbb5983a092254a4f355517b68d23ff7e89cc6e65007b",
+   "size_bytes": 134106,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793880034645a833c8dbab410c484f370a27492078dcd05770070c5dbcd3c66cdb9b5a0042d20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1286402367\\images\\05.webp",
+   "sha256": "baafa924aa5dfffcef67a003937b859431a632b63779b25112352c9b0b6d12c3",
+   "size_bytes": 158152,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/djsks1ioak1x/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "djsks1ioak1x",
+ "article_id": "djsks1ioak1x",
+ "source_url": "https://www.daangn.com/kr/buy-sell/djsks1ioak1x/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/djsks1ioak1x/",
+ "legacy_article_id": "1286402367",
+ "input_locations": [
+  "추가_첨부텍스트:line 212"
+ ],
+ "collected_at": "2026-11-19T17:06:46+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:06:46+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-%EB%B8%94%EB%9E%99-512gb-s%EA%B8%89-djsks1ioak1x/",
+  "dbId": "1286402367"
+ },
+ "photo_download_errors": []
+}

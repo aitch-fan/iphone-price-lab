@@ -1,0 +1,158 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 750000,
+  "capacity": 256,
+  "battery": 89,
+  "front_damage": 1,
+  "back_damage": 2,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "테두리 및 모서리 일부 찍힘 있음; 모든 기능 정상",
+  "battery_cycles": 763,
+  "color": "desert",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": "2024-09",
+  "used_months": 26,
+  "applecare": 1,
+  "warranty_end": "2026-11-20",
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 Pro"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "750000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 : 89%"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "전면 액정 좌측 상단 미세한 흠집 있음; 액정 좌측 상단 미세한 흠집 있음"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "측면 테두리 및 모서리 일부 찍힘 있음; 테두리 및 모서리 일부 찍힘 있음; 모서리 일부 찍힘 있음"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "✅ 모든 기능 정상 작동 (통화 / 카메라 / Face ID / 충전 등)"
+  },
+  "first_use_month": {
+   "source": "description",
+   "quote": "최초 사용 : 2024년 9월"
+  },
+  "used_months": {
+   "source": "derived:first_use_month,collected_at",
+   "quote": "최초 사용 : 2024년 9월"
+  },
+  "applecare": {
+   "source": "description",
+   "quote": "AppleCare+ 가입"
+  },
+  "warranty_end": {
+   "source": "description",
+   "quote": "보증 기간 : 2026년 11월 20"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "763사이클"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "✅ 박스 보유"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "🍎 아이폰 16 Pro 256GB 데저트 티타늄 판매; ✅ 색상 : 데저트 티타늄"
+  },
+  "third_party_repair": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 이력 없음 (사설 수리 포함)",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "battery_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 이력 없음 (사설 수리 포함)",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "display_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 이력 없음 (사설 수리 포함)",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "camera_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리 이력 없음 (사설 수리 포함)",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "back_damage": {
+   "source": "manual_text_review_20261107",
+   "quote": "후면 유리 균열 있음",
+   "note": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "back_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+  ],
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "back_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+  ]
+ }
+}

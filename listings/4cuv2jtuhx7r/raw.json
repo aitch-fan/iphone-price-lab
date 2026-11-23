@@ -1,0 +1,64 @@
+{
+ "title": "아이폰 15 프로 256GB",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "안녕하세요! \n\n📱 제품 정보 및 상태\n\n 모델명: 아이폰 15 Pro 256GB\n 색상: 내추럴 티타늄\n 배터리 성능 상태: 77% (정품 배터리 그대로 사용)\n 구성품: 구입 당시 박스 포함 풀박스\n\n 기기 상태: 구매 직후부터 케이스와 액정보호필름 착용 후 아껴가며 사용했습니다. \n외관 상태 전반적으로 깔끔합니다. (상세 상태는 첨부한 사진 참고해 주세요)\n\n수리이력x 고장이력x \n\n초기화해뒀습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-15T10:52:05.062+09:00",
+ "boosted_at": "2026-10-15T10:52:05.060+09:00",
+ "favorite_count": 4,
+ "chat_count": 2,
+ "view_count": 55,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179202875921068e83c59b37a61471f3d31f3734aaebebdcf04ae52007c91beb1674173e924e10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792029119767cca0170db777131ba73806102a015c7ca2f8c30ddfb8127f5bf38f5e81be98300.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179202875921068e83c59b37a61471f3d31f3734aaebebdcf04ae52007c91beb1674173e924e10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1269920117\\images\\01.webp",
+   "sha256": "8c984717d1862234e951dab9368087ba625874626f8159194b880bb26c8385d5",
+   "size_bytes": 303222,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792029119767cca0170db777131ba73806102a015c7ca2f8c30ddfb8127f5bf38f5e81be98300.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1269920117\\images\\02.webp",
+   "sha256": "3e807c18c8bb53e1f05dbb74657662b62e325c48a7180e163045ebcf814247dd",
+   "size_bytes": 247900,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/4cuv2jtuhx7r/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "4cuv2jtuhx7r",
+ "article_id": "4cuv2jtuhx7r",
+ "source_url": "https://www.daangn.com/kr/buy-sell/4cuv2jtuhx7r/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/4cuv2jtuhx7r/",
+ "legacy_article_id": "1269920117",
+ "input_locations": [
+  "line 690"
+ ],
+ "collected_at": "2026-11-07T23:43:04+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:43:04+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-256gb-4cuv2jtuhx7r/",
+  "dbId": "1269920117",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-256gb-4cuv2jtuhx7r/"
+ },
+ "photo_download_errors": []
+}

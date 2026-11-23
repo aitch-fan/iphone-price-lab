@@ -1,0 +1,85 @@
+{
+ "title": "아이폰 16 128Gb",
+ "price_text": "540000.0",
+ "price_source": "public_html:product.price",
+ "description": "사용안한 전화(10번 내외 사용)\n박스와 기타 물품은 없습니다.\n새 전화기 이고 보유만 했어요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 용산구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-08T14:58:59.275+09:00",
+ "boosted_at": "2026-10-08T14:58:59.271+09:00",
+ "favorite_count": 7,
+ "chat_count": 2,
+ "view_count": 82,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791439042579e3052181b486b99d102c1bc44b37c6f08c44e3ea8196823bb4b4656fa1a50cdc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17914390425859a83ef54b127260e8dd429379e097cc2ba47e8c681c9c63f4ab9c5ca4e6ec1380.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791439042591077e2a768fd8789b1ea117b52aa9354c7bd4023f58dc4699e90f37cfd9bbd31b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791439042579e3052181b486b99d102c1bc44b37c6f08c44e3ea8196823bb4b4656fa1a50cdc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1264299115\\images\\01.webp",
+   "sha256": "f5eb5ac6cfbf7526c928338d744f9d985316c9b62f22d6808e76d1d5ae4c5d87",
+   "size_bytes": 59910,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17914390425859a83ef54b127260e8dd429379e097cc2ba47e8c681c9c63f4ab9c5ca4e6ec1380.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1264299115\\images\\02.webp",
+   "sha256": "cac7c3f827a5b4ddfb7470e77689be42852fef1fbf91ae13f591064c6cdaac4a",
+   "size_bytes": 111754,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791439042591077e2a768fd8789b1ea117b52aa9354c7bd4023f58dc4699e90f37cfd9bbd31b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1264299115\\images\\03.webp",
+   "sha256": "727684bbc5023e2ade6b8b4c52e57d32d3aacf836a30808595646e03c8f30d85",
+   "size_bytes": 112996,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/6sqnwj752oso/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "6sqnwj752oso",
+ "article_id": "6sqnwj752oso",
+ "source_url": "https://www.daangn.com/kr/buy-sell/6sqnwj752oso/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/6sqnwj752oso/",
+ "legacy_article_id": "1264299115",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 1,
+   "row": 5,
+   "column": 3,
+   "reported_model": "16",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1264299115?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:16:46+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:16:46+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-128gb-6sqnwj752oso/",
+  "dbId": "1264299115",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-128gb-6sqnwj752oso/"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,113 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 590000,
+  "capacity": 128,
+  "battery": 80,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "수리이력 없; 수리이력 없고 모든 기능 정상입니다",
+  "battery_cycles": 1184,
+  "color": null,
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "590000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리이력 없"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리이력 없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리이력 없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리이력 없"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "수리이력 없고 모든 기능 정상입니다"
+  },
+  "battery": {
+   "source": "photo:5:Codex_detail_review",
+   "quote": "설정 사진 5: 성능 최대치 80%, 사이클 수 1184"
+  },
+  "battery_cycles": {
+   "source": "photo:5:Codex_detail_review",
+   "quote": "설정 사진 5: 성능 최대치 80%, 사이클 수 1184"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_text_review+Codex_photo_detail",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "79kmuzmqovt4",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

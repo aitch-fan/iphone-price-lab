@@ -1,0 +1,63 @@
+{
+ "title": "아이폰 15 프로 256GB 내추럴 티타늄",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15프로 256기가 내추럴 티타늄 색상이에요 깨끗하게 사용했고 강화유리필름도 드릴게요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-11T10:12:25.414+09:00",
+ "boosted_at": "2026-11-11T10:12:25.412+09:00",
+ "favorite_count": 1,
+ "chat_count": 1,
+ "view_count": 33,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179435947026729050dd9e19ead2216b4eb0d8383ab8d523bb11689b10e22305bf89457c2a0fe0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17943594702718c2e8718b6e0f2055b52c41eb66fcc10cc46ebba8d7e25f5d6fd140ddad0f2f10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179435947026729050dd9e19ead2216b4eb0d8383ab8d523bb11689b10e22305bf89457c2a0fe0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1289917053\\images\\01.webp",
+   "sha256": "2159900c0c0ad78620a5507b43ff3deeb70bd3bb489074e3d3bf3bec7c6402dd",
+   "size_bytes": 86866,
+   "width": 1212,
+   "height": 910
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17943594702718c2e8718b6e0f2055b52c41eb66fcc10cc46ebba8d7e25f5d6fd140ddad0f2f10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1289917053\\images\\02.webp",
+   "sha256": "55a7ad34751e4ec3a5ed194900e56d5e3436c86cf0e57d452b9ad793ca83f37b",
+   "size_bytes": 147224,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/z8m9chq2sc6s/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "z8m9chq2sc6s",
+ "article_id": "z8m9chq2sc6s",
+ "source_url": "https://www.daangn.com/kr/buy-sell/z8m9chq2sc6s/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/z8m9chq2sc6s/",
+ "legacy_article_id": "1289917053",
+ "input_locations": [
+  "추가_첨부텍스트:line 122"
+ ],
+ "collected_at": "2026-11-19T17:06:12+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:06:12+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-256gb-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8B%B0%ED%83%80%EB%8A%84-z8m9chq2sc6s/",
+  "dbId": "1289917053"
+ },
+ "photo_download_errors": []
+}

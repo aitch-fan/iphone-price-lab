@@ -1,0 +1,102 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 600000,
+  "capacity": 256,
+  "battery": null,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "600000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 256GB 화이트; 아이폰 16 256GB 화이트 판매해요"
+  },
+  "film_included": {
+   "source": "manual_text_review_20261109",
+   "quote": "구매할때 받은 필름하나랑 케이스 새거 다 드릴수 있습니다",
+   "note": ""
+  },
+  "case_included": {
+   "source": "manual_text_review_20261109",
+   "quote": "구매할때 받은 필름하나랑 케이스 새거 다 드릴수 있습니다",
+   "note": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+all_photo_overview+selected_original_size_review",
+ "review_metadata": {
+  "review_date_kst": "2026-11-09",
+  "text_reviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photos_all_overviewed": true,
+  "photo_scope": "All150 new photos overviewed; selected originals reopened for evidence. Not exhaustive physical function, fine-scratch or serial verification.",
+  "condition_notes": "깨진 것은 필름이라는 판매자 설명 보존. 필름 아래 액정의 파손/기스 없음이나 기능 전체 정상을 독립 확인한 값으로 바꾸지 않음. 사진에 배터리 화면 없어 수치 미확인.",
+  "training_hold_reason": null
+ }
+}

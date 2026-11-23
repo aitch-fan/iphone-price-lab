@@ -1,0 +1,76 @@
+{
+ "title": "아이폰 15 블랙 256GB",
+ "price_text": "510000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 아이폰 15 블랙 색상 1256gb모델이에요. 배터리 성능은 85%로 아직 충분히 사용 가능해요. 사진으로 보시는 것처럼 외관도 깨끗하게 관리되었어요. 이 아이폰으로 일상을 더욱 편리하게 만들어보세요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-26T21:55:47.328+09:00",
+ "boosted_at": "2026-10-26T21:55:47.326+09:00",
+ "favorite_count": 7,
+ "chat_count": 0,
+ "view_count": 26,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/ba7e1aca-270a-424b-877a-598284b6b1cd.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/e42825bc-41c5-495b-a3fc-f254cb6fbb86.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/c3117b01-6966-4175-8093-7582a8389fd5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/ba7e1aca-270a-424b-877a-598284b6b1cd.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1278909105\\images\\01.webp",
+   "sha256": "d059b6db6e8422bb0030e79ea5f9fd9e6996ac0f908a76ea6baf877df7a3c6c4",
+   "size_bytes": 373934,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/e42825bc-41c5-495b-a3fc-f254cb6fbb86.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1278909105\\images\\02.webp",
+   "sha256": "03349148a1d8777a8f291e3f49dbaa4fc25bc70ca9420a79244b329559a5779c",
+   "size_bytes": 106544,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/c3117b01-6966-4175-8093-7582a8389fd5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1278909105\\images\\03.webp",
+   "sha256": "4eac4a810783a22a022196e4cd0c99d3dfb6a6c9eae5dd3a1cd5c9cc329bd1f6",
+   "size_bytes": 137862,
+   "width": 1440,
+   "height": 1354
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/gfur66nphoxp/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "gfur66nphoxp",
+ "article_id": "gfur66nphoxp",
+ "source_url": "https://www.daangn.com/kr/buy-sell/gfur66nphoxp/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/gfur66nphoxp/",
+ "legacy_article_id": "1278909105",
+ "input_locations": [
+  "line 651"
+ ],
+ "collected_at": "2026-11-07T23:42:52+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:52+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%EB%B8%94%EB%9E%99-256gb-gfur66nphoxp/",
+  "dbId": "1278909105",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%EB%B8%94%EB%9E%99-256gb-gfur66nphoxp/"
+ },
+ "photo_download_errors": []
+}

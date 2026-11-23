@@ -1,0 +1,81 @@
+{
+ "title": "아이폰 16 프로 데저트 256GB",
+ "price_text": "720000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로 256GB 모델이에요\n사진에서 보이는 것처럼 구성품은 본체만 있어요\n\n액정 파손상태라 저렴하게 올립니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-14T16:30:38.687+09:00",
+ "boosted_at": "2026-08-14T16:30:38.681+09:00",
+ "favorite_count": 2,
+ "chat_count": 4,
+ "view_count": 115,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/178669241666996f0f8b5f90fb2d937cd65d47784a2757ba8989132cbf971e541c959d478edd90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1786692416675011e2cc30130d579e90d9e3e57fcb6811c796dfccc197712f994e79055d119ae0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/178669241667956624b55aac826946f8cbbb5b08d46bf23d0c1f7048ade0d1de5ba4a742b4c080.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/178669241668777b965966d8f7b27c6adc3824e94ab6d342049b5fe7ede1e5a76304483c509750.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/178669241666996f0f8b5f90fb2d937cd65d47784a2757ba8989132cbf971e541c959d478edd90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/jvmbnom5esuf/images/01_64c1c572640a.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 386242,
+   "sha256": "d52e031b25ca9d9ab1a4f4846e1fa500243fd8aff179cc299309b13f7f785e1d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1786692416675011e2cc30130d579e90d9e3e57fcb6811c796dfccc197712f994e79055d119ae0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/jvmbnom5esuf/images/02_0c8fc524d914.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 307812,
+   "sha256": "83d4f450944d12fb38d30fca871462bc746d5ea1be68a4c4077d2d585fc7fc42"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/178669241667956624b55aac826946f8cbbb5b08d46bf23d0c1f7048ade0d1de5ba4a742b4c080.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/jvmbnom5esuf/images/03_3f7000626ddb.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 296422,
+   "sha256": "29fd0d3527eab23570fe6a577f9533b403dd6411e14ae6cd17154c7d97ba4f4d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/178669241668777b965966d8f7b27c6adc3824e94ab6d342049b5fe7ede1e5a76304483c509750.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/jvmbnom5esuf/images/04_3288c6b2db86.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 386266,
+   "sha256": "880be3caae209195ff9b4de18195edba306a635348c2087b555273dd506e02eb"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/jvmbnom5esuf/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "jvmbnom5esuf",
+ "article_id": "jvmbnom5esuf",
+ "source_url": "https://www.daangn.com/kr/buy-sell/jvmbnom5esuf/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/jvmbnom5esuf/?share=true",
+ "input_locations": [
+  "조민서!F10"
+ ],
+ "collected_at": "2026-10-06T16:27:12+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 4,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

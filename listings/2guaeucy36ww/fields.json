@@ -1,0 +1,123 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 500000,
+  "capacity": 256,
+  "battery": 73,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스",
+  "battery_cycles": 1043,
+  "color": "blue",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이스 2개 같이",
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "500000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰 15 일반 256GB 블루 풀박스💙"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이스 2개 같이"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 일반 256GB 블루 풀박스💙; 💙아이폰 15 프로 256GB 블루 색상 판매해요"
+  },
+  "model": {
+   "source": "manual_photo_review_20261109",
+   "quote": "제목 아이폰15 일반 / 자체 후면 대각선2카메라 / 자체 사진8의 Dynamic Island 화면",
+   "note": "제목15일반+자체 일반형 사진을 근거로 본문15프로 충돌 해소. 모델명 정보 화면은 없으므로 제목과 시각적 형식을 함께 사용한 추론.",
+   "photo_index": 3,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1280822093\\images\\03.webp",
+   "sha256": "05d9dc2da5c9035126727950d68ec329da40a7bd30b8e1da19d9f4409ec44555"
+  },
+  "other_cosmetic_damage": {
+   "source": "manual_text_review_20261109",
+   "quote": "윗면에 잔기스있지만",
+   "note": ""
+  },
+  "battery": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치73% / 사이클 수1043",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 8,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1280822093\\images\\08.webp",
+   "sha256": "2d9b0b3b2de6e53a08bccbc5992686bde1f6fb0910d80b18856d83da90ae421e"
+  },
+  "battery_cycles": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치73% / 사이클 수1043",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 8,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1280822093\\images\\08.webp",
+   "sha256": "2d9b0b3b2de6e53a08bccbc5992686bde1f6fb0910d80b18856d83da90ae421e"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+all_photo_overview+selected_original_size_review",
+ "review_metadata": {
+  "review_date_kst": "2026-11-09",
+  "text_reviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "photos_all_overviewed": true,
+  "photo_scope": "All150 new photos overviewed; selected originals reopened for evidence. Not exhaustive physical function, fine-scratch or serial verification.",
+  "condition_notes": "필름 아래 화면의 완전 무기스 확인은 아님. 케이스2개는 필요시 제공하는 조건부 구성으로 남김.",
+  "training_hold_reason": null
+ }
+}

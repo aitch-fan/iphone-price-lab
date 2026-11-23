@@ -1,0 +1,117 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 490000,
+  "capacity": 128,
+  "battery": 74,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "수리 이력 없",
+  "battery_cycles": null,
+  "color": "blue",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "490000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 74"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리 이력 없"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리 이력 없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리 이력 없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리 이력 없"
+  },
+  "front_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "상태 좋고 기스 없이 깨끗합니다"
+  },
+  "back_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "상태 좋고 기스 없이 깨끗합니다"
+  },
+  "side_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "상태 좋고 기스 없이 깨끗합니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15 128기가 블루; 아이폰15 블루 색상 128기가"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [],
+ "needs_review": false,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "film_included: 사생활 보호 필름도 한장 드려용 수리 이력 없습니다 마곡나루역 직거래 그 외 지역 반택합니다 연락주세요 ;)",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "bpdip7yp6cjf",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 640000,
+  "capacity": 128,
+  "battery": 84,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "박스 포함; 모든 기능 정상",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이블은 미포함",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "640000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율: 84%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "구성품: 정품 박스 포함 (충전 케이블은 미포함)"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "기능 상태: 카메라, 터치, 스피커, Wi-Fi 등 모든 기능 정상 작동"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이블은 미포함"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "모서리 두 곳에 빛에 비춰봐야 보이는 고배율 미세 스크래치 외 컨디션 최상)"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로 128GB 내추럴 티타늄; 색상: 내추럴 티타늄"
+  },
+  "third_party_repair": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전체적으로 매우 깨끗합니다; 수리 이력: 없음 (사설 및 정식 수리 이력 전무)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "battery_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전체적으로 매우 깨끗합니다; 수리 이력: 없음 (사설 및 정식 수리 이력 전무)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "display_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전체적으로 매우 깨끗합니다; 수리 이력: 없음 (사설 및 정식 수리 이력 전무)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "camera_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전체적으로 매우 깨끗합니다; 수리 이력: 없음 (사설 및 정식 수리 이력 전무)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "공식 수리 언급; 전체 사설 이력은 별도 확인 필요",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "cable_included: 구성품: 정품 박스 포함 (충전 케이블은 미포함)",
+  "case_included": null,
+  "cable_included": 0,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "fcszikxs1fq7",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "title": "아이폰 16 프로 256GB 실버(자급제)",
+ "price_text": "710000.0",
+ "price_source": "public_html:product.price",
+ "description": "📱 아이폰 16 프로 256GB 실버 판매합니다.\n\n* 배터리 성능: 91%\n* 최초 사용: 2025년 5월\n* 액정 생활기스 조금 있음\n* 박스 보유 (원하시면 함께 드립니다)\n\n💰 판매 가격: 71만 원\n쿨거래 시 70만 원에 드립니다.\n\n편하게 연락 주세요!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-15T02:35:37.987+09:00",
+ "boosted_at": "2026-11-16T07:10:36.499+09:00",
+ "favorite_count": 8,
+ "chat_count": 3,
+ "view_count": 110,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179467765658424c5824d91d1fb460233b3c5e5b1f518349e4c1e899875062a3aab3da57619e50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794677656600b42b015b25dcc32a7f1ffaa99c04b3b577019e559fc0858ab07aac05415299780.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17946776566018f89d5c5ab8bfeb6f2754df8a3f38b4b51f44e2fc3c03aa3919ad81ba50da5690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179467765658424c5824d91d1fb460233b3c5e5b1f518349e4c1e899875062a3aab3da57619e50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1292342092\\images\\01.webp",
+   "sha256": "c2fdf95c55584e2b198271cadd63f0b47e6ec64e3c79efdeb4fa618f4b1fef27",
+   "size_bytes": 325510,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794677656600b42b015b25dcc32a7f1ffaa99c04b3b577019e559fc0858ab07aac05415299780.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1292342092\\images\\02.webp",
+   "sha256": "50eff108ef7f5fcb6581a66d5fd9e958b6614c6dc38a97567e3af9c1a082c861",
+   "size_bytes": 225976,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17946776566018f89d5c5ab8bfeb6f2754df8a3f38b4b51f44e2fc3c03aa3919ad81ba50da5690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1292342092\\images\\03.webp",
+   "sha256": "7d1d42155b5517c430c8fa5bd3e7331fd13648ba08992e08c4cd441f270541b8",
+   "size_bytes": 247056,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/x8kh82um2h6b/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "x8kh82um2h6b",
+ "article_id": "x8kh82um2h6b",
+ "source_url": "https://www.daangn.com/kr/buy-sell/x8kh82um2h6b/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/x8kh82um2h6b/",
+ "legacy_article_id": "1292342092",
+ "input_locations": [
+  "추가_첨부텍스트:line 62"
+ ],
+ "collected_at": "2026-11-19T17:05:35+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:05:35+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-256gb-%EC%8B%A4%EB%B2%84-%EC%9E%90%EA%B8%89%EC%A0%9C-x8kh82um2h6b/",
+  "dbId": "1292342092"
+ },
+ "photo_download_errors": []
+}

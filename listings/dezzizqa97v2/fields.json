@@ -1,0 +1,124 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 610000,
+  "capacity": 256,
+  "battery": 81,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": "black",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "610000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 81%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "* 본품 박스는 있고 C타입 충전케이블도 들어있습니다(필름 붙어있는 상태이고 케이스티파이 케이스 쓰던것도 함께 드립니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로 256GB 블랙티타늄; * 아이폰 15pro 블랙티타늄 256GB"
+  },
+  "other_cosmetic_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "* 항상 케이스, 필름 끼고다녀서 상태 매우 좋음, 기스  아주 미세하게 한두개정도 , 거의 안보이는 수준이에요(현재 필름, 케이스 뗀 상태); * A/S 전적 없음",
+   "note": "본문에 명시된 경미한 손상. 정확한 부위가 없거나 카메라 링 등 기타 부위로만 기록. 심한 정도로 임의 상향하지 않음"
+  },
+  "third_party_repair": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "* 항상 케이스, 필름 끼고다녀서 상태 매우 좋음, 기스  아주 미세하게 한두개정도 , 거의 안보이는 수준이에요(현재 필름, 케이스 뗀 상태); * A/S 전적 없음",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "battery_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "* 항상 케이스, 필름 끼고다녀서 상태 매우 좋음, 기스  아주 미세하게 한두개정도 , 거의 안보이는 수준이에요(현재 필름, 케이스 뗀 상태); * A/S 전적 없음",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "display_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "* 항상 케이스, 필름 끼고다녀서 상태 매우 좋음, 기스  아주 미세하게 한두개정도 , 거의 안보이는 수준이에요(현재 필름, 케이스 뗀 상태); * A/S 전적 없음",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "camera_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "* 항상 케이스, 필름 끼고다녀서 상태 매우 좋음, 기스  아주 미세하게 한두개정도 , 거의 안보이는 수준이에요(현재 필름, 케이스 뗀 상태); * A/S 전적 없음",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "본문에 명시된 경미한 손상. 정확한 부위가 없거나 카메라 링 등 기타 부위로만 기록. 심한 정도로 임의 상향하지 않음",
+  "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: * 본품 박스는 있고 C타입 충전케이블도 들어있습니다(필름 붙어있는 상태이고 케이스티파이 케이스 쓰던것도 함께 드립니다; cable_included: * 본품 박스는 있고 C타입 충전케이블도 들어있습니다(필름 붙어있는 상태이고 케이스티파이 케이스 쓰던것도 함께 드립니다; film_included: * 본품 박스는 있고 C타입 충전케이블도 들어있습니다(필름 붙어있는 상태이고 케이스티파이 케이스 쓰던것도 함께 드립니다",
+  "case_included": 1,
+  "cable_included": 1,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "dezzizqa97v2",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

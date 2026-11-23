@@ -1,0 +1,102 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 865000,
+  "capacity": 128,
+  "battery": 100,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 17,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "865000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery_cycles": {
+   "source": "image:2:Codex_reaudit_20261011",
+   "quote": "사진 2 직접 판독: battery_cycles=17",
+   "note": "",
+   "path": "~\\Documents\\ChatGPT\\산업수학 프로젝트\\outputs\\01a10f3e-a87a-7ed0-aeb4-0879327d27de\\jominseo\\articles\\berkmqcqisyc\\images\\02_d079be9e7e36.webp"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 검정 용량 128GB"
+  },
+  "battery": {
+   "source": "image:2:Codex_reaudit_20261011",
+   "quote": "사진 2 직접 판독: battery=100",
+   "note": "",
+   "path": "~\\Documents\\ChatGPT\\산업수학 프로젝트\\outputs\\01a10f3e-a87a-7ed0-aeb4-0879327d27de\\jominseo\\articles\\berkmqcqisyc\\images\\02_d079be9e7e36.webp"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: 충전선 케이스 일괄 제공; cable_included: 충전선 케이스 일괄 제공",
+  "case_included": 1,
+  "cable_included": 1,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "berkmqcqisyc",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

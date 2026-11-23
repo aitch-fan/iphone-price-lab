@@ -1,0 +1,121 @@
+{
+ "title": "아이폰 16 화이트 256",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "s급 깔끔한 화이트 색상의 아이폰 16  용량256이에요 배터리 성능은 93% 남아있고, 제조월은 2025년 6월이에요. ",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 마포구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-07T15:23:09.713+09:00",
+ "boosted_at": "2026-10-07T15:23:09.711+09:00",
+ "favorite_count": 1,
+ "chat_count": 1,
+ "view_count": 14,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/fd17575c-3a55-46a1-b546-a1ab185cb82a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/a6ac5366-5ff3-4091-90a6-6aa85084613a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/61fac492-1bac-4e91-bac5-fa99984fe388.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/d22cfba8-2b7a-4614-8e75-247a20ca2f15.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/9522647a-a482-4226-a1a9-02099133d2ec.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1b6135da-7872-49d8-8b88-0d6d53f4c89e.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/fd17575c-3a55-46a1-b546-a1ab185cb82a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1263542845\\images\\01.webp",
+   "sha256": "8574dfc90ca04ed7e207971a3c4f783b465f8c02953c896c4fec551fe0a231a5",
+   "size_bytes": 87098,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/a6ac5366-5ff3-4091-90a6-6aa85084613a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1263542845\\images\\02.webp",
+   "sha256": "1a14180d5b6055e9bab82c36ea8825f9843887badf466becb8ff15e9eaf793e9",
+   "size_bytes": 127032,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/61fac492-1bac-4e91-bac5-fa99984fe388.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1263542845\\images\\03.webp",
+   "sha256": "9d7598f5bf6b7f8eb66cfef1c72158c4bbf15cbb15cf15e528a74b5c06f93c67",
+   "size_bytes": 73642,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/d22cfba8-2b7a-4614-8e75-247a20ca2f15.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1263542845\\images\\04.webp",
+   "sha256": "129b0ee0b9f80c94ac92820ec026126797517005f3717729f212dc05e3b3b575",
+   "size_bytes": 195506,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/9522647a-a482-4226-a1a9-02099133d2ec.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1263542845\\images\\05.webp",
+   "sha256": "69b59d46ee4c4c2967ba55aadd2a07340fba4ccf8a3167d0c37ebe56350cfdeb",
+   "size_bytes": 130436,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1b6135da-7872-49d8-8b88-0d6d53f4c89e.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1263542845\\images\\06.webp",
+   "sha256": "86a0b0d21a0b214167225489af87e50325dd0888af7fa8dce88514184d0d37d1",
+   "size_bytes": 110830,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/w8rpnuwk666e/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "w8rpnuwk666e",
+ "article_id": "w8rpnuwk666e",
+ "source_url": "https://www.daangn.com/kr/buy-sell/w8rpnuwk666e/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/w8rpnuwk666e/",
+ "legacy_article_id": "1263542845",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 15,
+   "column": 3,
+   "reported_model": "16",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1263542845?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:56+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:56+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%99%94%EC%9D%B4%ED%8A%B8-256-w8rpnuwk666e/",
+  "dbId": "1263542845",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%99%94%EC%9D%B4%ED%8A%B8-256-w8rpnuwk666e/"
+ },
+ "photo_download_errors": []
+}

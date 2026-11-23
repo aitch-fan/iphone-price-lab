@@ -1,0 +1,51 @@
+{
+ "title": "아이폰 16프로 256기가 데저트티타늄 파손폰",
+ "price_text": "620000.0",
+ "price_source": "public_html:product.price",
+ "description": "앞면 괜찮고 뒷면파손 \n배터리성능 88%",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-11T14:32:24.904+09:00",
+ "boosted_at": "2026-11-11T14:32:24.895+09:00",
+ "favorite_count": 1,
+ "chat_count": 7,
+ "view_count": 93,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17943749912814741811e8ab949ec6240ab5de59003cf69d08bd6ea5acf8f732c562d21f2bff80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17943749912814741811e8ab949ec6240ab5de59003cf69d08bd6ea5acf8f732c562d21f2bff80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1290086475\\images\\01.webp",
+   "sha256": "49e09451594e0cbb1231fac29c4bf14205712614e35118039160a2723806dd8e",
+   "size_bytes": 385708,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/1fofw1kr9sbb/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "1fofw1kr9sbb",
+ "article_id": "1fofw1kr9sbb",
+ "source_url": "https://www.daangn.com/kr/buy-sell/1fofw1kr9sbb/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/1fofw1kr9sbb/",
+ "legacy_article_id": "1290086475",
+ "input_locations": [
+  "추가_첨부텍스트:line 140"
+ ],
+ "collected_at": "2026-11-19T17:06:24+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:06:24+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16%ED%94%84%EB%A1%9C-256%EA%B8%B0%EA%B0%80-%EB%8D%B0%EC%A0%80%ED%8A%B8%ED%8B%B0%ED%83%80%EB%8A%84-%ED%8C%8C%EC%86%90%ED%8F%B0-1fofw1kr9sbb/",
+  "dbId": "1290086475"
+ },
+ "photo_download_errors": []
+}

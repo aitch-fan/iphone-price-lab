@@ -1,0 +1,82 @@
+{
+ "title": "아이폰 16 프로 256GB 데저트 티타늄",
+ "price_text": "870000.0",
+ "price_source": "public_html:product.price",
+ "description": "16pro 폴드8로 넘어가서 정리합니다.\n배터리성능 88퍼\n서이클 수 482\n며칠전에 유베이스에서 액정 갈아서 깨끗하고 시스템 문제 없답니다.\n겉면도 사진에 보이는 밑부분 잔기스가 다에요. \n자급제라 유심 꽂아서 바로 쓰시면 됩니다.\n멀쩡한 핸드폰이고 구매후 환불 안됩니다.\n",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-17T17:12:04.398+09:00",
+ "boosted_at": "2026-09-17T17:12:04.397+09:00",
+ "favorite_count": 3,
+ "chat_count": 1,
+ "view_count": 34,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/db563acc-d7ad-48a0-b354-98eafe318069.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/306ead1a-bd5d-49c1-b06e-9264c6b26541.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/f83b9bc0-9ac0-4ad1-8abc-618d81766c3d.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/dbccd91f-8416-4b1e-ad5d-a167d39fcf65.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/db563acc-d7ad-48a0-b354-98eafe318069.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/ee2wo8owuyw7/images/01_08f6845e6c0c.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 218698,
+   "sha256": "55af45689a5253bd46f456f9b3f909b5bf46e99a0720f0077986ee027b099289"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/306ead1a-bd5d-49c1-b06e-9264c6b26541.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/ee2wo8owuyw7/images/02_6679cdc68034.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 173584,
+   "sha256": "a318139b9c9cc6a49869061ff6c9d412f934bfaba0da2af1b3ed9f95569a564c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/f83b9bc0-9ac0-4ad1-8abc-618d81766c3d.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/ee2wo8owuyw7/images/03_fda59f4c12ef.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 370102,
+   "sha256": "7242501dc10dff7e8c2e068b46aa56f030a7b1e6da3a5a27aac76ae781ab7217"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/dbccd91f-8416-4b1e-ad5d-a167d39fcf65.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/ee2wo8owuyw7/images/04_5ac06afab5e2.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 300490,
+   "sha256": "c468246e13320a50c3d842cbe491374038ed1355003dbe2906a504ef9b1c3943"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/ee2wo8owuyw7/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "ee2wo8owuyw7",
+ "article_id": "ee2wo8owuyw7",
+ "source_url": "https://www.daangn.com/kr/buy-sell/ee2wo8owuyw7/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/ee2wo8owuyw7/?share=true",
+ "input_locations": [
+  "조민서!F158",
+  "조민서!F284"
+ ],
+ "collected_at": "2026-10-06T16:42:53+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 4,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

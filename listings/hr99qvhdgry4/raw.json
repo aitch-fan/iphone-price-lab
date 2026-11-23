@@ -1,0 +1,81 @@
+{
+ "title": "아이폰 15 블루 128GB",
+ "price_text": "480000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 블루 색상 128GB\n2년동안 사용\n배터리 성능 83%\n필름 부착하고 폰케이스끼고 사용해서 깔끔한 편입니다\n화면 필름 부착되어있습니다. \n기능적으로 전혀 문제 없어서 바로 사용 가능합니다.\n박스 미포함\n",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-07-26T18:20:29.620+09:00",
+ "boosted_at": "2026-07-26T18:20:29.613+09:00",
+ "favorite_count": 4,
+ "chat_count": 3,
+ "view_count": 29,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202607/a142499fac605b6e9396628a3aa97308d89d57a76bc58b44e1d8672806e48c6c_3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/4984d4a452587edbcc81d7536983b7f01e7d4fcac62a94ff530c8acf8f90de21_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/a142499fac605b6e9396628a3aa97308d89d57a76bc58b44e1d8672806e48c6c_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/a142499fac605b6e9396628a3aa97308d89d57a76bc58b44e1d8672806e48c6c_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/a142499fac605b6e9396628a3aa97308d89d57a76bc58b44e1d8672806e48c6c_3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/hr99qvhdgry4/images/01_82ed74169c06.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 256494,
+   "sha256": "019662c4fe4759ead8dcacfd5302fe6cb4b77f88726b8554ac4d858a75ea20a5"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/4984d4a452587edbcc81d7536983b7f01e7d4fcac62a94ff530c8acf8f90de21_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/hr99qvhdgry4/images/02_5843530132eb.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 198890,
+   "sha256": "253bb797c56c95043c43b8fa4b7f67184a9f4b43b3a8e0fe0e2836f69610ba3f"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/a142499fac605b6e9396628a3aa97308d89d57a76bc58b44e1d8672806e48c6c_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/hr99qvhdgry4/images/03_a0b5be86deeb.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 317094,
+   "sha256": "6e4bc884baa3964c171499d88fbd4c370b043b25f5a58d7308470b438c32b15b"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/a142499fac605b6e9396628a3aa97308d89d57a76bc58b44e1d8672806e48c6c_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/hr99qvhdgry4/images/04_129a2c775877.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 363678,
+   "sha256": "aa9e15548b9bfbf498eea5d6d92d07065207de391d52ca2661d26d47ada7860c"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/hr99qvhdgry4/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "hr99qvhdgry4",
+ "article_id": "hr99qvhdgry4",
+ "source_url": "https://www.daangn.com/kr/buy-sell/hr99qvhdgry4/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/hr99qvhdgry4/?share=true",
+ "input_locations": [
+  "조민서!C9"
+ ],
+ "collected_at": "2026-10-06T16:26:35+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 4,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

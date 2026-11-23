@@ -1,0 +1,133 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 850000,
+  "capacity": 256,
+  "battery": 90,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "모든 기능 정상 작동; •구매시 아이폰 박스 그대로 있음; 기스나 찍힘 하나 없는 S급 최상 상태입니다.; 사설 수리 이력 없음 / 액정 및 배터리 순정 상태",
+  "battery_cycles": 507,
+  "color": "white",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": "2025-04",
+  "used_months": 18,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "850000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "photo:3:Codex_detail_review",
+   "quote": "설정 사진 3: 성능 최대치 90%; 사이클 수 507회"
+  },
+  "battery_cycles": {
+   "source": "photo:3:Codex_detail_review",
+   "quote": "설정 사진 3: 성능 최대치 90%; 사이클 수 507회"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "사설 수리 이력 없"
+  },
+  "front_damage": {
+   "source": "description:Codex_text_review",
+   "quote": "기스나 찍힘 하나 없는 S급 최상 상태입니다."
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "모든 기능 정상 작동"
+  },
+  "first_use_month": {
+   "source": "description",
+   "quote": "최초 사용일: 2025년 4월"
+  },
+  "used_months": {
+   "source": "derived:first_use_month,collected_at",
+   "quote": "2025-04 → 2026-10-10"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "•구매시 아이폰 박스 그대로 있음"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "최상급 아이폰 16프로 화이트 256GB; •색상: 화이트"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "back_damage": {
+   "source": "description:Codex_text_review",
+   "quote": "기스나 찍힘 하나 없는 S급 최상 상태입니다."
+  },
+  "side_damage": {
+   "source": "description:Codex_text_review",
+   "quote": "기스나 찍힘 하나 없는 S급 최상 상태입니다."
+  },
+  "battery_replaced": {
+   "source": "description:Codex_text_review",
+   "quote": "사설 수리 이력 없음 / 액정 및 배터리 순정 상태"
+  },
+  "display_replaced": {
+   "source": "description:Codex_text_review",
+   "quote": "사설 수리 이력 없음 / 액정 및 배터리 순정 상태"
+  }
+ },
+ "review_reasons": [],
+ "needs_review": false,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_text_review+Codex_photo_detail",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "; 직접 검수: 구매시 케이스티파이 케이스 두개 (화이트, 키티->약17만원상당) 같이 드립니다.",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "ee84dg866djp",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

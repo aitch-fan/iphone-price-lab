@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 15 프로 128GB 내추럴 티타늄",
+ "price_text": "670000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 128GB 내추럴 티타늄입니다. \n구성품 충전선 상자채 모두 포함되어 있어요. \n사진으로도 확인 가능하듯 케이스에 잘 끼워 사용해 흠집 하나 없습니다. 액정필름은 최근에 새로 갈아 새것입니다.\n직접 확인 후 하자시 구매 안하셔도 됩니다.\n배터리는 83%입니다.\n등촌역 4번출구에서 직거래해요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-18T14:47:17.839+09:00",
+ "boosted_at": "2026-08-19T14:48:25.722+09:00",
+ "favorite_count": 2,
+ "chat_count": 2,
+ "view_count": 32,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/178703164168640bc36ac95ef844442e5de6f5ba08eae7db2ec96579f7802f4d180d3f7e4a3d70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787031641693f7a89c1004d74eeeea9e0fefe4795b69c2e8e610f6535e49be227b78262c2a750.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/178703164168640bc36ac95ef844442e5de6f5ba08eae7db2ec96579f7802f4d180d3f7e4a3d70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/d8v9s8ab45o8/images/01_4703bf5297ce.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 310458,
+   "sha256": "6fa7aae8c93278126679a918eaa802bee41149b41c6f28e122cb9a5966721774"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787031641693f7a89c1004d74eeeea9e0fefe4795b69c2e8e610f6535e49be227b78262c2a750.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/d8v9s8ab45o8/images/02_b8cc478459a0.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 240444,
+   "sha256": "959d7f0f1e043ba89091d3c8acd24ef41b0288fc2c714073b5f316e6556260b3"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/d8v9s8ab45o8/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "d8v9s8ab45o8",
+ "article_id": "d8v9s8ab45o8",
+ "source_url": "https://www.daangn.com/kr/buy-sell/d8v9s8ab45o8/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/d8v9s8ab45o8/?share=true",
+ "input_locations": [
+  "조민서!D138"
+ ],
+ "collected_at": "2026-10-06T16:41:50+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

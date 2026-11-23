@@ -1,0 +1,71 @@
+{
+ "title": "아이폰15 옐로우 256GB",
+ "price_text": "570000.0",
+ "price_source": "public_html:product.price",
+ "description": "사용했던 아이폰15 256GB 옐로우 색상 판매합니다.\n찍힘 없고 깨끗합니다. 배터리 성능은 77% 남아있고 박스, 필름 없습니다!\n직거래만 가능합니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-01T19:33:44.741+09:00",
+ "boosted_at": "2026-09-01T19:33:44.739+09:00",
+ "favorite_count": 3,
+ "chat_count": 2,
+ "view_count": 66,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17882586544245f06ddb1ae90d04009d04228b14f7fe0f5fb7d65328a2f6f10c669cc5c7b5c790.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17882586544302bc575ea1f4d5030522c93f71fc0080bbff1ed3993128149bcd50cb62cd2759d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788258654435358a3fdb7fa11690b77d7b18bc58e4fd1699489e856258eddec04cd6a81900600.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17882586544245f06ddb1ae90d04009d04228b14f7fe0f5fb7d65328a2f6f10c669cc5c7b5c790.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/x4hutfgkhkng/images/01_9d2c2ac524af.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 260958,
+   "sha256": "ae3e134a61c59786081f2e0010b661126949c18fb9132df4568c32d86932c146"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17882586544302bc575ea1f4d5030522c93f71fc0080bbff1ed3993128149bcd50cb62cd2759d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/x4hutfgkhkng/images/02_a1a3aaf8a343.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 159060,
+   "sha256": "928d9945eb1bef05194a56619e969fe131ef455ddc7e54571a7bd4e5b1a82c49"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788258654435358a3fdb7fa11690b77d7b18bc58e4fd1699489e856258eddec04cd6a81900600.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/x4hutfgkhkng/images/03_626631c9e91d.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 228412,
+   "sha256": "3506688e15c08f2670b2946957c16215072b3bb1f1e5e04ff15a94ca6174e3c1"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/x4hutfgkhkng/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "x4hutfgkhkng",
+ "article_id": "x4hutfgkhkng",
+ "source_url": "https://www.daangn.com/kr/buy-sell/x4hutfgkhkng/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/x4hutfgkhkng/?share=true",
+ "input_locations": [
+  "조민서!C72"
+ ],
+ "collected_at": "2026-10-06T16:35:21+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

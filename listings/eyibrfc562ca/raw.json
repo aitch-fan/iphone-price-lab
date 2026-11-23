@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 15 옐로(256GB)",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 옐로우 색상이고 256GB입니다\n액정만 새걸로 갈면 특이사항 없습니다\n배터리 82% 입니다\n카메라,터치,소리,충전 이상없습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "경기도 부천시",
+ "listed_age_text": "",
+ "posted_at": "2026-06-29T23:51:19.544+09:00",
+ "boosted_at": "2026-08-03T19:17:00.707+09:00",
+ "favorite_count": 10,
+ "chat_count": 7,
+ "view_count": 454,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202606/17827444564874c88e2f674b8f44cf84e1974a41812afe15c356348a9cf35a9e53046fa3bdfd20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202606/1782744456495d9c243d8c968af7dd3d0989d0b4af301c0956ef0a69b3fbe7aa993776ce881df0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202606/17827444564874c88e2f674b8f44cf84e1974a41812afe15c356348a9cf35a9e53046fa3bdfd20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/eyibrfc562ca/images/01_85e1047babf3.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 129938,
+   "sha256": "5e1c9d0b1e564e0b93605bf12938e203b74d7f1fd0dda823435170dafeda5fd1"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202606/1782744456495d9c243d8c968af7dd3d0989d0b4af301c0956ef0a69b3fbe7aa993776ce881df0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/eyibrfc562ca/images/02_885c22a15242.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 203334,
+   "sha256": "38e30274b997b4a48a60eea22a7162b9511e7410112357c3d24ee872407d7748"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/eyibrfc562ca/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "eyibrfc562ca",
+ "article_id": "eyibrfc562ca",
+ "source_url": "https://www.daangn.com/kr/buy-sell/eyibrfc562ca/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/eyibrfc562ca/?share=true",
+ "input_locations": [
+  "조민서!C11"
+ ],
+ "collected_at": "2026-10-06T16:27:15+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

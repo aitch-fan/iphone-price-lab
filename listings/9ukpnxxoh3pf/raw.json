@@ -1,0 +1,76 @@
+{
+ "title": "아이폰 15프로 화이트 256g 팔아요",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "서브폰으로 사용한 폰입니다\n\n항상 케이스 필름 부착하고 다녀서 외관 깨끗해요\n\n풀박스이며 내용물 구입당시 그대로 있습니다\n\n배터리 초기화당시 87퍼",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-02T11:49:23.770+09:00",
+ "boosted_at": "2026-11-02T11:49:23.763+09:00",
+ "favorite_count": 1,
+ "chat_count": 3,
+ "view_count": 21,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793587864060e9f6c10916c0d032547a9f9e8ce32c061902a10b897862b612f5b21abaa2153d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793587864064a34b36c0d8d0919013a32bfae386f9f4c59efbca1a8b6afa9d863f4fe3a3d6880.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17935878640701b4cca76f8470ecc4992082f7e8765819447bfa1f45295838b60d0bc51fc66a30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793587864060e9f6c10916c0d032547a9f9e8ce32c061902a10b897862b612f5b21abaa2153d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1283941796\\images\\01.webp",
+   "sha256": "42322f4e59d8efed104fa3e455cf8ab36d794aef8a2efc549798a72e5ac264e9",
+   "size_bytes": 42378,
+   "width": 810,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793587864064a34b36c0d8d0919013a32bfae386f9f4c59efbca1a8b6afa9d863f4fe3a3d6880.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1283941796\\images\\02.webp",
+   "sha256": "87a91595a7d6467539757624aee329681f6aa858eba452910aafc0a51b01fedb",
+   "size_bytes": 20716,
+   "width": 1260,
+   "height": 710
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17935878640701b4cca76f8470ecc4992082f7e8765819447bfa1f45295838b60d0bc51fc66a30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1283941796\\images\\03.webp",
+   "sha256": "25a572e009224ddde7fbcb46b6d5f8c507c5044183e077152bc8b92f04ad14b4",
+   "size_bytes": 28282,
+   "width": 810,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/9ukpnxxoh3pf/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "9ukpnxxoh3pf",
+ "article_id": "9ukpnxxoh3pf",
+ "source_url": "https://www.daangn.com/kr/buy-sell/9ukpnxxoh3pf/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/9ukpnxxoh3pf/",
+ "legacy_article_id": "1283941796",
+ "input_locations": [
+  "line 30"
+ ],
+ "collected_at": "2026-11-07T23:15:25+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:15:25+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-%ED%99%94%EC%9D%B4%ED%8A%B8-256g-%ED%8C%94%EC%95%84%EC%9A%94-9ukpnxxoh3pf/",
+  "dbId": "1283941796",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-%ED%99%94%EC%9D%B4%ED%8A%B8-256g-%ED%8C%94%EC%95%84%EC%9A%94-9ukpnxxoh3pf/"
+ },
+ "photo_download_errors": []
+}

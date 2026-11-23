@@ -1,0 +1,101 @@
+{
+ "title": "아이폰15프로",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15프로입니다\n256기가입니다\n케이스 액정필름 항상 착용해서 화면, 모서리 \n기스 찍힘 없습니다.\n실사용 2년 반이고 초기화했습니다.\n액정깨진 적 없고 수리한 적도 없는 좋은 상태 폰입니다. 기능문제 이상없고 베터리효율 79입니다. 베터리 효율은 더 낮을 수도 있다는 점 참고 부탁드릴게요 ㅠ 박스도 같이 드립니다 궁금한 점 채팅 주세요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-02T21:27:39.833+09:00",
+ "boosted_at": "2026-10-02T21:27:39.833+09:00",
+ "favorite_count": 3,
+ "chat_count": 6,
+ "view_count": 100,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17909438369603ed7cdb71d9242a026a4c2e6b97e3c8cb43a40cf355c6e0ac7bc8cfdcada43230.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17909438440533aa7d341650950eec50ea615a482fecae02acfd73e62c6d45d84e8d27352c8be0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179094389288746b8d4bb57c1b32d35a461addb27c17f7a4d093d40c93ad0cfe291ca31de55260.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179094386058245b5cb0a551ae4204f7b55013d99df04955582027765e81a78be189c7c2259760.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179094382763998f0f9b543ceaa41714278d00a05af7ce526f4058e916c492d827cac287109c40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790943905887c522cc5f8441cf4d36d0b6c802300e6a44d11395c34b667b567c665cc1046f580.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17909438369603ed7cdb71d9242a026a4c2e6b97e3c8cb43a40cf355c6e0ac7bc8cfdcada43230.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/jmh4umctis1s/images/01_58e9c7cff2e2.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 69826,
+   "sha256": "cabe42ad6aa101964f611a9c9ddd292af63a285f0e99ad349c71cede263a5345"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17909438440533aa7d341650950eec50ea615a482fecae02acfd73e62c6d45d84e8d27352c8be0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/jmh4umctis1s/images/02_a03d49bddceb.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 65132,
+   "sha256": "56138905dc13f6594ce8afe7f7f1ac2a9670f48acf2a08cff825871bc993a64c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179094389288746b8d4bb57c1b32d35a461addb27c17f7a4d093d40c93ad0cfe291ca31de55260.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/jmh4umctis1s/images/03_a30a31c8fa59.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 59932,
+   "sha256": "10eef8af43fc03fec550f06275515c029aeb4d4a085598e88c8fe72b3ac2aa9d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179094386058245b5cb0a551ae4204f7b55013d99df04955582027765e81a78be189c7c2259760.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/jmh4umctis1s/images/04_c7cd24fc0441.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 45636,
+   "sha256": "5766be6048442f0fe03f3a9aaabdc4dda331a20fe46b08e852c44059d130a415"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179094382763998f0f9b543ceaa41714278d00a05af7ce526f4058e916c492d827cac287109c40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/jmh4umctis1s/images/05_4d3d2bd011dd.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 120946,
+   "sha256": "c0f28b00351b57ede65350a042a8284dcb3972764341475bdab022b3e131c6d6"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790943905887c522cc5f8441cf4d36d0b6c802300e6a44d11395c34b667b567c665cc1046f580.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 6,
+   "saved": true,
+   "path": "articles/jmh4umctis1s/images/06_54eb7934acf1.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 132968,
+   "sha256": "cff065f9ff79dcfb5feb81dad7c0c9472a0ea3dad59e64bcffba765bc6fa6cb7"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/jmh4umctis1s/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "jmh4umctis1s",
+ "article_id": "jmh4umctis1s",
+ "source_url": "https://www.daangn.com/kr/buy-sell/jmh4umctis1s/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/jmh4umctis1s/?share=true",
+ "input_locations": [
+  "조민서!D108"
+ ],
+ "collected_at": "2026-10-06T16:39:28+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 6,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 15 프로 256GB 화이트",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "배터리 성능 82%고 폰, 박스 이렇게 드립니다.\n생활기스 괜찮으신 분들만 연락주세요.\n거래 빨리 하시면 내고 가능",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-18T08:38:32.505+09:00",
+ "boosted_at": "2026-09-18T08:38:32.503+09:00",
+ "favorite_count": 3,
+ "chat_count": 3,
+ "view_count": 69,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17896881905018a213a6e44e6bc153df3e024734744dbb40c2526b373db1c6ea75bc23af935810.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17896881904918a213a6e44e6bc153df3e024734744dbb40c2526b373db1c6ea75bc23af935810.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17896881905018a213a6e44e6bc153df3e024734744dbb40c2526b373db1c6ea75bc23af935810.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/8oivhqee2xmz/images/01_c025d01933e4.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 293600,
+   "sha256": "c9bde45b0d02440e45828d4fac6dab54372910b3c639c192f7243fc60a689c97"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17896881904918a213a6e44e6bc153df3e024734744dbb40c2526b373db1c6ea75bc23af935810.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/8oivhqee2xmz/images/02_f8e1173acd24.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 40644,
+   "sha256": "3fed2be0ef06c940aff1c8119955baa799745d9684b471687020d8e39f67b2f7"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/8oivhqee2xmz/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "8oivhqee2xmz",
+ "article_id": "8oivhqee2xmz",
+ "source_url": "https://www.daangn.com/kr/buy-sell/8oivhqee2xmz/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/8oivhqee2xmz/?share=true",
+ "input_locations": [
+  "조민서!D52"
+ ],
+ "collected_at": "2026-10-06T16:33:08+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "title": "아이폰16프로 256gb s급",
+ "price_text": "950000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 화이트티타늄 256기가입니다\n작년 구매제품이고\n\n기스 스크래치 없어서 직거래 할거기에 별 사진 필요가없네요\n\n배터리 92 양호합니다!\n\n17프로 쓰면서 1년동안 판매하지않고 방치해두다가\n판매합니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-14T16:51:56.233+09:00",
+ "boosted_at": "2026-09-14T16:51:56.231+09:00",
+ "favorite_count": 4,
+ "chat_count": 3,
+ "view_count": 147,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178937215006855c1d9469405c48ccf29c0cf9bdc8474240d754a43d2e2753ecd4dd7917fff110.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178937215007494a6cb7672a2e68eb33ac20bffb9d4fc55eb6cf1bb873264f4445a0bf67c85360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178937215006855c1d9469405c48ccf29c0cf9bdc8474240d754a43d2e2753ecd4dd7917fff110.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/v6p769d9ev78/images/01_4a9df8e3eeaf.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 134032,
+   "sha256": "b233cc3c073bee4cdf8d8f9785ab6d4ab891c151d4d01ef57a4e0b204fd00d59"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178937215007494a6cb7672a2e68eb33ac20bffb9d4fc55eb6cf1bb873264f4445a0bf67c85360.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/v6p769d9ev78/images/02_343bb4e721e2.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 111880,
+   "sha256": "dbf8b5864b1f3ea8841ddfe9c02cb7839cfbb3bc963dd5edc2ca20ba08f57b25"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/v6p769d9ev78/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "v6p769d9ev78",
+ "article_id": "v6p769d9ev78",
+ "source_url": "https://www.daangn.com/kr/buy-sell/v6p769d9ev78/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/v6p769d9ev78/?share=true",
+ "input_locations": [
+  "조민서!F151"
+ ],
+ "collected_at": "2026-10-06T16:42:31+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  2
+ ],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [
+   2
+  ],
+  "overview_photo_indices": [],
+  "photo_observations": [
+   {
+    "article_id": "v6p769d9ev78",
+    "index": 2,
+    "fields": {
+     "battery": 92,
+     "battery_cycles": 342
+    },
+    "note": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "title": "아이폰 16 블랙 128GB",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 블랙 128GB\n사진에서 보시는 것처럼 26년 7월 첫사용 등록 후 거의 사용하지 않았습니다. 배터리 성능 최대치 100%로 새것처럼 사용 가능해요.\n액정 우측 하단 작게 스크래치가 있네요. 3번째 사진 참고하세요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-01T21:17:07.647+09:00",
+ "boosted_at": "2026-11-02T23:01:32.951+09:00",
+ "favorite_count": 8,
+ "chat_count": 1,
+ "view_count": 107,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793535201310e1e89a0dcb5742aeb866ac5461053924d21cf9c3164b8d244afb98ec6b4163d60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179353520131563b7d6a43c648eec2ba2c4719c1b1cb87ef3a2788ba85dc7bea8e7cdba6bc2920.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17935352013196a03f8a9149b30bcd0e4e94e62b797b25e0a42dde87485c68d1155220164b13a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793535201310e1e89a0dcb5742aeb866ac5461053924d21cf9c3164b8d244afb98ec6b4163d60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1283598904\\images\\01.webp",
+   "sha256": "b631932f7de125716c34d5a244907a74c4a5b0a0202aef079c37193a9ca94caa",
+   "size_bytes": 187236,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179353520131563b7d6a43c648eec2ba2c4719c1b1cb87ef3a2788ba85dc7bea8e7cdba6bc2920.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1283598904\\images\\02.webp",
+   "sha256": "69499abdd33248a7de195b34fb595ab0a7844d10e3af46558d992c8730d0b890",
+   "size_bytes": 134562,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17935352013196a03f8a9149b30bcd0e4e94e62b797b25e0a42dde87485c68d1155220164b13a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1283598904\\images\\03.webp",
+   "sha256": "0ace24b89922a9ad389cf44dd968b9fa66c430f4ab3c091eca770a4814a3e1c3",
+   "size_bytes": 145986,
+   "width": 903,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/o94jtecfbvnu/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "o94jtecfbvnu",
+ "article_id": "o94jtecfbvnu",
+ "source_url": "https://www.daangn.com/kr/buy-sell/o94jtecfbvnu/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/o94jtecfbvnu/",
+ "legacy_article_id": "1283598904",
+ "input_locations": [
+  "추가_첨부텍스트:line 266"
+ ],
+ "collected_at": "2026-11-19T17:07:02+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:07:02+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%EB%B8%94%EB%9E%99-128gb-o94jtecfbvnu/",
+  "dbId": "1283598904"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,112 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 800000,
+  "capacity": 256,
+  "battery": 90,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스",
+  "battery_cycles": 528,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이블 포함",
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "800000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 90%"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "사이클 528"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰 16 블랙 256GB 풀박스; 아이폰16 블랙 256기가 풀박스; 구성품은 본체, 유심핀, 케이블 포함 풀박스"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이블 포함"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 블랙 256GB 풀박스; 아이폰16 블랙 256기가 풀박스"
+  },
+  "other_cosmetic_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "베젤 부위 상처나 찍힘은 두군데 있습니다; 볼륨버튼 쪽에는 기스나 찍힘 없습니다",
+   "note": "원문에 명시된 부위·손상 또는 수리 내용을 보완. 필름 파손은 본체 파손과 구분"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "원문에 명시된 부위·손상 또는 수리 내용을 보완. 필름 파손은 본체 파손과 구분"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "cable_included: 구성품은 본체, 유심핀, 케이블 포함 풀박스",
+  "case_included": null,
+  "cable_included": 1,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "sfdxu6xjq5ky",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

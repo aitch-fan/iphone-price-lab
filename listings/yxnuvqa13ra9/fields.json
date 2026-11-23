@@ -1,0 +1,107 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 650000,
+  "capacity": 128,
+  "battery": 84,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": null,
+  "third_party_repair": null,
+  "note": "모든 기능 정상",
+  "battery_cycles": null,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15pro"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "650000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128g"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율은 84%"
+  },
+  "front_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "액정, 외관, 카메라 스크래치, 소재 찍힘, 멍 전혀 없어요"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "디스플레이 및 모든 기능 정상으로 작동하구요"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "S급) 아이폰 15pro 128g 블랙; 아이폰 15pro  블랙 128g 입니다"
+  },
+  "back_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "액정, 외관, 카메라 스크래치, 소재 찍힘, 멍 전혀 없어요"
+  },
+  "side_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "액정, 외관, 카메라 스크래치, 소재 찍힘, 멍 전혀 없어요"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: (케이스 드려요",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "yxnuvqa13ra9",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

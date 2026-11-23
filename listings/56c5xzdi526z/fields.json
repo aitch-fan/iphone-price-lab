@@ -1,0 +1,129 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 1250000,
+  "capacity": 512,
+  "battery": null,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": "replacement_unused",
+  "case_included": 1,
+  "cable_included": 1,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 Pro"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "1250000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "512GB"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "기존에 가지고 있던 박스와 구성품도 함께 드립니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 Pro 512GB 블랙티타늄 정식 리퍼폰(애플 공식 교체·미사용); 11월 11일 애플 공식 서비스센터에서 유상으로 기기 전체 교체받은 아이폰 16 Pro 512GB 블랙티타늄입니다; * 색상: 블랙티타늄"
+  },
+  "seller_condition_claim": {
+   "source": "manual_text",
+   "quote": "기기 전체 교체 / 실사용 없음 / 케이스 / 풀커버필름 / 케이블 미사용",
+   "note": "기기 전체교체와 개별 배터리/화면교체 코드를 자동 동일시하지 않음. 배터리100/모든외관0을 미사용 주장만으로 채우지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290391054\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "case_included": {
+   "source": "manual_text",
+   "quote": "기기 전체 교체 / 실사용 없음 / 케이스 / 풀커버필름 / 케이블 미사용",
+   "note": "기기 전체교체와 개별 배터리/화면교체 코드를 자동 동일시하지 않음. 배터리100/모든외관0을 미사용 주장만으로 채우지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290391054\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "film_included": {
+   "source": "manual_text",
+   "quote": "기기 전체 교체 / 실사용 없음 / 케이스 / 풀커버필름 / 케이블 미사용",
+   "note": "기기 전체교체와 개별 배터리/화면교체 코드를 자동 동일시하지 않음. 배터리100/모든외관0을 미사용 주장만으로 채우지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290391054\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "cable_included": {
+   "source": "manual_text",
+   "quote": "기기 전체 교체 / 실사용 없음 / 케이스 / 풀커버필름 / 케이블 미사용",
+   "note": "기기 전체교체와 개별 배터리/화면교체 코드를 자동 동일시하지 않음. 배터리100/모든외관0을 미사용 주장만으로 채우지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1290391054\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

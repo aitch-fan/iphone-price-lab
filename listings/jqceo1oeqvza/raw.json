@@ -1,0 +1,64 @@
+{
+ "title": "아이폰 15 프로 512GB",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 512GB입니다.\n생활기스 사진 한장 빼곤 깨끗합니다.\n\n배터리 성능 79%, 사이클 1,207회\n고장없이 깨끗히 사용했습니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-03T16:47:29.178+09:00",
+ "boosted_at": "2026-11-03T16:47:29.175+09:00",
+ "favorite_count": 4,
+ "chat_count": 5,
+ "view_count": 98,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793691610735f0ca26499c917c7bab6d5ab07d6e711c31a5b3af93d9ee0f7d0f76c58d2e99a00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1793691610741778f211d279f2603392ccceacf96fd1b2cf0836fb34245e872788fe191037a690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793691610735f0ca26499c917c7bab6d5ab07d6e711c31a5b3af93d9ee0f7d0f76c58d2e99a00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1284933961\\images\\01.webp",
+   "sha256": "0240b9b712d5c35c12fa0103195bd6a753e4fcf58ebe93dd21c92e00071692b6",
+   "size_bytes": 93046,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1793691610741778f211d279f2603392ccceacf96fd1b2cf0836fb34245e872788fe191037a690.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1284933961\\images\\02.webp",
+   "sha256": "072a86b6e9dd7aadaa3091e4d665ddb1d885adaccc69ba02071121396a584d3f",
+   "size_bytes": 47150,
+   "width": 720,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/jqceo1oeqvza/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "jqceo1oeqvza",
+ "article_id": "jqceo1oeqvza",
+ "source_url": "https://www.daangn.com/kr/buy-sell/jqceo1oeqvza/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/jqceo1oeqvza/",
+ "legacy_article_id": "1284933961",
+ "input_locations": [
+  "line 48"
+ ],
+ "collected_at": "2026-11-07T23:15:34+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:15:34+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-512gb-jqceo1oeqvza/",
+  "dbId": "1284933961",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-512gb-jqceo1oeqvza/"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,96 @@
+{
+ "title": "아이폰 15 프로256",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 256기가이며 사진상 보이는 상태 그대로입니다.\n화면에 번짐 없는 흑점 하나랑 기스가 좀 있어 저렴히 판매합니다.\n위에 말씀드린 하자 제외하고 찍힘이나 휴대폰 뒷면 기스는 전혀 없습니다.\n사용하는데 아무 문제 없습니다.\n",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-05T13:03:12.934+09:00",
+ "boosted_at": "2026-10-07T19:09:33.761+09:00",
+ "favorite_count": 4,
+ "chat_count": 2,
+ "view_count": 164,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/b4ec47ce-3ac5-4b1c-b17c-fb754874ba98.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/da4525ce-eed9-4a07-a05b-3c94ac712754.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/094a33ae-5e35-42b4-8ea2-19cedcf31eb1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/b4ec47ce-3ac5-4b1c-b17c-fb754874ba98.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/qjh3r3zqivnf/images/01.webp",
+   "sha256": "27c4a577856f9f8eeee0091909e2de222fe9ae4f71bb012e3b8cbb890f623616",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 266282,
+   "size_bytes": 266282
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/da4525ce-eed9-4a07-a05b-3c94ac712754.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/qjh3r3zqivnf/images/02.webp",
+   "sha256": "08df8ba76d26293044c935749b905224bd21134ae9bfed12c6dfa910d09c1ed1",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 307480,
+   "size_bytes": 307480
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/094a33ae-5e35-42b4-8ea2-19cedcf31eb1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/qjh3r3zqivnf/images/03.webp",
+   "sha256": "2dcac5991c443472b3ddea3ac2763ba491688b31bab6e84714f6c786eef3c0e9",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 265828,
+   "size_bytes": 265828
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/qjh3r3zqivnf/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "qjh3r3zqivnf",
+ "article_id": "qjh3r3zqivnf",
+ "source_url": "https://www.daangn.com/kr/buy-sell/qjh3r3zqivnf/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/qjh3r3zqivnf/",
+ "legacy_article_id": "1261770106",
+ "collected_at": "2026-10-09T17:37:13+09:00",
+ "http_status": 200,
+ "input_sources": [
+  {
+   "file": "붙여넣은 텍스트.txt",
+   "location": "line 84"
+  }
+ ],
+ "input_locations": [
+  "추가URL_20261009!line84"
+ ],
+ "collection_batch": "20261009_additional",
+ "text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "text_review_method": "Codex full body review; automated draft followed by source corrections",
+ "photo_overview_indices": [
+  1,
+  2,
+  3
+ ],
+ "photo_overview_method": "All new photographs inspected as contact sheets; no normal-condition guarantee",
+ "photo_reviewed_indices": [
+  3
+ ],
+ "battery_screen_first_use_month": "2024-07",
+ "battery_screen_manufacture_month": "2024-05",
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

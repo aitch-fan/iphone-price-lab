@@ -1,0 +1,76 @@
+{
+ "title": "애플 아이폰 15프로 128GB 그레이",
+ "price_text": "630000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15프로 128GB 그레이\n정상해지\n찍힘 없음\n액정 생활 기스 있음\n배터리 효율 85%",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-20T09:47:04.667+09:00",
+ "boosted_at": "2026-10-23T19:06:58.068+09:00",
+ "favorite_count": 3,
+ "chat_count": 3,
+ "view_count": 54,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792457127467c5f8360c6d3348b45d1cc2b1ccb5853fa030beec496477e58baf74b074695fd30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17924571274710be18e2f6efe043ba80afe22247c601709d7f8876493ea176e49c0009daecef80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792457127475d17dd2f919354dec725b6a1d9ab4abce105e26b277185d9f313f800a53ca875d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792457127467c5f8360c6d3348b45d1cc2b1ccb5853fa030beec496477e58baf74b074695fd30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1273657273\\images\\01.webp",
+   "sha256": "7ae176c79ca591c533858df19fb97fbc78fb1f05bd379011e7fa897c124074d5",
+   "size_bytes": 243776,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17924571274710be18e2f6efe043ba80afe22247c601709d7f8876493ea176e49c0009daecef80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1273657273\\images\\02.webp",
+   "sha256": "3498dd7404706e7157f1fdbcd802bfadbfb3e408d3f2a39600c8e6cabe24388b",
+   "size_bytes": 227320,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792457127475d17dd2f919354dec725b6a1d9ab4abce105e26b277185d9f313f800a53ca875d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1273657273\\images\\03.webp",
+   "sha256": "cfbe69844cd6f195f4c8fd2fbc16e57df42ab17d4402e5752a6dd816dd877970",
+   "size_bytes": 243730,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/4ounhb765x89/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "4ounhb765x89",
+ "article_id": "4ounhb765x89",
+ "source_url": "https://www.daangn.com/kr/buy-sell/4ounhb765x89/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/4ounhb765x89/",
+ "legacy_article_id": "1273657273",
+ "input_locations": [
+  "line 552"
+ ],
+ "collected_at": "2026-11-07T23:42:22+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:22+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-128gb-%EA%B7%B8%EB%A0%88%EC%9D%B4-4ounhb765x89/",
+  "dbId": "1273657273",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-128gb-%EA%B7%B8%EB%A0%88%EC%9D%B4-4ounhb765x89/"
+ },
+ "photo_download_errors": []
+}

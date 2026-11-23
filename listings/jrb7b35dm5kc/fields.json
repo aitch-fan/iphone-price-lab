@@ -1,0 +1,108 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 390000,
+  "capacity": 128,
+  "battery": 85,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "박스 포함",
+  "battery_cycles": 578,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "390000.0"
+  },
+  "battery": {
+   "source": "photo:2; Codex visual review 2026-11-02",
+   "quote": "성능 최대치 85%",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1258461189\\images\\02.webp",
+   "sha256": "4662073f70c03a487ce94acd76d2a0a65ea083950cd7caccc0cd638e2567ec82",
+   "note": "Stored seller photo, not a physical-device inspection"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "사설수리 일절 없"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "배터리 효율 85% 박스 포함이에요 네고x"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 기스좀 있고,"
+  },
+  "capacity": {
+   "source": "title",
+   "quote": "128"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "옆면 흠집 있고요 사용감 좀 있습니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 블랙 128"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "battery_cycles": {
+   "source": "photo:2; Codex visual review 2026-11-02",
+   "quote": "사이클 수 578",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1258461189\\images\\02.webp",
+   "sha256": "4662073f70c03a487ce94acd76d2a0a65ea083950cd7caccc0cd638e2567ec82",
+   "note": "Stored seller photo, not a physical-device inspection"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요",
+  "back_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [
+   2
+  ],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

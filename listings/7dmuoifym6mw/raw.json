@@ -1,0 +1,105 @@
+{
+ "title": "아이폰15 블랙 128gb",
+ "price_text": "520000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15 블랙 128gb \n\n상태는 사진과 같습니다.\n\n구입했을 때부터 강화유리를 붙여 사용했습니다.\n\n지금도 강화유리를 붙인 상태에요.\n\n박스도 같이 드리고, 원하시면 구입해둔 기본 케이스도 같이 드려요.\n\n\n직거래는 양천향교역 8번 출구 앞에서 합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-07-26T17:40:52.406+09:00",
+ "boosted_at": "2026-07-26T17:40:52.403+09:00",
+ "favorite_count": 1,
+ "chat_count": 0,
+ "view_count": 7,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202607/17850550283041a6328bd3eaa9566f1dbf785c6d3ca1b221c6b3d27bf3a8c4459763d0bcc6db40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/17850550283552784a0f8c55ecb5de64592853d5e51b719be7d32d8a570f88180dcfec4810cba0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/1785055028401b0be0c73a8c20999d89c0217ec59f7a08a9ad749a89e279524bc7f755143e56d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/1785055028468e6d5e3d11494a3641754a7d6e75441e99f1370a0e3405122fd35aa6109398ddd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/1785055028502e4db0cf7ba5fa9918c42680de4e49fe47b36702bf8e86f8135d22c4751a1bc1c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/17850550283041a6328bd3eaa9566f1dbf785c6d3ca1b221c6b3d27bf3a8c4459763d0bcc6db40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/7dmuoifym6mw/images/01_7ca59cfa090f.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 223144,
+   "sha256": "ae1030bf1286b21188c0d1f3a24837081572b6456574eac972ce8a5e0ddf1f43"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/17850550283552784a0f8c55ecb5de64592853d5e51b719be7d32d8a570f88180dcfec4810cba0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/7dmuoifym6mw/images/02_706e15c02098.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 641522,
+   "sha256": "0a916bfa4c9905d200d08e9ed9870751ba0d65087a23251aaf5fd59b74834c6f"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/1785055028401b0be0c73a8c20999d89c0217ec59f7a08a9ad749a89e279524bc7f755143e56d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/7dmuoifym6mw/images/03_fd6ae896ab2a.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 635692,
+   "sha256": "1ed25ed313f4db691ca1077fbf7a10e34b5bad0894907249d9582c4bdfdfe2a0"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/1785055028468e6d5e3d11494a3641754a7d6e75441e99f1370a0e3405122fd35aa6109398ddd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/7dmuoifym6mw/images/04_f1d98b662882.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 231738,
+   "sha256": "4cd064c744fbb43b85eef4d794a99f9eb5b9f5adae42446202c11b7cc9f81707"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/1785055028502e4db0cf7ba5fa9918c42680de4e49fe47b36702bf8e86f8135d22c4751a1bc1c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/7dmuoifym6mw/images/05_f6d7385a6b96.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 39968,
+   "sha256": "c81889d2ed05dcd78c14a79a5945027bc8a254e37f6bdee037a38805f5bd6b6f"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/7dmuoifym6mw/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "7dmuoifym6mw",
+ "article_id": "7dmuoifym6mw",
+ "source_url": "https://www.daangn.com/kr/buy-sell/7dmuoifym6mw/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/7dmuoifym6mw/?share=true",
+ "input_locations": [
+  "조민서!C95"
+ ],
+ "collected_at": "2026-10-06T16:37:49+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  5
+ ],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 5,
+  "detail_photo_indices": [
+   5
+  ],
+  "overview_photo_indices": [],
+  "photo_observations": [
+   {
+    "article_id": "7dmuoifym6mw",
+    "index": 5,
+    "fields": {
+     "battery": 89,
+     "battery_cycles": 767
+    },
+    "note": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "title": "애플 아이폰 16 256GB 화이트",
+ "price_text": "770000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 일반 256G 화이트 색상 입니다.\n\n- 배터리 성능 최대치 90%\n- 박스 포함\n- 256GB",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-20T22:53:52.552+09:00",
+ "boosted_at": "2026-10-20T22:53:52.550+09:00",
+ "favorite_count": 2,
+ "chat_count": 0,
+ "view_count": 41,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179250423710431a3dac1674760186646c8905204ff190ba4943ab2472160a63e68d4552d25a00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792504237110b6dfe98615019ecab52b1a285127e442048c09ebadef3cc95f70cdb13fec088e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792504237115a990a5e52f509d532a1c10f51b918e64f8b845350913704f84d3b2b5313bd8120.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179250423711944cbd68bc551e7a0d5c4be87c29764d1f9707239019ee8368db23ad7c5a99d740.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792504306434daad2d324cd8572047ca1a38189bf6a1bae0a9f5a9aa832a0dc6805f03eef6ca0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179250423710431a3dac1674760186646c8905204ff190ba4943ab2472160a63e68d4552d25a00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1274250967\\images\\01.webp",
+   "sha256": "851963fff33530cc1d750dcd7214d58c1de0ad45d8644630e869320399c4b150",
+   "size_bytes": 124572,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792504237110b6dfe98615019ecab52b1a285127e442048c09ebadef3cc95f70cdb13fec088e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1274250967\\images\\02.webp",
+   "sha256": "b02268c4acf8d8003c096bccfdd37110b8b66cd839c676850f9883b07b43e291",
+   "size_bytes": 86228,
+   "width": 1260,
+   "height": 946
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792504237115a990a5e52f509d532a1c10f51b918e64f8b845350913704f84d3b2b5313bd8120.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1274250967\\images\\03.webp",
+   "sha256": "fe3cf17047f4e28afc89b6884f2cb6effb0817ce9414c82999bf7a3902f893f5",
+   "size_bytes": 142906,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179250423711944cbd68bc551e7a0d5c4be87c29764d1f9707239019ee8368db23ad7c5a99d740.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1274250967\\images\\04.webp",
+   "sha256": "97b12333b7dd1c364e686d44f2e637086b5923cb0f789369c6f5d30b6feeba1f",
+   "size_bytes": 70968,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792504306434daad2d324cd8572047ca1a38189bf6a1bae0a9f5a9aa832a0dc6805f03eef6ca0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1274250967\\images\\05.webp",
+   "sha256": "c6fd6eb836c5cb58b61134b425cdd228cb1d675c00854ba740d73a9576ca5926",
+   "size_bytes": 169184,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/rktdmbj38kru/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "rktdmbj38kru",
+ "article_id": "rktdmbj38kru",
+ "source_url": "https://www.daangn.com/kr/buy-sell/rktdmbj38kru/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/rktdmbj38kru/",
+ "legacy_article_id": "1274250967",
+ "input_locations": [
+  "line 318"
+ ],
+ "collected_at": "2026-11-07T23:16:15+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:16:15+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-16-256gb-%ED%99%94%EC%9D%B4%ED%8A%B8-rktdmbj38kru/",
+  "dbId": "1274250967",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-16-256gb-%ED%99%94%EC%9D%B4%ED%8A%B8-rktdmbj38kru/"
+ },
+ "photo_download_errors": []
+}

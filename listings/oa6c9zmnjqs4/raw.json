@@ -1,0 +1,97 @@
+{
+ "title": "아이폰 15  블루 128GB 풀박스 52만원",
+ "price_text": "520000.0",
+ "price_source": "public_html:product.price",
+ "description": "새 제품 같은 아이폰 15 블루 색상 128GB 판매해요\n구성품 모두 갖춰진 풀박스 상태 그대로 보관했어요\n사진에서 보시는 것처럼 깔끔하고 매력적인 블루 색상이 돋보여요\n사진, 영상 작업 많이 하시는 분들께 추천드리는 스마트폰이에요.\n사생활 보호필름 부착 되어 있어요.\n배터리 성능 86퍼센트.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 서대문구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-30T07:45:50.887+09:00",
+ "boosted_at": "2026-08-30T07:45:50.868+09:00",
+ "favorite_count": 7,
+ "chat_count": 6,
+ "view_count": 31,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/a793d77c-bed5-4593-aa9f-5c68bc3d8ce2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/c4dc26e5-8115-4d81-a2f1-0f9b2a7f85b5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/b8eff8a5-15fc-4ef1-b0ef-a3bbf7dcf26c.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/ececcbf0-6edd-4b74-b409-e2bbaee8ee28.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/a793d77c-bed5-4593-aa9f-5c68bc3d8ce2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1236269085\\images\\01.webp",
+   "sha256": "00a81fcc8d22516f80b3fbbd97b3795295616e843423a93b6e70cba8cae6e40e",
+   "size_bytes": 205094,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/c4dc26e5-8115-4d81-a2f1-0f9b2a7f85b5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1236269085\\images\\02.webp",
+   "sha256": "c8032a49de466e953bf8d672ef66f1747a6ac9bf579323ea2c3a38d268ad18db",
+   "size_bytes": 167206,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/b8eff8a5-15fc-4ef1-b0ef-a3bbf7dcf26c.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1236269085\\images\\03.webp",
+   "sha256": "6d247bee3321231f0dad64312f7a745b67957a42e4036fe751a196c2b0fc12d4",
+   "size_bytes": 90346,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/ececcbf0-6edd-4b74-b409-e2bbaee8ee28.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1236269085\\images\\04.webp",
+   "sha256": "3d9fa95db5c92b7ab7aabbb40f1ec0f48dd1c87547fe340cec59510e49903f28",
+   "size_bytes": 145132,
+   "width": 1440,
+   "height": 1080
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/oa6c9zmnjqs4/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "oa6c9zmnjqs4",
+ "article_id": "oa6c9zmnjqs4",
+ "source_url": "https://www.daangn.com/kr/buy-sell/oa6c9zmnjqs4/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/oa6c9zmnjqs4/",
+ "legacy_article_id": "1236269085",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 3,
+   "row": 7,
+   "column": 1,
+   "reported_model": "15",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1236269085?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:19:28+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:19:28+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%EB%B8%94%EB%A3%A8-128gb-%ED%92%80%EB%B0%95%EC%8A%A4-52%EB%A7%8C%EC%9B%90-oa6c9zmnjqs4/",
+  "dbId": "1236269085",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%EB%B8%94%EB%A3%A8-128gb-%ED%92%80%EB%B0%95%EC%8A%A4-52%EB%A7%8C%EC%9B%90-oa6c9zmnjqs4/"
+ },
+ "photo_download_errors": []
+}

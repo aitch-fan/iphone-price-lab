@@ -1,0 +1,123 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 650000,
+  "capacity": 128,
+  "battery": 83,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "수리이력 X; 프레임 기스 있으며",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "camera",
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "650000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 - 83%"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리이력 X"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 실기스 1개 존재"
+  },
+  "side_damage": {
+   "source": "description",
+   "quote": "프레임 기스 있으며"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15프로 128GB 네추럴 티타늄"
+  },
+  "functional_defect": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "망원카메라(3배율) 먼지유입으로인한 \n투명검은점 존재"
+  },
+  "defect_types": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "망원카메라(3배율) 먼지유입으로인한 \n투명검은점 존재"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "cable_included: 박스(케이블x),케이스 보유중입니다; film_included: 여분필름은 없습니다 유의 바랍니다",
+  "case_included": null,
+  "cable_included": 0,
+  "film_included": 0
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "c9rt3r2sq939",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

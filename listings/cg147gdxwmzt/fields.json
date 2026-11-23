@@ -1,0 +1,119 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 830000,
+  "capacity": 512,
+  "battery": null,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": null,
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "830000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "512GB"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "핸드폰 상자 가지고 있습니다"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리한적 없"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리한적 없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리한적 없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리한적 없"
+  },
+  "front_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "케이스 매번 끼고다녀서 기스도 없구요"
+  },
+  "back_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "케이스 매번 끼고다녀서 기스도 없구요"
+  },
+  "side_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "케이스 매번 끼고다녀서 기스도 없구요"
+  },
+  "functional_defect": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "고장, 수리한적 없습니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "film_included: 구매하시면 액정 필름 두개인가? 있는데 드릴게요",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "cg147gdxwmzt",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

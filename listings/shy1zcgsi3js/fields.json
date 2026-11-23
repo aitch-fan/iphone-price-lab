@@ -1,0 +1,179 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 250000,
+  "capacity": 512,
+  "battery": null,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "풀박스; FACE ID 기능 고장(사유 모름,등록 하려 하면 계속 오류났다고 뜸)",
+  "battery_cycles": 808,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 1,
+  "defect_types": "face_id",
+  "first_use_month": "2024-04",
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null,
+  "sale_scope": "phone_parts"
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "250000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "512GB"
+  },
+  "battery": {
+   "source": "manual_photo",
+   "quote": "본문88프로 / 자체 사진84%·808회",
+   "note": "본문/사진 수치 충돌의 선후관계 미확인. 대표 배터리성능을 임의 채택하지 않고 미확인으로 유지.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": 1,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\images\\01.webp",
+   "photo_sha256": "e64bbd385d670ed390048410b7932b67511c9989c382e72901ebb59856f11867"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "구성품:풀박스"
+  },
+  "defect_face_id": {
+   "source": "description",
+   "quote": "FACE ID 기능 고장(사유 모름,등록 하려 하면 계속 오류났다고 뜸)"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "FACE ID 기능 고장(사유 모름,등록 하려 하면 계속 오류났다고 뜸)"
+  },
+  "defect_types": {
+   "source": "description",
+   "quote": "FACE ID 기능 고장(사유 모름,등록 하려 하면 계속 오류났다고 뜸)"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "색상:내추럴 티타늄"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "수리 이력:0회(없음)",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_replaced": {
+   "source": "manual_text",
+   "quote": "수리 이력:0회(없음)",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "display_replaced": {
+   "source": "manual_text",
+   "quote": "수리 이력:0회(없음)",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "camera_replaced": {
+   "source": "manual_text",
+   "quote": "수리 이력:0회(없음)",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "sale_scope": {
+   "source": "manual_text",
+   "quote": "제목 부품용 / FACE ID 기능 고장",
+   "note": "단일 기기 표시가격은 보존하되 부품용 사용 목적/심한 기능하자를 별도 경고한다. 정상기기로 바꾸지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "본문88프로 / 자체 사진84%·808회",
+   "note": "본문/사진 수치 충돌의 선후관계 미확인. 대표 배터리성능을 임의 채택하지 않고 미확인으로 유지.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": 1,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\images\\01.webp",
+   "photo_sha256": "e64bbd385d670ed390048410b7932b67511c9989c382e72901ebb59856f11867"
+  },
+  "first_use_month": {
+   "source": "manual_photo",
+   "quote": "본문88프로 / 자체 사진84%·808회",
+   "note": "본문/사진 수치 충돌의 선후관계 미확인. 대표 배터리성능을 임의 채택하지 않고 미확인으로 유지.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\raw.json",
+   "photo_index": 1,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1291845783\\images\\01.webp",
+   "photo_sha256": "e64bbd385d670ed390048410b7932b67511c9989c382e72901ebb59856f11867"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "본문/사진 배터리 충돌; 대표 성능 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

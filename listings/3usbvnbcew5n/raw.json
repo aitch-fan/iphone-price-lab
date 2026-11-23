@@ -1,0 +1,109 @@
+{
+ "title": "아이폰16프로,512,실버,A급 팝니다:)",
+ "price_text": "950000.0",
+ "price_source": "public_html:product.price",
+ "description": "정상해지 기종 입니다:)\n사진상 보이는 상태 그대로 입니다\n\n정말 깨끗하게 쓴거 자부합니다\n오셔서 사진이랑 다르면 판매 안하겠습니다!\n\n사설수리 전혀 없구요,오셔서 다 확인가능해요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-01T10:57:41.463+09:00",
+ "boosted_at": "2026-10-01T10:57:41.454+09:00",
+ "favorite_count": 5,
+ "chat_count": 3,
+ "view_count": 59,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762561d34016c7825ad46878749aaa4040dfa6ce39ce63c42754bafa9aa83e9491b8450.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762566d16d40d917679c3c42f4c7f5117b1dd461170d5feec516a4a003d6a938ebcd7f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17908197625719253706d4e4baf21ea1d563f17f6ffd845489f16ef01c80ce86005eec45108290.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762575a2eb3b93462aad7ae278d479a55b0dd476133d9ea812a199f1d2de96d406f2f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762579b700d1860d5a44edb8a54966db6a59329fd190f7ccbdc58e952f220c1dbed5a60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762582301cf847e03a0f12369278dcea32ce2d65f5a479b58e95cfdd10657e36a2dfd50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762561d34016c7825ad46878749aaa4040dfa6ce39ce63c42754bafa9aa83e9491b8450.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/3usbvnbcew5n/images/01_a60370e2a84b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 164820,
+   "sha256": "3e01310e54fb52d75b53286e88fc18281eec2edf013105a72a2ae446046f4fe0"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762566d16d40d917679c3c42f4c7f5117b1dd461170d5feec516a4a003d6a938ebcd7f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/3usbvnbcew5n/images/02_f57a2ddc5202.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 185250,
+   "sha256": "39675e5dd0894d8e1471119e77d7b73a3f9a9b705f1c05ea66361900fa95207d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17908197625719253706d4e4baf21ea1d563f17f6ffd845489f16ef01c80ce86005eec45108290.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/3usbvnbcew5n/images/03_86bf295f5800.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 71914,
+   "sha256": "fd60686e8415049ecf5b300d7bb986b52e281fe8b2a9748b805ae5c5dffd7d5a"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762575a2eb3b93462aad7ae278d479a55b0dd476133d9ea812a199f1d2de96d406f2f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/3usbvnbcew5n/images/04_a9b663574bbe.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 88720,
+   "sha256": "2868e877b240cc16b98288c874f63a58135e60be210cbe108a59f9db5b98319e"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762579b700d1860d5a44edb8a54966db6a59329fd190f7ccbdc58e952f220c1dbed5a60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/3usbvnbcew5n/images/05_59945136c6ff.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 206318,
+   "sha256": "916f51c2da478cba7c4423b207eee36bebd8b94ae70b3555c0a4361b47378c4e"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1790819762582301cf847e03a0f12369278dcea32ce2d65f5a479b58e95cfdd10657e36a2dfd50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 6,
+   "saved": true,
+   "path": "articles/3usbvnbcew5n/images/06_7a16fabb054d.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 156684,
+   "sha256": "203730ad25a45c67c434a4c25287249348a0b5b3cc37f93ea2773274f3c486d9"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/3usbvnbcew5n/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "3usbvnbcew5n",
+ "article_id": "3usbvnbcew5n",
+ "source_url": "https://www.daangn.com/kr/buy-sell/3usbvnbcew5n/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/3usbvnbcew5n/?share=true",
+ "input_locations": [
+  "조민서!F207"
+ ],
+ "collected_at": "2026-10-06T16:45:21+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  5,
+  6
+ ],
+ "review_batch_keys": [
+  "photo_reviews_batch5.json:3usbvnbcew5n"
+ ],
+ "battery_screen_manufacture_month": "2024-08",
+ "battery_screen_first_use_month": "2024-09",
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 6,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

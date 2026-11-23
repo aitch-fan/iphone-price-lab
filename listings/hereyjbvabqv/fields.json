@@ -1,0 +1,161 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 580000,
+  "capacity": 128,
+  "battery": 79,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 0,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 819,
+  "color": "natural",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "필름 2장 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "580000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128g"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 : 79%"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "필름 2장 같이"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "819 사이클"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로 내츄럴 티타늄 128g; - 아이폰 15 프로 내츄럴 티타늄 128g (총 2개 중 1번째 매물입니다"
+  },
+  "front_damage": {
+   "source": "manual_text",
+   "quote": "찍힘/잔기스 전혀 없고",
+   "note": "판매자의 외관 무기스 진술.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "back_damage": {
+   "source": "manual_text",
+   "quote": "찍힘/잔기스 전혀 없고",
+   "note": "판매자의 외관 무기스 진술.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "side_damage": {
+   "source": "manual_text",
+   "quote": "찍힘/잔기스 전혀 없고",
+   "note": "판매자의 외관 무기스 진술.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "사설업체에서 교환/교체한적 없습니다 / 기기만 / 투명케이스 / 방탄필름2장",
+   "note": "총2개중1번째 진술과 배터리79/819를 보존. 동일 판매자 다른 글의77/1020과 자동 병합하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "사설업체에서 교환/교체한적 없습니다 / 기기만 / 투명케이스 / 방탄필름2장",
+   "note": "총2개중1번째 진술과 배터리79/819를 보존. 동일 판매자 다른 글의77/1020과 자동 병합하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "case_included": {
+   "source": "manual_text",
+   "quote": "사설업체에서 교환/교체한적 없습니다 / 기기만 / 투명케이스 / 방탄필름2장",
+   "note": "총2개중1번째 진술과 배터리79/819를 보존. 동일 판매자 다른 글의77/1020과 자동 병합하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "film_included": {
+   "source": "manual_text",
+   "quote": "사설업체에서 교환/교체한적 없습니다 / 기기만 / 투명케이스 / 방탄필름2장",
+   "note": "총2개중1번째 진술과 배터리79/819를 보존. 동일 판매자 다른 글의77/1020과 자동 병합하지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1292451902\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "functional_defect: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

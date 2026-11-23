@@ -1,0 +1,122 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 590000,
+  "capacity": 128,
+  "battery": 85,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "수리이력없",
+  "battery_cycles": 573,
+  "color": "white",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이블 포함",
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "590000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 수치는 85%"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "크게 보이는 흠집이 없다는 표현. 각 면 무손상 확정은 보류하며 수리이력없음 명시",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1287655717\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리이력없"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이블 포함"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "사이클은 573"
+  },
+  "front_damage": {
+   "source": "manual_text",
+   "quote": "크게 보이는 흠집이 없다는 표현. 각 면 무손상 확정은 보류하며 수리이력없음 명시",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1287655717\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "back_damage": {
+   "source": "manual_text",
+   "quote": "크게 보이는 흠집이 없다는 표현. 각 면 무손상 확정은 보류하며 수리이력없음 명시",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1287655717\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "side_damage": {
+   "source": "manual_text",
+   "quote": "크게 보이는 흠집이 없다는 표현. 각 면 무손상 확정은 보류하며 수리이력없음 명시",
+   "raw_path": "final_project\\02_intake\\user_urls_20261121\\pages\\1287655717\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 화이트 128기가; 아이폰 16 화이트 색상"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [],
+ "needs_review": false,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

@@ -1,0 +1,133 @@
+{
+ "title": "아이폰16 화이트 256GB",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "배터리 교체나 수리 이력 없습니다\n하단에 찍힘 있습니다 사진 확인\n배터리 성능 89\n카메라 잘 나옵니다\n드릴때는 초기화 해서 드릴겁니다~\n택배 원하시면 해드려요(비용 별도)\n충전기x 박스0\n가지고 있는 투명 케이스(새제품)도 같이 드려요\n네고 문의 정중히 거절합니다…",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 서대문구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-09T18:26:02.597+09:00",
+ "boosted_at": "2026-09-09T18:26:02.593+09:00",
+ "favorite_count": 6,
+ "chat_count": 2,
+ "view_count": 103,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823811baec3fd0e75d795c43bbad554eb7a5d3976b6f1f56fa39772afafdd892f0e4670.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823816ec9152cfceaef633cd3d93892cae55b8a9c9140270d8266cad8a649717ef95940.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178894582382032d003ae08cd7d8a04d4b631132b4161c515ee1676eb7ff944464b6836f071210.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823827c4da0d781c38411d179740fa3e3a7cf808ec255033a024d20d71117efc55af660.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17889458238309d8a08e049221edb67142a040369c1ac36b7528274b5ed66a55dbec72836e6ad0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823833f3c4a7c82e3be41e213c421f2cde2c8aae5f683f35c1380aee93cc5934be07fc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823835e7dbbe1fbedf72799d8678cec3b5408d63f59ce7d4f98b361abb84d48ae7fd830.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823811baec3fd0e75d795c43bbad554eb7a5d3976b6f1f56fa39772afafdd892f0e4670.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1243518675\\images\\01.webp",
+   "sha256": "5edbc49510f5cd14bfb4d2d105ebe626babf6ca9e9c9e86c877c000073847959",
+   "size_bytes": 65960,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823816ec9152cfceaef633cd3d93892cae55b8a9c9140270d8266cad8a649717ef95940.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1243518675\\images\\02.webp",
+   "sha256": "c2cd95d2dae3a4a3f93cc012785b570bbb5a4c9ecdb9f0360f6643e5cc4de752",
+   "size_bytes": 159586,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178894582382032d003ae08cd7d8a04d4b631132b4161c515ee1676eb7ff944464b6836f071210.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1243518675\\images\\03.webp",
+   "sha256": "e1c1d461397c109be4ad2da3f332fdb76d86e42bfb13a78998e4f355e59e44cb",
+   "size_bytes": 69916,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823827c4da0d781c38411d179740fa3e3a7cf808ec255033a024d20d71117efc55af660.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1243518675\\images\\04.webp",
+   "sha256": "8e91f2248049d42bfd686607444d2ba20f32834c2f20753e6a6750ccd4165ae9",
+   "size_bytes": 54164,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17889458238309d8a08e049221edb67142a040369c1ac36b7528274b5ed66a55dbec72836e6ad0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1243518675\\images\\05.webp",
+   "sha256": "a2f92388a05036e4b3431612c6a0ccb85e735689e3e3dfbae1477b4d72bd2a53",
+   "size_bytes": 97360,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823833f3c4a7c82e3be41e213c421f2cde2c8aae5f683f35c1380aee93cc5934be07fc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1243518675\\images\\06.webp",
+   "sha256": "20b6fd728b27362903fcabd7a80907a352cb77413ac2aa9bb1c05d9d7f4294c8",
+   "size_bytes": 101926,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 7,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788945823835e7dbbe1fbedf72799d8678cec3b5408d63f59ce7d4f98b361abb84d48ae7fd830.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/07.webp",
+   "path": "pages\\1243518675\\images\\07.webp",
+   "sha256": "fa3bdf3725ad85b75f3081628bed1998751f97273be3e8fa5eecf8de0d6e96c6",
+   "size_bytes": 132986,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/wpmaaanrxnvj/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "wpmaaanrxnvj",
+ "article_id": "wpmaaanrxnvj",
+ "source_url": "https://www.daangn.com/kr/buy-sell/wpmaaanrxnvj/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/wpmaaanrxnvj/",
+ "legacy_article_id": "1243518675",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 13,
+   "column": 3,
+   "reported_model": "16",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1243518675?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:47+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:47+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016-%ED%99%94%EC%9D%B4%ED%8A%B8-256gb-wpmaaanrxnvj/",
+  "dbId": "1243518675",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016-%ED%99%94%EC%9D%B4%ED%8A%B8-256gb-wpmaaanrxnvj/"
+ },
+ "photo_download_errors": []
+}

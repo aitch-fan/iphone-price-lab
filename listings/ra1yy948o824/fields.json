@@ -1,0 +1,119 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 1000000,
+  "capacity": 256,
+  "battery": 87,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박",
+  "battery_cycles": 791,
+  "color": "natural",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": 1,
+  "warranty_end": "2027-10-31",
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "1000000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 87퍼"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "사이클수 791"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "풀박으로 판매합니다 (필요없으면 말씀주세요)"
+  },
+  "applecare": {
+   "source": "title/description",
+   "quote": "애플케어플러스 27.10.31 까지 사용가능"
+  },
+  "warranty_end": {
+   "source": "title/description",
+   "quote": "애플케어플러스 27.10.31 까지 사용가능"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰16프로 네츄럴티타늄 256 특S급(애케플O); 아이폰16프로 네츄럴티타늄 256기가 특S급 판매합니다"
+  },
+  "front_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스 찍힘 없습니다"
+  },
+  "back_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스 찍힘 없습니다"
+  },
+  "side_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "기스 찍힘 없습니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "ra1yy948o824",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

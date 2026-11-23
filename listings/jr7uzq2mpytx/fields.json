@@ -1,0 +1,149 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 750000,
+  "capacity": 128,
+  "battery": 89,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 647,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": 1,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": "genuine",
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "필름 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": 0,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "750000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치89% / 사이클 수647",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 7,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1267983220\\images\\07.webp",
+   "sha256": "08be3b62a81b540d7f9cbf4457639d1b4637923d292a628850305687b803a250"
+  },
+  "third_party_repair": {
+   "source": "manual_text_review_20261109",
+   "quote": "사설업체 수리이력 없습니다 / 애플 공식 판매점에서 정품 디스플레이 교체 이력",
+   "note": "사설수리 부정을 긍정1로 오독한 추출 오류 정정. 정품/공식은 판매자 진술, 사진에 수리기록 화면은 없음."
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "필름 같이"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "박스에 동봉해서 보내드리고, 신지모루 사생활보호필름 같이 드려요"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 화이트 128GB + 박스; 아이폰 16프로 화이트 128기가 판매합니다"
+  },
+  "front_damage": {
+   "source": "manual_text_review_20261109",
+   "quote": "기스, 찍힘 등이 전혀 없을 정도로",
+   "note": "판매자의 기스/찍힘 없음 진술. 사진에 안 보인다는 이유로 정상 처리한 것이 아님."
+  },
+  "back_damage": {
+   "source": "manual_text_review_20261109",
+   "quote": "기스, 찍힘 등이 전혀 없을 정도로",
+   "note": "판매자의 기스/찍힘 없음 진술. 사진에 안 보인다는 이유로 정상 처리한 것이 아님."
+  },
+  "side_damage": {
+   "source": "manual_text_review_20261109",
+   "quote": "기스, 찍힘 등이 전혀 없을 정도로",
+   "note": "판매자의 기스/찍힘 없음 진술. 사진에 안 보인다는 이유로 정상 처리한 것이 아님."
+  },
+  "display_replaced": {
+   "source": "manual_text_review_20261109",
+   "quote": "사설업체 수리이력 없습니다 / 애플 공식 판매점에서 정품 디스플레이 교체 이력",
+   "note": "사설수리 부정을 긍정1로 오독한 추출 오류 정정. 정품/공식은 판매자 진술, 사진에 수리기록 화면은 없음."
+  },
+  "display_part_status": {
+   "source": "manual_text_review_20261109",
+   "quote": "사설업체 수리이력 없습니다 / 애플 공식 판매점에서 정품 디스플레이 교체 이력",
+   "note": "사설수리 부정을 긍정1로 오독한 추출 오류 정정. 정품/공식은 판매자 진술, 사진에 수리기록 화면은 없음."
+  },
+  "cable_included": {
+   "source": "manual_text_review_20261109",
+   "quote": "사생활보호필름 같이 드려요 / 충전케이블은 없습니다",
+   "note": ""
+  },
+  "film_included": {
+   "source": "manual_text_review_20261109",
+   "quote": "사생활보호필름 같이 드려요 / 충전케이블은 없습니다",
+   "note": ""
+  },
+  "battery_cycles": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치89% / 사이클 수647",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 7,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1267983220\\images\\07.webp",
+   "sha256": "08be3b62a81b540d7f9cbf4457639d1b4637923d292a628850305687b803a250"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "functional_defect: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+all_photo_overview+selected_original_size_review",
+ "review_metadata": {
+  "review_date_kst": "2026-11-09",
+  "text_reviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "photos_all_overviewed": true,
+  "photo_scope": "All150 new photos overviewed; selected originals reopened for evidence. Not exhaustive physical function, fine-scratch or serial verification.",
+  "condition_notes": "",
+  "training_hold_reason": null
+ }
+}

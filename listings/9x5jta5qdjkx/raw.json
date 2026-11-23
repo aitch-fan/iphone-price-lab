@@ -1,0 +1,61 @@
+{
+ "title": "아이폰16 프로 256 실버 판매합니다",
+ "price_text": "860000.0",
+ "price_source": "public_html:product.price",
+ "description": "기기 상태 S급 (외관 흠집 없어요)\n배터리 87%\n수리 이력 없습니다\n떨어뜨린적도 없습니다\n필음/케이스 장착하고 한번도 뺀적 없어요\n필름 새거로 교체해놨습니다\n유심만 장착후 바로 사용 가능해요\n\n아이폰18프로로 변경하게 되어 판매합니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-23T14:43:34.245+09:00",
+ "boosted_at": "2026-09-30T17:04:41.930+09:00",
+ "favorite_count": 9,
+ "chat_count": 3,
+ "view_count": 194,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790141992955713d7f7692f4f53912189b10e0f460c5f2fca18b4fe1a8044a9697215b141cf50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790141992963695529afc6735b204f74a48580231698092a617ba996a0ca5daef599adb9cb100.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790141992955713d7f7692f4f53912189b10e0f460c5f2fca18b4fe1a8044a9697215b141cf50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/9x5jta5qdjkx/images/01_cbd022fbb621.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 498754,
+   "sha256": "f82bf412f437a4dabe93f378a5b4729a15716db67100bc0eb23b3084b169be93"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790141992963695529afc6735b204f74a48580231698092a617ba996a0ca5daef599adb9cb100.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/9x5jta5qdjkx/images/02_3926a073f981.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 388350,
+   "sha256": "3c51fa2a3bf85026ae04d6986d01338596432ae9e5056eff9b96269853e75ba8"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/9x5jta5qdjkx/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "9x5jta5qdjkx",
+ "article_id": "9x5jta5qdjkx",
+ "source_url": "https://www.daangn.com/kr/buy-sell/9x5jta5qdjkx/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/9x5jta5qdjkx/?share=true",
+ "input_locations": [
+  "조민서!F204"
+ ],
+ "collected_at": "2026-10-06T16:45:12+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

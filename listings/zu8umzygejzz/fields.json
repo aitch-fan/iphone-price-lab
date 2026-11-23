@@ -1,0 +1,133 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 580000,
+  "capacity": 128,
+  "battery": 79,
+  "front_damage": 0,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스",
+  "battery_cycles": 1226,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "cable_included": 1,
+  "case_included": 1,
+  "film_included": 1
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 pro"
+  },
+  "price": {
+   "source": "Chrome rendered product h3 + product JSON-LD",
+   "quote": "580000"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "manual_photo",
+   "quote": "설정 화면 성능 최대치 79%와 사이클 1226회",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": 7,
+   "photo_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\images\\07.webp",
+   "photo_sha256": "66d351bcee0de4692a6319e59d26e11117696ac3bcf0070edd2825db2eca7f6b"
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "전면 무기스 진술, 모서리 찍힘. 박스·케이블·케이스·여분 필름.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "front_damage": {
+   "source": "manual_text",
+   "quote": "전면 무기스 진술, 모서리 찍힘. 박스·케이블·케이스·여분 필름.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "side_damage": {
+   "source": "manual_text",
+   "quote": "전면 무기스 진술, 모서리 찍힘. 박스·케이블·케이스·여분 필름.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 pro 128GB 화이트 티타늄; 아이폰 15프로 화이트 티타늄 / 실버 컬러"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "cable_included": {
+   "source": "manual_text",
+   "quote": "전면 무기스 진술, 모서리 찍힘. 박스·케이블·케이스·여분 필름.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "case_included": {
+   "source": "manual_text",
+   "quote": "전면 무기스 진술, 모서리 찍힘. 박스·케이블·케이스·여분 필름.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "film_included": {
+   "source": "manual_text",
+   "quote": "전면 무기스 진술, 모서리 찍힘. 박스·케이블·케이스·여분 필름.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "설정 화면 성능 최대치 79%와 사이클 1226회",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\raw.json",
+   "photo_index": 7,
+   "photo_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\zu8umzygejzz\\images\\07.webp",
+   "photo_sha256": "66d351bcee0de4692a6319e59d26e11117696ac3bcf0070edd2825db2eca7f6b"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

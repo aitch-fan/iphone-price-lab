@@ -1,0 +1,72 @@
+{
+ "title": "아이폰 15 핑크 512GB 판매합니다",
+ "price_text": "690000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15\n용량: 512GB (128GB아닙니다 고용량이라 사진, 동영상 저장 넉넉합니다)\n색상: 핑크\n최초 사용일 : 23년 12월\n배터리 성능 : 80% \n판매이유 : 휴대폰 변경\n구성품 : 박스 , 휴대폰 (충전기는 없습니다)\n\n액정, 뒷판 깨짐 까짐 일절 없습니다\n하자라고 하면 우측 상단 작은기스 있습니다 (사진참고)\n기능들은 모두 하자없이 작동 잘합니다\n애플 센터, 사설 수리 한적 아예 없습니다.\n\n구매하시면 필요없어진 케이스도 같이 드리겠습니다\n케이스티파이 리플케이스 흰색만입니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-07-13T19:25:10.941+09:00",
+ "boosted_at": "2026-07-24T18:25:22.978+09:00",
+ "favorite_count": 15,
+ "chat_count": 1,
+ "view_count": 229,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202607/17839382805293e0db93c6eaa166288337e0395477e1dae069335fd24352edcfecc31d36a214e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/1783938280534f708badbb7ed9a268195289b0ceabe8d011a0387e12b818bfcd6d2fb754012a10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202607/17839382805378deaf4dd8d82c5eae619c20324020a2b66355d1f3f34c1d300d37f1bc46b78fd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/17839382805293e0db93c6eaa166288337e0395477e1dae069335fd24352edcfecc31d36a214e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/pfu1qcgascsm/images/01_02f49ee3ae10.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 205324,
+   "sha256": "07a5de7b4e96a9b1b614471fb4a9969aabdbf89092e95966d4a7d82004957a74"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/1783938280534f708badbb7ed9a268195289b0ceabe8d011a0387e12b818bfcd6d2fb754012a10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/pfu1qcgascsm/images/02_c3b93499c7d0.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 180374,
+   "sha256": "e74256d75291835358af6a666ecdbb8bdd88739885c0007d97646149886ea9c5"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202607/17839382805378deaf4dd8d82c5eae619c20324020a2b66355d1f3f34c1d300d37f1bc46b78fd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/pfu1qcgascsm/images/03_64764a7e6b05.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 93276,
+   "sha256": "761ba6f249cd5036b670c19baeb9ae9a64605b8a7ee9fbe776b1af1d24938034"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/pfu1qcgascsm/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "pfu1qcgascsm",
+ "article_id": "pfu1qcgascsm",
+ "source_url": "https://www.daangn.com/kr/buy-sell/pfu1qcgascsm/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/pfu1qcgascsm/?share=true",
+ "input_locations": [
+  "조민서!C94"
+ ],
+ "collected_at": "2026-10-06T16:37:42+09:00",
+ "http_status": 200,
+ "targeted_text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

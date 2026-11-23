@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 15 블루 256GB 풀박",
+ "price_text": "550000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 블루 256GB\n배터리 78%\n생활기스 1도 없어요\n케이스 포함해서 풀박 드립니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-05T20:58:33.393+09:00",
+ "boosted_at": "2026-09-05T20:58:33.392+09:00",
+ "favorite_count": 2,
+ "chat_count": 1,
+ "view_count": 51,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1788609415444c88d66cb3987d68b98c0012d3fdc87c1b052dcaec55bb2f5a52b1cdbf13a238a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17886094154644a353bec646fdb86a4ba7f92d9056e249c8e3d9d878813a4cac104fd9f4c64490.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1788609415444c88d66cb3987d68b98c0012d3fdc87c1b052dcaec55bb2f5a52b1cdbf13a238a0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/afhys3cuwg7u/images/01_7ebc4025c9b3.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 248406,
+   "sha256": "875f58a2fcb04fda2d9c5e1a217aa02f94cc2f731acf49897f47c4c36a7202b7"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17886094154644a353bec646fdb86a4ba7f92d9056e249c8e3d9d878813a4cac104fd9f4c64490.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/afhys3cuwg7u/images/02_5fec236e4899.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 138602,
+   "sha256": "a216e2b053b3c41cbd119a808d2af709e8177f95c8650f302756dea44cd3f0a3"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/afhys3cuwg7u/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "afhys3cuwg7u",
+ "article_id": "afhys3cuwg7u",
+ "source_url": "https://www.daangn.com/kr/buy-sell/afhys3cuwg7u/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/afhys3cuwg7u/?share=true",
+ "input_locations": [
+  "조민서!C77"
+ ],
+ "collected_at": "2026-10-06T16:35:52+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

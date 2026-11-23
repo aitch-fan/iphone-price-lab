@@ -1,0 +1,100 @@
+{
+ "title": "아이폰 16 프로 512GB 화이트",
+ "price_text": "1000000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 512GB 모델입니다. \n배터리 성능은 93% 남아있고, 사용 횟수는 463회입니다. 2024년 9월 제조, 2024년 10월 최초 사용 제품이에요. \n직거래만 희망합니다\n장소 등촌역",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-10T00:31:26.748+09:00",
+ "boosted_at": "2026-10-11T00:33:18.674+09:00",
+ "favorite_count": 3,
+ "chat_count": 1,
+ "view_count": 48,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/df2cc259-33a8-4fd9-997b-f2c030de5c10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/80c117fa-9339-47a0-92f5-47a534da83c5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/377e5d72-61b8-4467-bce8-8d2b3e88e6e9.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/0516a35f-068f-4ac7-a458-dbfaf287f724.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/0d30afdb-0dcd-4ed4-9cff-5870119aade0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/df2cc259-33a8-4fd9-997b-f2c030de5c10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1265553995\\images\\01.webp",
+   "sha256": "88d46c65ed29f42d75977186cb2c9f78e0a4bc058a86bf46be9b0e8b7d1d12a0",
+   "size_bytes": 131888,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/80c117fa-9339-47a0-92f5-47a534da83c5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1265553995\\images\\02.webp",
+   "sha256": "aa9901242b0d629d1334e4e21ab319fdd40936bd6180315048847b322191e436",
+   "size_bytes": 84944,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/377e5d72-61b8-4467-bce8-8d2b3e88e6e9.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1265553995\\images\\03.webp",
+   "sha256": "8810ba2f06d3d49b36669262eb023e7f691b41d7faeff0156d4bbc4715fad638",
+   "size_bytes": 82486,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/0516a35f-068f-4ac7-a458-dbfaf287f724.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1265553995\\images\\04.webp",
+   "sha256": "3189063c9c5817ae98d8b5f1d7afb7c8add965880f9f55b988d3fc22a6847900",
+   "size_bytes": 144644,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/0d30afdb-0dcd-4ed4-9cff-5870119aade0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1265553995\\images\\05.webp",
+   "sha256": "ed4e6797d58993dba36e5318f8b9edccdbb03b7f45037025f593b3d128b1b424",
+   "size_bytes": 134178,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/uyfaw3mm2w5k/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "uyfaw3mm2w5k",
+ "article_id": "uyfaw3mm2w5k",
+ "source_url": "https://www.daangn.com/kr/buy-sell/uyfaw3mm2w5k/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/uyfaw3mm2w5k/",
+ "legacy_article_id": "1265553995",
+ "input_locations": [
+  "line 878"
+ ],
+ "collected_at": "2026-11-07T23:43:59+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:43:59+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-512gb-%ED%99%94%EC%9D%B4%ED%8A%B8-uyfaw3mm2w5k/",
+  "dbId": "1265553995",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-512gb-%ED%99%94%EC%9D%B4%ED%8A%B8-uyfaw3mm2w5k/"
+ },
+ "photo_download_errors": []
+}

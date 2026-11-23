@@ -1,0 +1,162 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 880000,
+  "capacity": 256,
+  "battery": 87,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 794,
+  "color": "desert",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": "2024-09",
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "880000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256기가"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "급처) 아이폰 16프로 256기가 데저트티타늄"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "수리 받은 이력도 없습니다",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_replaced": {
+   "source": "manual_text",
+   "quote": "수리 받은 이력도 없습니다",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "display_replaced": {
+   "source": "manual_text",
+   "quote": "수리 받은 이력도 없습니다",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "camera_replaced": {
+   "source": "manual_text",
+   "quote": "수리 받은 이력도 없습니다",
+   "note": "판매자의 수리/교체 없음 진술; 부품 진위의 독립 검증은 아님.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "박스안에 넣어드려요",
+   "note": "",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": null,
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery": {
+   "source": "manual_photo",
+   "quote": "사진 성능최대치87% / 사이클수794 / 최초사용2024-09",
+   "note": "해당 게시글 사진의 표시값. 촬영일/기기·게시글 동일성·관측일 실측 일치는 독립 인증되지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": 5,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\images\\05.webp",
+   "photo_sha256": "0696c40e16ff026107b4745fb491dbaf0ab2372be6c9a38f2f827b15fdcfa316"
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "사진 성능최대치87% / 사이클수794 / 최초사용2024-09",
+   "note": "해당 게시글 사진의 표시값. 촬영일/기기·게시글 동일성·관측일 실측 일치는 독립 인증되지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": 5,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\images\\05.webp",
+   "photo_sha256": "0696c40e16ff026107b4745fb491dbaf0ab2372be6c9a38f2f827b15fdcfa316"
+  },
+  "first_use_month": {
+   "source": "manual_photo",
+   "quote": "사진 성능최대치87% / 사이클수794 / 최초사용2024-09",
+   "note": "해당 게시글 사진의 표시값. 촬영일/기기·게시글 동일성·관측일 실측 일치는 독립 인증되지 않음.",
+   "raw_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\raw.json",
+   "photo_index": 5,
+   "photo_path": "final_project\\02_intake\\user_urls_20261119\\pages\\1254559268\\images\\05.webp",
+   "photo_sha256": "0696c40e16ff026107b4745fb491dbaf0ab2372be6c9a38f2f827b15fdcfa316"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+all_text_manual_review+all823_photo_overview+24_original_size_checks",
+ "review_metadata": {
+  "date_kst": "2026-11-19",
+  "text_reviewed": true,
+  "photos_all_overviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "condition_notes": "",
+  "training_hold_reason": ""
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "title": "아이폰 16 블랙 256GB",
+ "price_text": "800000.0",
+ "price_source": "public_html:product.price",
+ "description": "제품 아이폰 16 블랙 256GB\n잔기스는 있고 찍힘은 없어요\n배터리 성능 100%에 사이클 수 111회\n\n구성품은 사진에 보이는 그대로 본체만 있어요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "경기도 부천시",
+ "listed_age_text": "",
+ "posted_at": "2026-08-06T13:34:16.545+09:00",
+ "boosted_at": "2026-08-06T13:34:16.542+09:00",
+ "favorite_count": 2,
+ "chat_count": 1,
+ "view_count": 26,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/af623a817d86fa30854e905e6f4c8f5e04d2dc12e9dd270d266e98108c8ccfa6_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_4.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/af623a817d86fa30854e905e6f4c8f5e04d2dc12e9dd270d266e98108c8ccfa6_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/46ut4efpd741/images/01_a713a0d0c9d5.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 140588,
+   "sha256": "5fc1df4db083dd11485c8fafdd3d8ff0b6d32622284b70a24c35d63013788e6c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/46ut4efpd741/images/02_1d8a51f572b5.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 91970,
+   "sha256": "be5cc1d82ea8f35b82114c7eeeec874547a5725d523823b3bb9e49dfd7433ee6"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/46ut4efpd741/images/03_c80163025bc0.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 66566,
+   "sha256": "c20f19b60000c8c75d1b37832e904f440e788f1b03bc0eaf93cf8668b841565c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/46ut4efpd741/images/04_d491c5f36eed.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 64138,
+   "sha256": "34a103789a5f9b6dcae3539e322897ae0ebc5dfc8ca88fb0c2d726aabb982988"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_4.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/46ut4efpd741/images/05_2d35fcec5d08.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 150774,
+   "sha256": "6544c4c75a374428b90228b202dbf97a66e4b10b6014ac9ec8499785ae4e3eaf"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cf8e11acf1fda656b52f85f710be56b295c6643094cceefeae2df3d9cd3ff3a9_5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 6,
+   "saved": true,
+   "path": "articles/46ut4efpd741/images/06_a20813e125f5.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 80580,
+   "sha256": "fe0aadbfc77d6ec4f7f6d75d5099a050e44a60afe24a81548decd26dade13432"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/46ut4efpd741/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "46ut4efpd741",
+ "article_id": "46ut4efpd741",
+ "source_url": "https://www.daangn.com/kr/buy-sell/46ut4efpd741/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/46ut4efpd741/?share=true",
+ "input_locations": [
+  "조민서!E34"
+ ],
+ "collected_at": "2026-10-06T16:31:09+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 6,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

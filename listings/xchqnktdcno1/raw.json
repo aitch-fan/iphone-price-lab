@@ -1,0 +1,99 @@
+{
+ "title": "아이폰 16 프로 256GB 화이트 정상해지",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로 256GB (박스 같이드려요)\n\n액정 깨짐,기스 없고 테두리 기스 있습니다\n\n애플 공식 서비스센터에서 디스플레이 정품으로 교체했습니다\n\n배터리 성능 91 사이클 수 420\n\n중고거래 특성상 환불 안됩니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "인천광역시 계양구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-13T18:08:08.284+09:00",
+ "boosted_at": "2026-11-13T18:08:08.280+09:00",
+ "favorite_count": 1,
+ "chat_count": 2,
+ "view_count": 52,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557669d2b359df535b7af5035d2235d356b190378e67eb58c6a89b46a7375c44a0f1c60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557685a5b94a323af30828f8e6292a38e8eb3e10f9d1d9fcb2eb172d98dc88fe1d82dc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557698df73dbe83f0cdfd0ad77ec7d1c4854c80f24c46ac3c96f2b838570931dc38dc20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17945605577129ab667f6e7d778f0cb61d176beba52fdc73c87f632eea524b77d2eed30f6c90f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557728eeb9f954ebbc66788d43c77e2c7c89c8f4177359ac8928223a2675b562c57d5c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557669d2b359df535b7af5035d2235d356b190378e67eb58c6a89b46a7375c44a0f1c60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1291488968\\images\\01.webp",
+   "sha256": "eac63de61d9c160c367c06e80a3471212d385e3ad8cc19e8d13bc4d394c3b20f",
+   "size_bytes": 158328,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557685a5b94a323af30828f8e6292a38e8eb3e10f9d1d9fcb2eb172d98dc88fe1d82dc0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1291488968\\images\\02.webp",
+   "sha256": "a24afbb24621ff0802b4e211d6c787eb24b47c5e6821b1475b8ef0690d02ae2e",
+   "size_bytes": 135504,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557698df73dbe83f0cdfd0ad77ec7d1c4854c80f24c46ac3c96f2b838570931dc38dc20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1291488968\\images\\03.webp",
+   "sha256": "101e67c886c703356f11fec170151952a175d2aa0169e87bc91ad5ffd27ffdb0",
+   "size_bytes": 159962,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17945605577129ab667f6e7d778f0cb61d176beba52fdc73c87f632eea524b77d2eed30f6c90f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1291488968\\images\\04.webp",
+   "sha256": "84a839072342891f9addb6a9d023514951d4d33b8abd8dd1cdd7757b6a59606d",
+   "size_bytes": 175046,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794560557728eeb9f954ebbc66788d43c77e2c7c89c8f4177359ac8928223a2675b562c57d5c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1291488968\\images\\05.webp",
+   "sha256": "c7f935200a304d47f2ff7ab0031661e9f2464806151ab0dc88523bd4f4708ef9",
+   "size_bytes": 155452,
+   "width": 1440,
+   "height": 1080
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/xchqnktdcno1/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "xchqnktdcno1",
+ "article_id": "xchqnktdcno1",
+ "source_url": "https://www.daangn.com/kr/buy-sell/xchqnktdcno1/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/xchqnktdcno1/",
+ "legacy_article_id": "1291488968",
+ "input_locations": [
+  "추가_첨부텍스트:line 38"
+ ],
+ "collected_at": "2026-11-19T17:05:27+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:05:27+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-256gb-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%A0%95%EC%83%81%ED%95%B4%EC%A7%80-xchqnktdcno1/",
+  "dbId": "1291488968"
+ },
+ "photo_download_errors": []
+}

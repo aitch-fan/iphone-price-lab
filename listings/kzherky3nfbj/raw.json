@@ -1,0 +1,92 @@
+{
+ "title": "아이폰 16 프로 256GB 내추럴 티타늄(9/29 리퍼) 풀박스",
+ "price_text": "1000000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로 256GB 내추럴 티타늄입니다. \n박스 /구성품/ 수리 내역서 모두 있습니다. \n오늘 9/29에 애플스토어에서 전체 교체(리퍼) 받아서 사용하지 않았습니다. \n배터리 성능 100 \n교체일로 부터 90일 보증 있습니다. \n\n염창역 주변에서 거래 가능합니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-30T00:10:28.662+09:00",
+ "boosted_at": "2026-10-01T01:53:38.435+09:00",
+ "favorite_count": 9,
+ "chat_count": 6,
+ "view_count": 109,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17906944654200352528da96897ee02e8d4061cef6621748f47e771f9de68dd6a8c2af4e2a7aa0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790694465425d7758a2111117504ba3eb04bfa7062f17da0239c2df9472183b7088fb6c054040.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17906944654286586883069df6e2f3d43734c58dd726265ad80063be0890f359c96569e552c6f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17906944654200352528da96897ee02e8d4061cef6621748f47e771f9de68dd6a8c2af4e2a7aa0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/kzherky3nfbj/images/01.webp",
+   "sha256": "7277cedf5befddff640ca6a08b097d5c1e972033abe93b7d0e797b0e2eec2d22",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 117992,
+   "size_bytes": 117992
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790694465425d7758a2111117504ba3eb04bfa7062f17da0239c2df9472183b7088fb6c054040.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/kzherky3nfbj/images/02.webp",
+   "sha256": "43ac737a61f60cdec5c7c77e4fafafec9ba59118526b90d108c0e4d5f29a179f",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 143804,
+   "size_bytes": 143804
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17906944654286586883069df6e2f3d43734c58dd726265ad80063be0890f359c96569e552c6f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/kzherky3nfbj/images/03.webp",
+   "sha256": "8f2f7efab6ed332db2e94b85175675bb417a1737bde285de35736f848909584c",
+   "width": 1162,
+   "height": 870,
+   "bytes": 32910,
+   "size_bytes": 32910
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/kzherky3nfbj/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "kzherky3nfbj",
+ "article_id": "kzherky3nfbj",
+ "source_url": "https://www.daangn.com/kr/buy-sell/kzherky3nfbj/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/kzherky3nfbj/",
+ "legacy_article_id": "1257694993",
+ "collected_at": "2026-10-09T17:37:32+09:00",
+ "http_status": 200,
+ "input_sources": [
+  {
+   "file": "붙여넣은 텍스트.txt",
+   "location": "line 148"
+  }
+ ],
+ "input_locations": [
+  "추가URL_20261009!line148"
+ ],
+ "collection_batch": "20261009_additional",
+ "text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "text_review_method": "Codex full body review; automated draft followed by source corrections",
+ "photo_overview_indices": [
+  1,
+  2,
+  3
+ ],
+ "photo_overview_method": "All new photographs inspected as contact sheets; no normal-condition guarantee",
+ "photo_reviewed_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "title": "아이폰 16 프로 화이트 256GB 상태 최상!!!",
+ "price_text": "950000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 아이폰 16 프로 화이트 색상 256GB 모델입니당. \n사진에 다 보이진 않겠지만 기스 찍힘 등 문제 전혀 하나도 없습니다. 맨날 케이스 가죽케이스만 끼고 써서 문제 전혀 없습니다. \n91% 배터리 성능입니다.\n박스있습니당 충전기 선은 포함 x 대신 그 애플 정품 충전기 어탭터 하나 같이 드리겠습니다 필름은 붙어있어용\n구매할 때 쿠팡에서 구매했었습니당\n쿨거시 3만원 정도 네고 가능합니당!!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-04T22:57:18.678+09:00",
+ "boosted_at": "2026-10-07T01:48:13.459+09:00",
+ "favorite_count": 1,
+ "chat_count": 1,
+ "view_count": 58,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179112193481291f5ca1ce1cfb21188ace29626c3e78b7fb16de0be824ef35e7899a20d8782250.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17911219348243fe8dda880dde2b760bbb1219c3bd212218b1dcbf9639a98448eb0fedd95586b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791121934829da179f1cd43c160e99052e8af1e3dd040b297110c00ec1fe52b3c2c9f80a69bd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179112193481291f5ca1ce1cfb21188ace29626c3e78b7fb16de0be824ef35e7899a20d8782250.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/wann3aff45rn/images/01.webp",
+   "sha256": "7992c49ebb4b7468c4e21e69b6771ea5800c50be5c7e84b9a73d85a98fdfb650",
+   "width": 1079,
+   "height": 1440,
+   "bytes": 152418,
+   "size_bytes": 152418
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17911219348243fe8dda880dde2b760bbb1219c3bd212218b1dcbf9639a98448eb0fedd95586b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/wann3aff45rn/images/02.webp",
+   "sha256": "fd465223597e8516c3d7681033204c369816f14fe1538da0b2333d2d3827b350",
+   "width": 1206,
+   "height": 904,
+   "bytes": 81168,
+   "size_bytes": 81168
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791121934829da179f1cd43c160e99052e8af1e3dd040b297110c00ec1fe52b3c2c9f80a69bd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "path": "articles/wann3aff45rn/images/03.webp",
+   "sha256": "5df826c1aca5fb38d1f606e3eeae43f912bd301d9af1655f75d25785c8fbb841",
+   "width": 1080,
+   "height": 1440,
+   "bytes": 116660,
+   "size_bytes": 116660
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/wann3aff45rn/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "wann3aff45rn",
+ "article_id": "wann3aff45rn",
+ "source_url": "https://www.daangn.com/kr/buy-sell/wann3aff45rn/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/wann3aff45rn/",
+ "legacy_article_id": "1261418729",
+ "collected_at": "2026-10-09T17:37:23+09:00",
+ "http_status": 200,
+ "input_sources": [
+  {
+   "file": "붙여넣은 텍스트.txt",
+   "location": "line 116"
+  }
+ ],
+ "input_locations": [
+  "추가URL_20261009!line116"
+ ],
+ "collection_batch": "20261009_additional",
+ "text_reviewed_at": "2026-10-09T23:05:24+09:00",
+ "text_review_method": "Codex full body review; automated draft followed by source corrections",
+ "photo_overview_indices": [
+  1,
+  2,
+  3
+ ],
+ "photo_overview_method": "All new photographs inspected as contact sheets; no normal-condition guarantee",
+ "photo_reviewed_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

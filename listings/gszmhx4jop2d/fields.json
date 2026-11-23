@@ -1,0 +1,136 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 850000,
+  "capacity": 128,
+  "battery": 91,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": 1,
+  "warranty_end": "2027-05-30",
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "850000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 91%"
+  },
+  "warranty_end": {
+   "source": "title/description",
+   "quote": "자급제 아이폰 16 프로 화이트 128GB + 애케플 (~27년 5월 30일)"
+  },
+  "applecare": {
+   "source": "title/description",
+   "quote": "자급제 아이폰 16 프로 화이트 128GB + 애케플 (~27년 5월 30일)"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "자급제 아이폰 16 프로 화이트 128GB + 애케플 (~27년 5월 30일); 아이폰 15 프로 화이트 128GB 모델이에요"
+  },
+  "model": {
+   "source": "manual_photo_second_pass_20261108",
+   "photo_index": 8,
+   "photo_path": "final_project\\02_intake\\post_exam_received_20261107\\pages\\1240915455\\images\\08.webp",
+   "sha256": "2bbb61a6f7521dce306761c230eebb8cac0172d1d64fbd6277251bacc04d2e2c",
+   "quote": "우측 측면 버튼 아래 별도 카메라 컨트롤 확인",
+   "note": "제목16Pro·128GB, 후면3카메라와 자체 사진8의 카메라 컨트롤을 함께 대조. 본문15Pro 충돌을 해소한 추론. Apple 식별기준 https://support.apple.com/ko-kr/108044. 다른 글 사진만으로 정정하지 않음."
+  },
+  "frame_material": {
+   "source": "manual_photo_second_pass_20261108",
+   "photo_index": 8,
+   "photo_path": "final_project\\02_intake\\post_exam_received_20261107\\pages\\1240915455\\images\\08.webp",
+   "sha256": "2bbb61a6f7521dce306761c230eebb8cac0172d1d64fbd6277251bacc04d2e2c",
+   "quote": "수정 기종16pro의 파생 재질",
+   "note": "기종에 따른 파생값이며 사진에서 재질 성분을 직접 측정한 뜻이 아님."
+  }
+ },
+ "review_reasons": [
+  "제목/본문 모델 충돌",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "제목/본문 모델 충돌",
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ],
+  "second_pass_hold_resolution": "기종충돌 해소. 기존 재게시 대표 외 제외는 유지.",
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "제목/본문 모델 충돌",
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ]
+ }
+}

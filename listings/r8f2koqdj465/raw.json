@@ -1,0 +1,71 @@
+{
+ "title": "아이폰 16 Pro 512 블랙 티타늄 / 상태 매우 좋음",
+ "price_text": "950000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 Pro 512GB 블랙 티타늄 판매합니다.\n\n약 2년 사용했으며 최근까지 정상적으로 사용하던 폰입니다.\n\n사용 기간 내내 케이스와 액정 보호필름을 사용해서 전체적으로 상태 매우 깨끗합니다. 보호필름은 사진찍으면서 제거했으며, 눈에 띄는 큰 찍힘이나 스크래치 없습니다.\n\n수리 이력 없고, 카메라 / Face ID / 버튼 등 기능적인 이상 없이 모두 정상 작동합니다.\n\n배터리 성능 88%\n\n박스와 충전 케이블 함께 드리며, 케이블은 사용 횟수가 많지 않아 상태 좋습니다.\n\n상태가 썩 좋지 않지만 케이스티파이 오베이 케이스도 드릴게요\n\n기기 변경으로 판매합니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-15T18:15:30.609+09:00",
+ "boosted_at": "2026-09-18T14:02:49.457+09:00",
+ "favorite_count": 9,
+ "chat_count": 2,
+ "view_count": 187,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17894636385294be424801602d9197b16b47d8538d47db48a88899de375fd0662a2f734021d940.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789463638537fb29bed3a258f1056ca6a98e6f0d067f6ced6a68e205460747e180a51eaebd5e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789463839256cc796008cee36220f0e435e75d67bcbec37c86de272ec047292f61795745fa6d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17894636385294be424801602d9197b16b47d8538d47db48a88899de375fd0662a2f734021d940.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/r8f2koqdj465/images/01_588a42c6ad6b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 121172,
+   "sha256": "90743b0410e54a6d48316aad42e140b7d63b884a790af5f13c03ef0116ef6b23"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789463638537fb29bed3a258f1056ca6a98e6f0d067f6ced6a68e205460747e180a51eaebd5e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/r8f2koqdj465/images/02_82bf4a0cfa86.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 114526,
+   "sha256": "7254c0ffc48e7d1ee17490d739f7d5e43b4405fc008d260aa3c1105eaba9ae5c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789463839256cc796008cee36220f0e435e75d67bcbec37c86de272ec047292f61795745fa6d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/r8f2koqdj465/images/03_b9db0dc64f10.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 164960,
+   "sha256": "597d1f8cbb2409d307fa313327a22a0ac5661bfffe1015fbe6a15397558ec264"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/r8f2koqdj465/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "r8f2koqdj465",
+ "article_id": "r8f2koqdj465",
+ "source_url": "https://www.daangn.com/kr/buy-sell/r8f2koqdj465/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/r8f2koqdj465/?share=true",
+ "input_locations": [
+  "조민서!F163"
+ ],
+ "collected_at": "2026-10-06T16:43:08+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

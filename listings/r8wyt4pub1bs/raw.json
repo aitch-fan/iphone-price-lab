@@ -1,0 +1,73 @@
+{
+ "title": "아이폰 15 128 블랙팝니다",
+ "price_text": "450000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 128기가\n2024년 3월에 구매해서 사용했어요\n배터리 성능은 83% 남아있고 \n문서 작업이나 영상 시청 등 다용도로 활용하기 좋은 스마트폰이에요\n하단 및 카메라 기스 존재합니다\n마지막 가격 낮춥니다 안팔리면 업체에 판매할께요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 은평구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-26T13:44:17.844+09:00",
+ "boosted_at": "2026-08-26T13:44:17.842+09:00",
+ "favorite_count": 2,
+ "chat_count": 3,
+ "view_count": 38,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cc1405ff6f3ed74dd6763cc28df7d7bdc89bfe7f0979bf8a492994b57585d324_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/cc1405ff6f3ed74dd6763cc28df7d7bdc89bfe7f0979bf8a492994b57585d324_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cc1405ff6f3ed74dd6763cc28df7d7bdc89bfe7f0979bf8a492994b57585d324_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1233939209\\images\\01.webp",
+   "sha256": "521aea8082763b1fb6398eeab1459f1a2cf7174d4d0ebbc7ffc2470023577a9a",
+   "size_bytes": 139976,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/cc1405ff6f3ed74dd6763cc28df7d7bdc89bfe7f0979bf8a492994b57585d324_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1233939209\\images\\02.webp",
+   "sha256": "800cac02802d7529da9d5a327f337b7d474a82b4f7e29dc42756c2d91dd70d5f",
+   "size_bytes": 198698,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/r8wyt4pub1bs/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "r8wyt4pub1bs",
+ "article_id": "r8wyt4pub1bs",
+ "source_url": "https://www.daangn.com/kr/buy-sell/r8wyt4pub1bs/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/r8wyt4pub1bs/",
+ "legacy_article_id": "1233939209",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 14,
+   "column": 1,
+   "reported_model": "15",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1233939209?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:49+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:49+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-128-%EB%B8%94%EB%9E%99%ED%8C%9D%EB%8B%88%EB%8B%A4-r8wyt4pub1bs/",
+  "dbId": "1233939209",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-128-%EB%B8%94%EB%9E%99%ED%8C%9D%EB%8B%88%EB%8B%A4-r8wyt4pub1bs/"
+ },
+ "photo_download_errors": []
+}

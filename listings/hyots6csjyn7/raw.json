@@ -1,0 +1,99 @@
+{
+ "title": "애플 아이폰 16 프로 블랙 1TB",
+ "price_text": "960000.0",
+ "price_source": "public_html:product.price",
+ "description": "애플 아이폰 16 프로 블랙 색상이에요. 용량은 1TB로 넉넉하게 사용할 수 있어요. 배터리 성능 최대치 89%이며 사이클 수는 830회예요. 고용량 사진이나 영상을 많이 담기에 아주 좋아요.\n\n박스와 같이 드리며, 원하시면 케이스랑 카메라 보호필름이랑 액정 보호필름 같이 드립니다.\n\n거래장소는 화곡역 또는 협의 가능합니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-06T16:16:11.735+09:00",
+ "boosted_at": "2026-11-06T16:16:11.729+09:00",
+ "favorite_count": 12,
+ "chat_count": 1,
+ "view_count": 136,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17939489054901c03be8ec6e2218fe4c2eab2b879b7fbdc12e946478097e0b33d543a6c7fd7e80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179394890549487ce3246912a7e9bfccc5fd78cd6f932959db9bb1ae4764220afb81bb9a486c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17939490511775be452a0c73efd825e599306ca1b22881e2783c99921d20b144d820c708573130.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/179394890549593b03c030255621344e190ed55fac0f05176f65d5572437eb4cb3aaa7116e1c60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17939489054967a16a9801a260eb2a9724e1ac8e0abb0200c769d46fb26b14849a4e979c26d1b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17939489054901c03be8ec6e2218fe4c2eab2b879b7fbdc12e946478097e0b33d543a6c7fd7e80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1286858030\\images\\01.webp",
+   "sha256": "216d182895d16eca151a36d80312aba52eb4889ea37768c83472d02bc01c3a97",
+   "size_bytes": 50200,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179394890549487ce3246912a7e9bfccc5fd78cd6f932959db9bb1ae4764220afb81bb9a486c50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1286858030\\images\\02.webp",
+   "sha256": "04be3514a5d8df9da2fe7af29b9fcd1e8505d202cfceff9342385d0475d65957",
+   "size_bytes": 33616,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17939490511775be452a0c73efd825e599306ca1b22881e2783c99921d20b144d820c708573130.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1286858030\\images\\03.webp",
+   "sha256": "97167ed36d62c4ad5080693bfcfd46e663fac3cb3e7ed4a2f42bcf5eaf446d32",
+   "size_bytes": 72822,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/179394890549593b03c030255621344e190ed55fac0f05176f65d5572437eb4cb3aaa7116e1c60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1286858030\\images\\04.webp",
+   "sha256": "66c2043b0533dac7160858215be4a5ad8f7993a74d9d28f8a275716bd0d59437",
+   "size_bytes": 41558,
+   "width": 662,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17939489054967a16a9801a260eb2a9724e1ac8e0abb0200c769d46fb26b14849a4e979c26d1b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1286858030\\images\\05.webp",
+   "sha256": "c8fbad2cb42603f59928a206ef6b1a15b913def0edebb0ffe7af001296544f8f",
+   "size_bytes": 36182,
+   "width": 662,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/hyots6csjyn7/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "hyots6csjyn7",
+ "article_id": "hyots6csjyn7",
+ "source_url": "https://www.daangn.com/kr/buy-sell/hyots6csjyn7/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/hyots6csjyn7/",
+ "legacy_article_id": "1286858030",
+ "input_locations": [
+  "추가_첨부텍스트:line 200"
+ ],
+ "collected_at": "2026-11-19T17:06:42+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:06:42+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-%EB%B8%94%EB%9E%99-1tb-hyots6csjyn7/",
+  "dbId": "1286858030"
+ },
+ "photo_download_errors": []
+}

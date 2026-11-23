@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 16 프로 256gb 티타늄 그레이 리퍼폰",
+ "price_text": "1150000.0",
+ "price_source": "public_html:product.price",
+ "description": "리퍼로 새상품 교체 받고 전원만 켜놓은 물건입니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-12T11:09:45.196+09:00",
+ "boosted_at": "2026-08-13T11:14:20.934+09:00",
+ "favorite_count": 5,
+ "chat_count": 1,
+ "view_count": 52,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1786500485354a99fd69f4819f30a6ccd574b0b58379fdd25ace6ad97af0f87749e0ac30b54d70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/17865004853662c038159dc6556d79271ad1f5847ed2fc84eaddc077051d02353fb78d4ff5cba0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1786500485354a99fd69f4819f30a6ccd574b0b58379fdd25ace6ad97af0f87749e0ac30b54d70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/7u74o41284vs/images/01_6569cb834372.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 138670,
+   "sha256": "c34484b085c195b537df5fb66e5caa1d13d3c1bb51b91b96cb3a7d15a723bdf6"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/17865004853662c038159dc6556d79271ad1f5847ed2fc84eaddc077051d02353fb78d4ff5cba0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/7u74o41284vs/images/02_ff1e41009346.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 89964,
+   "sha256": "367d3dfd7d980958899840d1ae65cefd8d5ee6b91c215a6f265efb1372f5aee3"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/7u74o41284vs/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "7u74o41284vs",
+ "article_id": "7u74o41284vs",
+ "source_url": "https://www.daangn.com/kr/buy-sell/7u74o41284vs/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/7u74o41284vs/?share=true",
+ "input_locations": [
+  "조민서!F244"
+ ],
+ "collected_at": "2026-10-06T16:47:18+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

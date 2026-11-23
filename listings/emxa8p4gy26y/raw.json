@@ -1,0 +1,133 @@
+{
+ "title": "애플 아이폰 15128GB (46만)",
+ "price_text": "460000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 실버 색상의 아이폰 15 128GB(화이트) 판매합니다. 상태 A급.\n카메라 쪽 살짝 긁힘이 있습니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 마포구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-31T09:13:19.008+09:00",
+ "boosted_at": "2026-08-31T09:13:19.003+09:00",
+ "favorite_count": 3,
+ "chat_count": 0,
+ "view_count": 61,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1788134802915540a1fdaafb693e447b1be32c952285f97ae1b6b754dc9a63c825bc3849c09c70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1788134802920defb5b094d4e812e8cf9dec2e87a6e6dbed5bc5e88b0ac1f4472fc104db47de80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/17881348029259d268127b44ceb90347e49a53a54020ee953ffdb750eb1d4e658d2b5ecedf27c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1788134802929cf63c69d4b91107e2c59e781b2539edfa4b77cad464abbef643335338fe87d130.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/17881348029341d67d5fbcb37b15963fa40d421f51c3a101574e7b2165de172cd64d988e050d00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/178813480293852cbe3be4dcac077a170a98806ac792221ec347d5ee2c8633324c276783e0d4c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1788134950787e633b5ba8ce2e561d0ca55f4bfac7d9d007a2b041c9743837773e52b8fe00b180.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1788134802915540a1fdaafb693e447b1be32c952285f97ae1b6b754dc9a63c825bc3849c09c70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1237013765\\images\\01.webp",
+   "sha256": "9c7aa4e346e33023427d0d224dcca85a99be9176a1a9b86b8d853b131b2db8fd",
+   "size_bytes": 82034,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1788134802920defb5b094d4e812e8cf9dec2e87a6e6dbed5bc5e88b0ac1f4472fc104db47de80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1237013765\\images\\02.webp",
+   "sha256": "252983c8154c933166ab3a49ffa310c3c17e6a8de7ada7d4a3ad692773ba4b37",
+   "size_bytes": 74960,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/17881348029259d268127b44ceb90347e49a53a54020ee953ffdb750eb1d4e658d2b5ecedf27c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1237013765\\images\\03.webp",
+   "sha256": "c7796c7bc8987d86031dfb989b315b3d74a0ef9128ec8ce5eecbaccb75064ce1",
+   "size_bytes": 102298,
+   "width": 1179,
+   "height": 884
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1788134802929cf63c69d4b91107e2c59e781b2539edfa4b77cad464abbef643335338fe87d130.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1237013765\\images\\04.webp",
+   "sha256": "ae689b9a1d8e754d167c32cb0f44bb1ba37d7e3eadd9275800ebbfbbfc7f6e75",
+   "size_bytes": 100966,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/17881348029341d67d5fbcb37b15963fa40d421f51c3a101574e7b2165de172cd64d988e050d00.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1237013765\\images\\05.webp",
+   "sha256": "1690dbf1d23eea4367ed43b916fb45a4acea9c3a8f6393eb19de38e60e6e8af6",
+   "size_bytes": 83930,
+   "width": 1179,
+   "height": 884
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/178813480293852cbe3be4dcac077a170a98806ac792221ec347d5ee2c8633324c276783e0d4c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1237013765\\images\\06.webp",
+   "sha256": "8f946f1f44ced67de8e9f65406c3b20df8ce94a56c02ebc70a6331923823ff41",
+   "size_bytes": 98880,
+   "width": 664,
+   "height": 1440
+  },
+  {
+   "index": 7,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1788134950787e633b5ba8ce2e561d0ca55f4bfac7d9d007a2b041c9743837773e52b8fe00b180.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/07.webp",
+   "path": "pages\\1237013765\\images\\07.webp",
+   "sha256": "b2e6f8ee7bf485a2cf8786173b8dde4c8d00ba4902ec2dbe6d92fb01601a49dd",
+   "size_bytes": 59360,
+   "width": 664,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/emxa8p4gy26y/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "emxa8p4gy26y",
+ "article_id": "emxa8p4gy26y",
+ "source_url": "https://www.daangn.com/kr/buy-sell/emxa8p4gy26y/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/emxa8p4gy26y/",
+ "legacy_article_id": "1237013765",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 13,
+   "column": 1,
+   "reported_model": "15",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1237013765?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:44+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:44+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-15128gb-46%EB%A7%8C-emxa8p4gy26y/",
+  "dbId": "1237013765",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-15128gb-46%EB%A7%8C-emxa8p4gy26y/"
+ },
+ "photo_download_errors": []
+}

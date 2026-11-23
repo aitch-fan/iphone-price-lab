@@ -1,0 +1,64 @@
+{
+ "title": "아이폰 16pro 512기가 화이트",
+ "price_text": "900000.0",
+ "price_source": "public_html:product.price",
+ "description": "케이블 제외 풀박스\n배터리 성능 89%\n하단 미세한 찍힘 외에 카메라, 액정 전부 손상 없습니다\n필요하시면 일본에서 사온 케이스도 같이 드려요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-30T21:18:12.375+09:00",
+ "boosted_at": "2026-11-05T14:48:22.782+09:00",
+ "favorite_count": 5,
+ "chat_count": 1,
+ "view_count": 153,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17933625559052edc9339e6f4bd42643b9e319ee393da0a83e7bc32beb3eb999b5e44c7c6b58f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17933625559062edc9339e6f4bd42643b9e319ee393da0a83e7bc32beb3eb999b5e44c7c6b58f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17933625559052edc9339e6f4bd42643b9e319ee393da0a83e7bc32beb3eb999b5e44c7c6b58f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1282010972\\images\\01.webp",
+   "sha256": "11dc2f4372712b84e4f7b9b74010275381a2bea4bf5bde7a8351531152f7569b",
+   "size_bytes": 74412,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17933625559062edc9339e6f4bd42643b9e319ee393da0a83e7bc32beb3eb999b5e44c7c6b58f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1282010972\\images\\02.webp",
+   "sha256": "c0a6886d7b6c8b7dce217e757c005f4212f02758d072c8847589ecd701b607d9",
+   "size_bytes": 103776,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/1tosdpqi8xnb/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "1tosdpqi8xnb",
+ "article_id": "1tosdpqi8xnb",
+ "source_url": "https://www.daangn.com/kr/buy-sell/1tosdpqi8xnb/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/1tosdpqi8xnb/",
+ "legacy_article_id": "1282010972",
+ "input_locations": [
+  "line 138"
+ ],
+ "collected_at": "2026-11-07T23:15:47+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:15:47+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16pro-512%EA%B8%B0%EA%B0%80-%ED%99%94%EC%9D%B4%ED%8A%B8-1tosdpqi8xnb/",
+  "dbId": "1282010972",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16pro-512%EA%B8%B0%EA%B0%80-%ED%99%94%EC%9D%B4%ED%8A%B8-1tosdpqi8xnb/"
+ },
+ "photo_download_errors": []
+}

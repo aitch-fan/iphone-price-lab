@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 16 퍼플 128GB",
+ "price_text": "750000.0",
+ "price_source": "public_html:product.price",
+ "description": "세컨폰으로 자급제 구매후 집에 보관 했어요 \n베터리 100프로 예요 \n필름 했고 케이스잇고 기스 없음 \n필요없어서 판매 합니다 \n풀박스 입니다 \n중고특성상 교환반품 안됩니다\n직거래만 가능 신정역 목동역",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-27T16:00:30.987+09:00",
+ "boosted_at": "2026-09-27T16:00:30.985+09:00",
+ "favorite_count": 3,
+ "chat_count": 0,
+ "view_count": 31,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790492311386fc979465941e0f5042788c5a58ccc036cf5b015773affbc58cd01bd7d77253330.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790492311393b7743a26ef127f446f2e93f400798ff8b09414e057398bcf3755e832f35397c30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790492311386fc979465941e0f5042788c5a58ccc036cf5b015773affbc58cd01bd7d77253330.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/fevaq3hhpor4/images/01_03eee7ef6710.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 218436,
+   "sha256": "c53b9efd8b80edb4285a4e556846791a31d494d178332c40cc2060dfc60156cb"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790492311393b7743a26ef127f446f2e93f400798ff8b09414e057398bcf3755e832f35397c30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/fevaq3hhpor4/images/02_f67bfacd60bd.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 209822,
+   "sha256": "785119fbdb248633820654dc69d85a5023835ddc8784c3b5e4909da43aa04485"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/fevaq3hhpor4/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "fevaq3hhpor4",
+ "article_id": "fevaq3hhpor4",
+ "source_url": "https://www.daangn.com/kr/buy-sell/fevaq3hhpor4/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/fevaq3hhpor4/?share=true",
+ "input_locations": [
+  "조민서!E89"
+ ],
+ "collected_at": "2026-10-06T16:37:15+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "fields": {
+  "model": "16",
+  "price": 640000,
+  "capacity": 256,
+  "battery": 91,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 847,
+  "color": "pink",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "640000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256G"
+  },
+  "battery": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치91% / 사이클 수847",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1287775091\\images\\10.webp",
+   "sha256": "7f52019c21e8f062ed5afbdbe48d934edecf344e91ecc6178abcd2cab80c8451"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "애플 아이폰 16 핑크256G; 애플 아이폰 16 핑크 색상이에요"
+  },
+  "other_cosmetic_damage": {
+   "source": "manual_text_review_20261109",
+   "quote": "밑부분 살짝 기스있고",
+   "note": "전면/측면 위치를 본문만으로 임의 확정하지 않음."
+  },
+  "battery_cycles": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치91% / 사이클 수847",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 10,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1287775091\\images\\10.webp",
+   "sha256": "7f52019c21e8f062ed5afbdbe48d934edecf344e91ecc6178abcd2cab80c8451"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121029",
+   "quote": "iPhone 16: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+all_photo_overview+selected_original_size_review",
+ "review_metadata": {
+  "review_date_kst": "2026-11-09",
+  "text_reviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photos_all_overviewed": true,
+  "photo_scope": "All150 new photos overviewed; selected originals reopened for evidence. Not exhaustive physical function, fine-scratch or serial verification.",
+  "condition_notes": "",
+  "training_hold_reason": null
+ }
+}

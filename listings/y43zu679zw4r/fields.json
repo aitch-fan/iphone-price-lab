@@ -1,0 +1,124 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 950000,
+  "capacity": 512,
+  "battery": 86,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스; 모든 기능 정상",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이블 포함",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": 1,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "950000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "512GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 상태 86%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "깨끗✨아이폰 16프로 화이트 티타늄 512GB 풀박스; 케이블 포함 구성품 모두 갖춰진 풀박스 상태로,"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "모든 기능 정상 작동하고 전체적으로 깨끗해요"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이블 포함"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "깨끗✨아이폰 16프로 화이트 티타늄 512GB 풀박스; 아이폰 16프로 화이트 색상 512GB 판매합니다"
+  },
+  "cable_included": {
+   "source": "manual_text_review_20261107",
+   "quote": "정품 케이블도 모두 드려요",
+   "note": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ],
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "title": "아이폰 16프로 512 화이트",
+ "price_text": "950000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 512 화이트 판매합니다\n케이스를 뺀 적도 없고 늘 강화필름으로 사용했습니다\n오른쪽 아래 찍힘 아주 작게 있습니다\n\n배터리 성능 90%\n\n발산역이나 영등포역 근처 거래 가능해요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-18T15:16:21.213+09:00",
+ "boosted_at": "2026-09-18T15:16:21.213+09:00",
+ "favorite_count": 11,
+ "chat_count": 3,
+ "view_count": 90,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789712002428555cc318e72d73f25f1221d5fd7716f2495345e056a08ebcfc204ca56827dfaf0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789712002428555cc318e72d73f25f1221d5fd7716f2495345e056a08ebcfc204ca56827dfaf0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/2xerzatdmstx/images/01_0282645af24c.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 162620,
+   "sha256": "dc99952991072941ae7a4cd8cee14bb6436616297c20e910e22692611325d1ef"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/2xerzatdmstx/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "2xerzatdmstx",
+ "article_id": "2xerzatdmstx",
+ "source_url": "https://www.daangn.com/kr/buy-sell/2xerzatdmstx/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/2xerzatdmstx/?share=true",
+ "input_locations": [
+  "조민서!F164"
+ ],
+ "collected_at": "2026-10-06T16:43:11+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 1,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

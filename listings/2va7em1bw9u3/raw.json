@@ -1,0 +1,71 @@
+{
+ "title": "아이폰 15 프로 256GB 네추럴 티타늄",
+ "price_text": "730000.0",
+ "price_source": "public_html:product.price",
+ "description": "수리이력 전혀 없음\n깨짐 없음 잔상 없음 멍 없음\n샀을때부터 필름 케이스 쭉 끼고 사용\n2023년 10월에 처음 사용 \n배터리 성능은 81% 남아있습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-25T22:39:07.427+09:00",
+ "boosted_at": "2026-09-25T22:39:07.425+09:00",
+ "favorite_count": 5,
+ "chat_count": 2,
+ "view_count": 70,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790343280365913c833172c42a7a2b861dbde81bc8d6340bb3ca9dee05c4331c0d3d14a626090.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17903432803719a0cf1f7c75a064ddf7a7bd3e0b7605819bbada006a10160f9dcd1dceb705f460.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790343280375c00e80441dbb6aeba20eaf010abee42233bb35ec3547c7cff6a3ae7a8d820c1f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790343280365913c833172c42a7a2b861dbde81bc8d6340bb3ca9dee05c4331c0d3d14a626090.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/2va7em1bw9u3/images/01_8bb694582e5b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 332430,
+   "sha256": "b78e64a1948813c00efdae6cf2325400eedce03bd5fe3dd61273c397723ad586"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17903432803719a0cf1f7c75a064ddf7a7bd3e0b7605819bbada006a10160f9dcd1dceb705f460.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/2va7em1bw9u3/images/02_b721e31653c8.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 408392,
+   "sha256": "8645270449174044568f5b40d74cdd8268ff0fe35592752cc8955aa6cfc67cc1"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790343280375c00e80441dbb6aeba20eaf010abee42233bb35ec3547c7cff6a3ae7a8d820c1f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/2va7em1bw9u3/images/03_acf6b23a171e.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 359784,
+   "sha256": "61244ccd826a91978ddb122b2914e35619571f702924c517fcc38cadb5a40455"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/2va7em1bw9u3/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "2va7em1bw9u3",
+ "article_id": "2va7em1bw9u3",
+ "source_url": "https://www.daangn.com/kr/buy-sell/2va7em1bw9u3/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/2va7em1bw9u3/?share=true",
+ "input_locations": [
+  "조민서!D287"
+ ],
+ "collected_at": "2026-10-06T16:49:32+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

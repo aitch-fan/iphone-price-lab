@@ -1,0 +1,130 @@
+{
+ "title": "아이폰 15 프로 실버 256GB S급 판매합니다",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15프로 실버 256GB 판매합니다\n항상 케이스 착용하고 사용해서 스크래치도 거의 없는 S급 상태의 외관이며 배터리 효율은 87프로입니다\n박스는 버려서 없습니다. ㅠㅠ \n18프로로 기변해서 판매합니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 용산구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-11T18:59:53.789+09:00",
+ "boosted_at": "2026-10-11T18:59:53.786+09:00",
+ "favorite_count": 1,
+ "chat_count": 4,
+ "view_count": 58,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17917125935528e7dc977091ea8ad0656b560db0aec8eeb142be32184d84e50b8a3bab2420d870.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179171259355986dcf0e08bcb9c9bbb474d7ac96ece6cb2ac04a8d63e176d4be19d537998fcf90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179171259356293f5f8ea30cfaab9260c4fc663567427bd0280b9b7a768feee1689fb1508cfe10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179171259356656f6f77495fd20eac24125e0fce588ba9b9043f503969f2c5fcacf8c720912630.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17917125935698bf9fc2a19ec4df48ed0db11e24b944a6c6ffefb46a5a9cf89dca791d7ad58b30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1791712593572e444c5794b13803ac8c72ac1812379945515979481c94b2e48d203f8b125d12d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17917125935528e7dc977091ea8ad0656b560db0aec8eeb142be32184d84e50b8a3bab2420d870.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1267196275\\images\\01.webp",
+   "sha256": "3e5ddae37f11df9cb61ab33af7ccddbfc7d15053f7625a24edc245e308a679e9",
+   "size_bytes": 158530,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179171259355986dcf0e08bcb9c9bbb474d7ac96ece6cb2ac04a8d63e176d4be19d537998fcf90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1267196275\\images\\02.webp",
+   "sha256": "9b37b02d5631926d9f77b1e7f08d41c9950124cebd2c11712f8d5a0f7024dec2",
+   "size_bytes": 212082,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179171259356293f5f8ea30cfaab9260c4fc663567427bd0280b9b7a768feee1689fb1508cfe10.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1267196275\\images\\03.webp",
+   "sha256": "39bb4cbaaeb7e7ee841aaa7fab0487cc885a4eaf0253c1711d0dcc70e578adc3",
+   "size_bytes": 130190,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179171259356656f6f77495fd20eac24125e0fce588ba9b9043f503969f2c5fcacf8c720912630.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1267196275\\images\\04.webp",
+   "sha256": "7272e0ee5c3e9a75d71e9a5352a63737025f14057d786b89c834703b2f747121",
+   "size_bytes": 307276,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17917125935698bf9fc2a19ec4df48ed0db11e24b944a6c6ffefb46a5a9cf89dca791d7ad58b30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1267196275\\images\\05.webp",
+   "sha256": "8d68a9496c5d637bf82f5dfe5664b98625b289b88cbea4230e01a7cadad0f662",
+   "size_bytes": 263896,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1791712593572e444c5794b13803ac8c72ac1812379945515979481c94b2e48d203f8b125d12d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1267196275\\images\\06.webp",
+   "sha256": "9eae11e327de7158085c8ee98be738f0bcb073598e51b4cf3c526cb29d4b615f",
+   "size_bytes": 64172,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/95xnuhrftztb/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "95xnuhrftztb",
+ "article_id": "95xnuhrftztb",
+ "source_url": "https://www.daangn.com/kr/buy-sell/95xnuhrftztb/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/95xnuhrftztb/",
+ "legacy_article_id": "1267196275",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 7,
+   "column": 2,
+   "reported_model": "15pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1267196275?share=true"
+  },
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 9,
+   "column": 2,
+   "reported_model": "15pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1267196275?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:19+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:19+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256gb-s%EA%B8%89-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-95xnuhrftztb/",
+  "dbId": "1267196275",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256gb-s%EA%B8%89-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-95xnuhrftztb/"
+ },
+ "photo_download_errors": []
+}

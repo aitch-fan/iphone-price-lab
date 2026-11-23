@@ -1,0 +1,128 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 520000,
+  "capacity": 256,
+  "battery": 86,
+  "front_damage": 0,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "풀박스",
+  "battery_cycles": null,
+  "color": "black",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이스 같이",
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "cable_included": 1,
+  "case_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰15 "
+  },
+  "price": {
+   "source": "Chrome rendered product h3 + product JSON-LD",
+   "quote": "520000"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 : 86%"
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "정상 외관 주장은 화면에 한정. AS 이력 없음, 케이블 포함. 케이스 선택 제공.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\ye23xmx69evt\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "front_damage": {
+   "source": "manual_text",
+   "quote": "정상 외관 주장은 화면에 한정. AS 이력 없음, 케이블 포함. 케이스 선택 제공.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\ye23xmx69evt\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이스 같이"
+  },
+  "capacity": {
+   "source": "title",
+   "quote": "256"
+  },
+  "third_party_repair": {
+   "source": "manual_text",
+   "quote": "정상 외관 주장은 화면에 한정. AS 이력 없음, 케이블 포함. 케이스 선택 제공.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\ye23xmx69evt\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "as 이력 없"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "as 이력 없"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "as 이력 없"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "[풀박스] 아이폰15 일반 256 블랙 86%"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "cable_included": {
+   "source": "manual_text",
+   "quote": "정상 외관 주장은 화면에 한정. AS 이력 없음, 케이블 포함. 케이스 선택 제공.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\ye23xmx69evt\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "case_included": {
+   "source": "manual_text",
+   "quote": "정상 외관 주장은 화면에 한정. AS 이력 없음, 케이블 포함. 케이스 선택 제공.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\ye23xmx69evt\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

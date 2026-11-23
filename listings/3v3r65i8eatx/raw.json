@@ -1,0 +1,77 @@
+{
+ "title": "아이폰 16프로 데저트티타늄 256GB 풀박스",
+ "price_text": "900000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로  256기가 모델이에요. \n\n박스와 애플 맥세이프 정품 옐로우 케이스까지\n 모두 갖춰져 있답니다.\n 사진으로도 확인하실 수 있듯이 깔끔한 상태를 유지하고 있어요. \n\n\n여자사용자이며\n항상 케이스와 보호필름 부착해 상태매우좋습니다 !!\n\n문의주세요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-14T03:41:37.488+09:00",
+ "boosted_at": "2026-09-20T13:08:14.223+09:00",
+ "favorite_count": 0,
+ "chat_count": 0,
+ "view_count": 17,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/e7d65d4f-d19b-4960-9a55-3848ea4928ea.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/9d63066a-a7d5-4d16-9b02-d169747a8b63.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/b37e9ba8-5d1d-4d8b-b684-c35956d17622.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/e7d65d4f-d19b-4960-9a55-3848ea4928ea.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/3v3r65i8eatx/images/01_e557cad71025.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 132986,
+   "sha256": "f18a11b1a6f39dc97ab32d07905f5b90f4ab2a8a5a3ade9309222623aab00d8d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/9d63066a-a7d5-4d16-9b02-d169747a8b63.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/3v3r65i8eatx/images/02_1d2c6fc5bd58.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 124542,
+   "sha256": "358f2aef219adb5f8b707d21e6c1de84ea8344992f8ba70977d1ecbaadafa685"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/b37e9ba8-5d1d-4d8b-b684-c35956d17622.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/3v3r65i8eatx/images/03_ecbfccee3113.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 146982,
+   "sha256": "a29545031e2b74695e42310a4b33df5e736f78f9bd13a2575019136a9ffb85dc"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/3v3r65i8eatx/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "3v3r65i8eatx",
+ "article_id": "3v3r65i8eatx",
+ "source_url": "https://www.daangn.com/kr/buy-sell/3v3r65i8eatx/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/3v3r65i8eatx/?share=true",
+ "input_locations": [
+  "조민서!F173"
+ ],
+ "collected_at": "2026-10-06T16:43:40+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  2,
+  3
+ ],
+ "review_batch_keys": [
+  "photo_reviews_batch5.json:3v3r65i8eatx"
+ ],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 3,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

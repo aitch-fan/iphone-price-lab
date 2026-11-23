@@ -1,0 +1,64 @@
+{
+ "title": "아이폰15프로 512기가",
+ "price_text": "750000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15프로 512기가 팔아요~\n\n수리이력없습니다!\n기스 없이 깨끗하게 사용했습니다~\n\n원하시면 케이스 함께드려요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-18T21:24:08.514+09:00",
+ "boosted_at": "2026-10-24T09:02:07.618+09:00",
+ "favorite_count": 6,
+ "chat_count": 0,
+ "view_count": 71,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792326141214bf30ae482334c112dc0fa1e245b4f4bba3718b78bf09d41047c76da7ac02fc5b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17923261412206228649947a3de998fcb59d78f4042a09958b9033515d3cad4d2a773f1aa05c20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792326141214bf30ae482334c112dc0fa1e245b4f4bba3718b78bf09d41047c76da7ac02fc5b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1272659473\\images\\01.webp",
+   "sha256": "8afe6baf15d26fa662721bd71c00e1ba6f9967f89b9c23b35cf946d9cf98de87",
+   "size_bytes": 186644,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17923261412206228649947a3de998fcb59d78f4042a09958b9033515d3cad4d2a773f1aa05c20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1272659473\\images\\02.webp",
+   "sha256": "483b25ee4363ccee354ca1f8f2c27eceba9c5a4db9d7cb51191e783829e333bd",
+   "size_bytes": 281404,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/iaczvcsuhjpb/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "iaczvcsuhjpb",
+ "article_id": "iaczvcsuhjpb",
+ "source_url": "https://www.daangn.com/kr/buy-sell/iaczvcsuhjpb/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/iaczvcsuhjpb/",
+ "legacy_article_id": "1272659473",
+ "input_locations": [
+  "line 573"
+ ],
+ "collected_at": "2026-11-07T23:42:28+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:28+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015%ED%94%84%EB%A1%9C-512%EA%B8%B0%EA%B0%80-iaczvcsuhjpb/",
+  "dbId": "1272659473",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015%ED%94%84%EB%A1%9C-512%EA%B8%B0%EA%B0%80-iaczvcsuhjpb/"
+ },
+ "photo_download_errors": []
+}

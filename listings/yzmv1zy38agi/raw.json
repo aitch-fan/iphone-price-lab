@@ -1,0 +1,63 @@
+{
+ "title": "아이폰16 화이트 256GB 풀박스 SS급",
+ "price_text": "730000.0",
+ "price_source": "public_html:product.price",
+ "description": "깔끔한 화이트 색상의 아이폰16 256GB 모델이에요. \n외관은 앞 뒤 기스 아예 없고 SS급입니다. \n\n사진에서 보이는 것처럼 박스와 구성품 다 같이 드려요 (케이스, 필름 + 사생활보호 필름 포함)\n\n- 89% 배터리 성능",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-21T00:00:01.244+09:00",
+ "boosted_at": "2026-11-08T17:58:21.320+09:00",
+ "favorite_count": 28,
+ "chat_count": 6,
+ "view_count": 576,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17899164517125809deef52ff977dac8ffc7d8ba1177929bfc46d5bcabc35896006792b5304f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178991645174968afa55bc822de6bc66ffc20f437de35adff973b7ced7f5e1a08812e0c8739c30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17899164517125809deef52ff977dac8ffc7d8ba1177929bfc46d5bcabc35896006792b5304f40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1251660000\\images\\01.webp",
+   "sha256": "e37ff38a5ca6c6552a6dd763aaad63d3bf5966042460918779919d576d923962",
+   "size_bytes": 202584,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178991645174968afa55bc822de6bc66ffc20f437de35adff973b7ced7f5e1a08812e0c8739c30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1251660000\\images\\02.webp",
+   "sha256": "d3071580c3378860874586db15cf8191df499350ea640e96d8676246e8f258f0",
+   "size_bytes": 136372,
+   "width": 1440,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/yzmv1zy38agi/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "yzmv1zy38agi",
+ "article_id": "yzmv1zy38agi",
+ "source_url": "https://www.daangn.com/kr/buy-sell/yzmv1zy38agi/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/yzmv1zy38agi/",
+ "legacy_article_id": "1251660000",
+ "input_locations": [
+  "추가_첨부텍스트:line 326"
+ ],
+ "collected_at": "2026-11-19T17:07:21+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:07:21+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016-%ED%99%94%EC%9D%B4%ED%8A%B8-256gb-%ED%92%80%EB%B0%95%EC%8A%A4-ss%EA%B8%89-yzmv1zy38agi/",
+  "dbId": "1251660000"
+ },
+ "photo_download_errors": []
+}

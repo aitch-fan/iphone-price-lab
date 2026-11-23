@@ -1,0 +1,73 @@
+{
+ "title": "아이폰 16프로 실버 256기가",
+ "price_text": "550000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 2년 정도 사용 했구요 \n실사용감 있습니다\n생활기스 있고 화면에도 기스가 있습니다\n옆면 기스는 사진 이외에는 큰 기스 없어요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 용산구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-11T15:37:52.435+09:00",
+ "boosted_at": "2026-10-11T15:37:52.433+09:00",
+ "favorite_count": 0,
+ "chat_count": 4,
+ "view_count": 23,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17916916201113c0a69910c01745d1023de1eb4d82bbc65f1f4302efeede04f252dbf31b042a40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17917006704051163d33ef201d2fe6b6d99ecf26a6554523b29644c8e3d8dc8523d82f1d4b1130.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17916916201113c0a69910c01745d1023de1eb4d82bbc65f1f4302efeede04f252dbf31b042a40.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1267004141\\images\\01.webp",
+   "sha256": "06d9d6f4e84a3a6972020d553057872de8176376fbda16340dc1ab2dc0badbe7",
+   "size_bytes": 76532,
+   "width": 1206,
+   "height": 904
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17917006704051163d33ef201d2fe6b6d99ecf26a6554523b29644c8e3d8dc8523d82f1d4b1130.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1267004141\\images\\02.webp",
+   "sha256": "2719096430acfda9b8d26677df5e90ae770e11634891d74cf3215359d5d70a36",
+   "size_bytes": 55334,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/v1ee4ahybwck/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "v1ee4ahybwck",
+ "article_id": "v1ee4ahybwck",
+ "source_url": "https://www.daangn.com/kr/buy-sell/v1ee4ahybwck/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/v1ee4ahybwck/",
+ "legacy_article_id": "1267004141",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 1,
+   "row": 2,
+   "column": 4,
+   "reported_model": "16pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1267004141?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:16:34+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:16:34+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256%EA%B8%B0%EA%B0%80-v1ee4ahybwck/",
+  "dbId": "1267004141",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256%EA%B8%B0%EA%B0%80-v1ee4ahybwck/"
+ },
+ "photo_download_errors": []
+}

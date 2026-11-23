@@ -1,0 +1,91 @@
+{
+ "title": "아이폰 16프로 128 블랙",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 \n배터리 효율 87%\n액정 잔기스 아예 없음, 테두리 잔기스 존재(케이스끼면 아예 안보임)\n구입하시면 케이스티파이(오베이), 투명케이스,가죽케이스 무료로 드립니다.\n문의 주시면 핸드폰 상세 사진 보내드립니다!\n박스도 다 있습니다.\n작년에 액정문제로 무상으로 액정 교체 했습니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-26T14:32:34.874+09:00",
+ "boosted_at": "2026-09-27T21:52:59.819+09:00",
+ "favorite_count": 9,
+ "chat_count": 4,
+ "view_count": 142,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790419431864775389dc80367cf5e36965610a983be8eb11cb69a1549abe9f6419f088c4587b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17904194318685fe43d6ce4b2f9496a34d2ead2886ec2212e501243c54364e0c937af24b4eb7b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17904194318722413ba1bcbe5a0e1250522de549b7c2cf50aa1434b1e8f5675fe8088765d569f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790419431875dbaf73836edb202be681fa12e14e4465ed958ed4523c66a39ec86c71f6b4d8f70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/179041943187719d424de039d2fafa25ad717302c3fc0f6a75b9f7289a650de63390a1d3468a60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790419431864775389dc80367cf5e36965610a983be8eb11cb69a1549abe9f6419f088c4587b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/rb5mp9141r8q/images/01_9a11a02b71e8.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 594840,
+   "sha256": "0e3584693d3cc6dc6227ec04d7e4aa2a3e23aa6bff819f936a1048bca2f64747"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17904194318685fe43d6ce4b2f9496a34d2ead2886ec2212e501243c54364e0c937af24b4eb7b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/rb5mp9141r8q/images/02_20ae6754b2ea.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 153928,
+   "sha256": "0b18a1ec752ec4244d35bd3a0fb664bb3ea18072c230c92f46aad189cc2f914a"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17904194318722413ba1bcbe5a0e1250522de549b7c2cf50aa1434b1e8f5675fe8088765d569f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/rb5mp9141r8q/images/03_5b160798e8d4.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 639750,
+   "sha256": "f23e68ddc2059e7653fbcb68fbaafdc553737a8059d3841af281ea5bbbbd292a"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790419431875dbaf73836edb202be681fa12e14e4465ed958ed4523c66a39ec86c71f6b4d8f70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/rb5mp9141r8q/images/04_687b4400a798.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 320302,
+   "sha256": "8b4817be1a38ac9acdc80b9009bdbbc8593fcce1dc0ee1629fa4c122496cdff0"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/179041943187719d424de039d2fafa25ad717302c3fc0f6a75b9f7289a650de63390a1d3468a60.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/rb5mp9141r8q/images/05_5df63a456689.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 587672,
+   "sha256": "12e8e7c091d625929556416881bbca8ab2cb8c599e92e9aad006b0cf6b19dede"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/rb5mp9141r8q/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "rb5mp9141r8q",
+ "article_id": "rb5mp9141r8q",
+ "source_url": "https://www.daangn.com/kr/buy-sell/rb5mp9141r8q/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/rb5mp9141r8q/?share=true",
+ "input_locations": [
+  "조민서!F39"
+ ],
+ "collected_at": "2026-10-06T16:31:42+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 5,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

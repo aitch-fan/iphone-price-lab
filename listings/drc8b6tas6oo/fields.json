@@ -1,0 +1,115 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 660000,
+  "capacity": 256,
+  "battery": null,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "풀박",
+  "battery_cycles": null,
+  "color": "yellow",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "660000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "아이폰 15 256"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰 15 256 s급 풀박; 외관 및 구성:  [케이스 항상 착용 / 본체 + 풀박스+ 모든 구성품 미사용]"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰15 256 옐로 입니다"
+  },
+  "third_party_repair": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "기스 거의 없는 특S급 입니다; 수리 이력: 사설 및 정식 센터 포함 수리 이력 전혀 없어요 (완전 순정 상태)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "battery_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "기스 거의 없는 특S급 입니다; 수리 이력: 사설 및 정식 센터 포함 수리 이력 전혀 없어요 (완전 순정 상태)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "display_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "기스 거의 없는 특S급 입니다; 수리 이력: 사설 및 정식 센터 포함 수리 이력 전혀 없어요 (완전 순정 상태)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "camera_replaced": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "기스 거의 없는 특S급 입니다; 수리 이력: 사설 및 정식 센터 포함 수리 이력 전혀 없어요 (완전 순정 상태)",
+   "note": "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "battery: 미확인",
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "판매자의 전체 수리 이력 없음 진술. 실제 수리 내역을 독립 확인했다는 뜻은 아님"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "drc8b6tas6oo",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

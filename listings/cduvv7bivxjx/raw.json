@@ -1,0 +1,61 @@
+{
+ "title": "아이폰 16 프로 데저트 티타늄 128GB 풀박스",
+ "price_text": "800000.0",
+ "price_source": "public_html:product.price",
+ "description": "새 상품과 같은 아이폰 16 프로 데저트 티타늄 128GB 풀박스입니다. 구성품 모두 포함되어 있으며, 사진에서 보시는 것처럼 깔끔한 상태를 유지하고 있어요. 배터리 89%, 직거래(고덕역, 발산역), 네고불가 ",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-30T08:25:54.671+09:00",
+ "boosted_at": "2026-10-02T13:29:09.636+09:00",
+ "favorite_count": 1,
+ "chat_count": 0,
+ "view_count": 16,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17892771307193debd613e693133ad2f039abdce62c716504c702df058bf0ce42304f81515b7d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789277130725a8cbf1d14b2156c9117cb4b9d65a7a81e1aa51f933428cdb07daa832d4f47f480.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17892771307193debd613e693133ad2f039abdce62c716504c702df058bf0ce42304f81515b7d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/cduvv7bivxjx/images/01_7bc13a6bd839.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 57310,
+   "sha256": "290824595fcb6d235b6f6114469db17aea22ae2cf1e4e704da85f39926eec753"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789277130725a8cbf1d14b2156c9117cb4b9d65a7a81e1aa51f933428cdb07daa832d4f47f480.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/cduvv7bivxjx/images/02_ac6b38301c8d.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 75736,
+   "sha256": "63430eca05ef09e46beefba38fcc7af8de4c42e13ca1d949fcdf2f485a9f0171"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/cduvv7bivxjx/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "cduvv7bivxjx",
+ "article_id": "cduvv7bivxjx",
+ "source_url": "https://www.daangn.com/kr/buy-sell/cduvv7bivxjx/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/cduvv7bivxjx/?share=true",
+ "input_locations": [
+  "조민서!F50"
+ ],
+ "collected_at": "2026-10-06T16:32:57+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": true,
+  "ocr_count": 2,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

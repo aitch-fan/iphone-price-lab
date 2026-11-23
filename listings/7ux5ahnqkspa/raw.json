@@ -1,0 +1,73 @@
+{
+ "title": "아이폰 16 프로 128기가 파손",
+ "price_text": "620000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰16 프로 128GB 블랙 색상입니다\n사진에서 보시는 것처럼 전면과 후면에 파손이 있습니다\n쿠팡 자급제이고 기능적인 부분은 모두 정상입니다\n배터리효율:89%",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 마포구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-29T14:44:15.807+09:00",
+ "boosted_at": "2026-08-29T14:44:15.806+09:00",
+ "favorite_count": 3,
+ "chat_count": 3,
+ "view_count": 71,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787982078426e5f00a030d7ed7a8842a917f8562b77c749048b6d1f571261a28f837e434d6da0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/1787982078432fe3e104c9b8c72049bed58799564e1099c363f470d0ad5c5b21e8bea94b96b820.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787982078426e5f00a030d7ed7a8842a917f8562b77c749048b6d1f571261a28f837e434d6da0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1235855835\\images\\01.webp",
+   "sha256": "8e002a1ccd734cc880da513d0b2c59bda087d3a306e775fbe435ce2b9313c6d5",
+   "size_bytes": 187052,
+   "width": 1212,
+   "height": 910
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/1787982078432fe3e104c9b8c72049bed58799564e1099c363f470d0ad5c5b21e8bea94b96b820.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1235855835\\images\\02.webp",
+   "sha256": "9cc1da3f8e9b232a6db05d97633239bd183bb520da0230e914c4fb87582a04d9",
+   "size_bytes": 254038,
+   "width": 1212,
+   "height": 910
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/7ux5ahnqkspa/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "7ux5ahnqkspa",
+ "article_id": "7ux5ahnqkspa",
+ "source_url": "https://www.daangn.com/kr/buy-sell/7ux5ahnqkspa/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/7ux5ahnqkspa/",
+ "legacy_article_id": "1235855835",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 1,
+   "row": 13,
+   "column": 4,
+   "reported_model": "16pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1235855835?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:17:19+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:17:19+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-128%EA%B8%B0%EA%B0%80-%ED%8C%8C%EC%86%90-7ux5ahnqkspa/",
+  "dbId": "1235855835",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-128%EA%B8%B0%EA%B0%80-%ED%8C%8C%EC%86%90-7ux5ahnqkspa/"
+ },
+ "photo_download_errors": []
+}

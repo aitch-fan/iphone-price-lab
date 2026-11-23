@@ -1,0 +1,109 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 890000,
+  "capacity": 256,
+  "battery": 78,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": "desert",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": "hongkong",
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "890000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 효율 78%"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "사설 수리 X"
+  },
+  "front_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "깔끔하게 사용해서 외관 찍힘이나 기스 전혀 없이"
+  },
+  "back_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "깔끔하게 사용해서 외관 찍힘이나 기스 전혀 없이"
+  },
+  "side_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "깔끔하게 사용해서 외관 찍힘이나 기스 전혀 없이"
+  },
+  "market_variant": {
+   "source": "title/description",
+   "quote": "- 해외 홍콩판, 물리 듀얼 유심, 카메라 무음"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16프로 256GB 데저트 티타늄; 아이폰 16프로 256기가 데저트 티타늄 판매합니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [],
+ "needs_review": false,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "ruigxgyfmqcg",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

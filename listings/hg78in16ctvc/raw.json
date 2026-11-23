@@ -1,0 +1,106 @@
+{
+ "title": "아이폰 15 pro 256GB",
+ "price_text": "600000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 256GB 블랙 티타늄 색상입니다! 2024년 12월에 구매했습니다.\n구매 후 얼마 후에 새로운 폰으로 갈아타서\n상태 아주 좋습니다. \n배터리 성능은 93퍼센트입니다!",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 서대문구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-12T13:11:26.530+09:00",
+ "boosted_at": "2026-10-12T13:11:26.528+09:00",
+ "favorite_count": 12,
+ "chat_count": 12,
+ "view_count": 98,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/83edcb36-d377-4250-8072-5db458895025.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/6c1c09f3-6517-4a83-86f2-5f307ea8afd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/08d08fbc-f328-4e7d-93b3-d9a31d0e8c97.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/bacbe61f-7d7e-407c-99bd-d99e4f760f81.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/83edcb36-d377-4250-8072-5db458895025.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1267709079\\images\\01.webp",
+   "sha256": "244817867493b4b0e0476c52973209c8a68a11c372db9ce6e99b258f2cf6d26b",
+   "size_bytes": 156566,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/6c1c09f3-6517-4a83-86f2-5f307ea8afd0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1267709079\\images\\02.webp",
+   "sha256": "0c1a90bc0cdd1dce3f6b732bdbacded8ad880e4b1f295071148153112de2b945",
+   "size_bytes": 148600,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/08d08fbc-f328-4e7d-93b3-d9a31d0e8c97.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1267709079\\images\\03.webp",
+   "sha256": "82291d83e0e5b32f2dd79e1992886571e565cdd73fc0dd0e23509974f2d5d240",
+   "size_bytes": 133240,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/bacbe61f-7d7e-407c-99bd-d99e4f760f81.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1267709079\\images\\04.webp",
+   "sha256": "20a5891c654a6d4942c70d75bb345503515cc95921f3cb16cf76cd039e08eac1",
+   "size_bytes": 171000,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/hg78in16ctvc/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "hg78in16ctvc",
+ "article_id": "hg78in16ctvc",
+ "source_url": "https://www.daangn.com/kr/buy-sell/hg78in16ctvc/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/hg78in16ctvc/",
+ "legacy_article_id": "1267709079",
+ "input_sources": [
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 6,
+   "column": 2,
+   "reported_model": "15pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1267709079?share=true"
+  },
+  {
+   "file": "10-12 수집 마포 근방 아이폰 매물 최근 한달분.pdf",
+   "page": 2,
+   "row": 8,
+   "column": 2,
+   "reported_model": "15pro",
+   "kind": "table_cell",
+   "url": "https://www.daangn.com/articles/1267709079?share=true"
+  }
+ ],
+ "collected_at": "2026-11-02T11:18:15+09:00",
+ "http_status": 200,
+ "collection_batch": "mapo_20261012_received_20261102",
+ "teammate_collection_label": "10-12 (filename only)",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-02T11:18:15+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-pro-256gb-hg78in16ctvc/",
+  "dbId": "1267709079",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-pro-256gb-hg78in16ctvc/"
+ },
+ "photo_download_errors": []
+}

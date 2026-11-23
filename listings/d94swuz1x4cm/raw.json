@@ -1,0 +1,51 @@
+{
+ "title": "아이폰 16 프로 512GB 팝니다(상태 좋아요)",
+ "price_text": "1000000.0",
+ "price_source": "public_html:product.price",
+ "description": "팔렸습니다\n\n이번에 갤럭시로 갈아타면서 판매하게 되었습니다\n배터리 효율 90%\n미세기스 조금 있고\n상태 매우 좋아요😀",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-08T14:00:21.619+09:00",
+ "boosted_at": "2026-09-08T14:00:21.612+09:00",
+ "favorite_count": 0,
+ "chat_count": 1,
+ "view_count": 13,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/881b5c6f-6f0b-42f3-813a-08d8e2ac6ff4.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/881b5c6f-6f0b-42f3-813a-08d8e2ac6ff4.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/d94swuz1x4cm/images/01_d12636dc9407.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 62736,
+   "sha256": "2c275aaee46639351ba68792eed07e262e4b3754e37b1ba1f7d0bdefb4438196"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/d94swuz1x4cm/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "d94swuz1x4cm",
+ "article_id": "d94swuz1x4cm",
+ "source_url": "https://www.daangn.com/kr/buy-sell/d94swuz1x4cm/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/d94swuz1x4cm/?share=true",
+ "input_locations": [
+  "조민서!F133"
+ ],
+ "collected_at": "2026-10-06T16:41:34+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 1,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

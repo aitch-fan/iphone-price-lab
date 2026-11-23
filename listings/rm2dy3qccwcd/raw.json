@@ -1,0 +1,100 @@
+{
+ "title": "아이폰 15 프로 실버 256GB",
+ "price_text": "680000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 실버 색상 256GB 모델입니다. 잔상, 찍힘, 카메라멍 전혀 없습니다. 기스도 거의 없다보시면됩니다.  배터리 성능은 79%입니다. ",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 양천구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-19T10:56:36.180+09:00",
+ "boosted_at": "2026-10-19T10:56:36.178+09:00",
+ "favorite_count": 4,
+ "chat_count": 2,
+ "view_count": 52,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/358bade1-7aad-4b41-ab33-3bd1d0772596.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/345d4268-e0af-48d0-bca5-4854095b3fcb.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/c6a86569-e25b-4258-9abd-e8ac5b739fea.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/c94984ed-7005-4ccb-9b3f-fecb90d784be.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/82f3da61-8401-49ce-89db-4b6df2ccb85a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/358bade1-7aad-4b41-ab33-3bd1d0772596.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1272933853\\images\\01.webp",
+   "sha256": "90eca3658fd7f040ce2ca1630a56268c52594cbfd9283f2e7889785dfa8c126d",
+   "size_bytes": 109918,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/345d4268-e0af-48d0-bca5-4854095b3fcb.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1272933853\\images\\02.webp",
+   "sha256": "079be2fa69f4b9863ddf341bc96aee0c104b7198b20cc50efda92a0134a6af04",
+   "size_bytes": 93052,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/c6a86569-e25b-4258-9abd-e8ac5b739fea.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1272933853\\images\\03.webp",
+   "sha256": "97b5651412340e889d32a6f8e4e9a3087bc62b3f230e50ea5f4de7306735f6c5",
+   "size_bytes": 392998,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/c94984ed-7005-4ccb-9b3f-fecb90d784be.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1272933853\\images\\04.webp",
+   "sha256": "97a6f0e543370a2eb76c980abfdd3c5dc67ef1c101f2f179e91f6aea5c114dd7",
+   "size_bytes": 187964,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/82f3da61-8401-49ce-89db-4b6df2ccb85a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1272933853\\images\\05.webp",
+   "sha256": "8580d32346e891147f2d319c1f2eda9be343881b460b9f2c04ca565af425c665",
+   "size_bytes": 222350,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/rm2dy3qccwcd/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "rm2dy3qccwcd",
+ "article_id": "rm2dy3qccwcd",
+ "source_url": "https://www.daangn.com/kr/buy-sell/rm2dy3qccwcd/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/rm2dy3qccwcd/",
+ "legacy_article_id": "1272933853",
+ "input_locations": [
+  "line 492"
+ ],
+ "collected_at": "2026-11-07T23:42:04+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:04+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256gb-rm2dy3qccwcd/",
+  "dbId": "1272933853",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-15-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256gb-rm2dy3qccwcd/"
+ },
+ "photo_download_errors": []
+}

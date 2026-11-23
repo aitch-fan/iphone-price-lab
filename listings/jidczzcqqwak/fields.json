@@ -1,0 +1,128 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 810000,
+  "capacity": 256,
+  "battery": 93,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 0,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": null,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이스 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": 1,
+  "cable_included": 0,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "810000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256gb"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능은 93%"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이스 같이"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 256gb 블랙; - 아이폰 16 프로 256GB 블랙색상"
+  },
+  "box": {
+   "source": "manual_text_review_20261107",
+   "quote": "박스나 충전선 없고",
+   "note": ""
+  },
+  "cable_included": {
+   "source": "manual_text_review_20261107",
+   "quote": "박스나 충전선 없고",
+   "note": ""
+  },
+  "case_included": {
+   "source": "manual_text_review_20261107",
+   "quote": "케이스랑 다른 케이스 같이 드려요",
+   "note": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "깨진 필름 아래 화면은 현장 확인 조건; 전면 파손으로 확정하지 않음.",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ],
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "front_damage: 미확인",
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인"
+  ]
+ }
+}

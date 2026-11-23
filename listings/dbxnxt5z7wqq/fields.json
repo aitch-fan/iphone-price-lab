@@ -1,0 +1,110 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 500000,
+  "capacity": 256,
+  "battery": 87,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": null,
+  "note": "동일 원본 사진의 카메라 링에 도장 벗겨짐·찍힘 확인",
+  "battery_cycles": 835,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": "2023-10",
+  "used_months": 36,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "500000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "photo:1:Codex_direct_visual_review",
+   "quote": "성능 최대치 87%, 사이클 수 835회; 배터리 화면 제조일 2023-08, 처음 사용 2023-10"
+  },
+  "battery_cycles": {
+   "source": "photo:1:Codex_direct_visual_review",
+   "quote": "성능 최대치 87%, 사이클 수 835회; 배터리 화면 제조일 2023-08, 처음 사용 2023-10"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 블랙 256GB; 아이폰 15 블랙 256GB 판매해요"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "first_use_month": {
+   "source": "description:Codex_text_review",
+   "quote": "2023년 10월에 처음 사용"
+  },
+  "other_cosmetic_damage": {
+   "source": "photo:7:Codex_direct_visual_review",
+   "quote": "동일 원본 사진의 카메라 링에 도장 벗겨짐·찍힘 확인"
+  },
+  "used_months": {
+   "source": "derived:first_use_month,collected_at",
+   "quote": "2023-10 → 2026-10-12"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_full_text_review+Codex_photo_review",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: 맥세이프 카드지갑, 신지모루 맥세이프케이스 , 젤리케이스 2개 추가로드려요; 직접 검수: 젤리케이스 2개, 신지모루 맥세이프케이스, 사생활보호필름1매 포함",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": "dup_8f5f2770ecb8",
+  "duplicate_role": "representative",
+  "duplicate_group_size": 2,
+  "representative_article_id": "dbxnxt5z7wqq",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

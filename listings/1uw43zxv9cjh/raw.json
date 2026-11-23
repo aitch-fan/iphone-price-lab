@@ -1,0 +1,81 @@
+{
+ "title": "아이폰 16 프로 512GB 화이트(애플케어 보험포함)",
+ "price_text": "1080000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로512GB 실버 모델\n애플케어플러스 보험 27년 2월까지 남아있습니다 \n배터리 성능 100프로\n8월초에 서비스센터에서 교체받아서  상태 좋습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-27T07:05:59.764+09:00",
+ "boosted_at": "2026-08-27T07:05:59.758+09:00",
+ "favorite_count": 4,
+ "chat_count": 1,
+ "view_count": 40,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/dc63c38ab1aefa1d77fe00a4095aac3c8062bf7391d66dddc44bf6867ac89634_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/a76f51407391687681c29f8592bf6b064c44516047f15212b1c57e8ea8393b44_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/a76f51407391687681c29f8592bf6b064c44516047f15212b1c57e8ea8393b44_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/a76f51407391687681c29f8592bf6b064c44516047f15212b1c57e8ea8393b44_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/dc63c38ab1aefa1d77fe00a4095aac3c8062bf7391d66dddc44bf6867ac89634_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/1uw43zxv9cjh/images/01_bdfd836879bc.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 111804,
+   "sha256": "743d011fc1e3b7cfbad82ab14692cc38fd4b2f46c535f7347f86da095d6a14d6"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/a76f51407391687681c29f8592bf6b064c44516047f15212b1c57e8ea8393b44_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/1uw43zxv9cjh/images/02_23d1102634d6.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 82260,
+   "sha256": "356d1da75b6aeef93b18824f286dced782d5a2bd2a6c47464c911cb82e8de4ac"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/a76f51407391687681c29f8592bf6b064c44516047f15212b1c57e8ea8393b44_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/1uw43zxv9cjh/images/03_4f3ace567e05.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 90046,
+   "sha256": "604f9b9ca40405eaf808bbac87f14699c19b6e48a59b4be74ad84d2038975a85"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/a76f51407391687681c29f8592bf6b064c44516047f15212b1c57e8ea8393b44_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/1uw43zxv9cjh/images/04_ab4950acf9d3.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 74756,
+   "sha256": "dd7003344a20c07cba5797e24cdfea052298a2ccdd5ce07697dd209244a8d196"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/1uw43zxv9cjh/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "1uw43zxv9cjh",
+ "article_id": "1uw43zxv9cjh",
+ "source_url": "https://www.daangn.com/kr/buy-sell/1uw43zxv9cjh/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/1uw43zxv9cjh/?share=true",
+ "input_locations": [
+  "조민서!F258"
+ ],
+ "collected_at": "2026-10-06T16:48:02+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 4,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

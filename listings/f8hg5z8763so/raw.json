@@ -1,0 +1,136 @@
+{
+ "title": "S급 아이폰 15프로 128GB",
+ "price_text": "620000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 15 프로 128GB 입니다. \n 박스와 함께 구성되어 있으며, 사진 속의 슈피겐 투명 케이스 2개도 함께 드려요. \n깔끔한 아이폰으로 새 주인을 기다리고 있어요.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-10T20:05:53.996+09:00",
+ "boosted_at": "2026-10-18T09:55:05.453+09:00",
+ "favorite_count": 10,
+ "chat_count": 4,
+ "view_count": 145,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/c540ee2f-1f3e-4ebb-9f1a-129f8073f08d.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/b6812c6e-3cc8-4071-ac3c-b91f0db66964.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/6e5297e1-076b-42e4-b99c-9343d3512ded.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/667fbcbb-6553-4f59-88c2-42546c78a52f.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/95ed71c6-83f3-4ec5-9cb8-0e5f5015fe3e.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/9e10299a-abcd-43de-961a-6cd6221fab97.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/bbec2665-390d-431b-a06c-8c55964d843f.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/35a9e125-74f8-44d7-bd74-1be4d6e63d99.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/c540ee2f-1f3e-4ebb-9f1a-129f8073f08d.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1266405336\\images\\01.webp",
+   "sha256": "b59756bd5f93fd2fd0c88cf6290405d98972ec14a085d7c2524a261c9274b58c",
+   "size_bytes": 123446,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/b6812c6e-3cc8-4071-ac3c-b91f0db66964.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1266405336\\images\\02.webp",
+   "sha256": "3a887f1f256f51b1a174536130692bff3a562b103614622167ec83a26f3bda70",
+   "size_bytes": 52322,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/6e5297e1-076b-42e4-b99c-9343d3512ded.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1266405336\\images\\03.webp",
+   "sha256": "e131f78c22218cc69952229cf51116654f1f2b1facfc85ce95a0d3945d8069d1",
+   "size_bytes": 74032,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/667fbcbb-6553-4f59-88c2-42546c78a52f.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1266405336\\images\\04.webp",
+   "sha256": "76abf14a0dd964cb4b5df144ca6fc391b29e8c1b2507cb29506d95546388b365",
+   "size_bytes": 67598,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/95ed71c6-83f3-4ec5-9cb8-0e5f5015fe3e.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1266405336\\images\\05.webp",
+   "sha256": "e2f1b93bec3652074e61b3dcde8325be80123a8d968bdd178476676165f1b046",
+   "size_bytes": 74734,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/9e10299a-abcd-43de-961a-6cd6221fab97.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1266405336\\images\\06.webp",
+   "sha256": "26944cec4cbea1c95de568821125bc9d1da367d63213a3ba9e5acba8fbb622cc",
+   "size_bytes": 121420,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 7,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/bbec2665-390d-431b-a06c-8c55964d843f.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/07.webp",
+   "path": "pages\\1266405336\\images\\07.webp",
+   "sha256": "a2b511d4ee9df08eaf72fe4dc48cabed4b4f113efa0107cf997e7c8e34c3b2f1",
+   "size_bytes": 104234,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 8,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/35a9e125-74f8-44d7-bd74-1be4d6e63d99.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/08.webp",
+   "path": "pages\\1266405336\\images\\08.webp",
+   "sha256": "12515656872c9fa6c5e267542b1e9100f4ee5e72dd851a6a787cade0eae67746",
+   "size_bytes": 114846,
+   "width": 1440,
+   "height": 1080
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/f8hg5z8763so/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "f8hg5z8763so",
+ "article_id": "f8hg5z8763so",
+ "source_url": "https://www.daangn.com/kr/buy-sell/f8hg5z8763so/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/f8hg5z8763so/",
+ "legacy_article_id": "1266405336",
+ "input_locations": [
+  "line 832"
+ ],
+ "collected_at": "2026-11-07T23:43:47+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:43:47+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/s%EA%B8%89-%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-128gb-f8hg5z8763so/",
+  "dbId": "1266405336",
+  "href": "https://www.daangn.com/kr/buy-sell/s%EA%B8%89-%EC%95%84%EC%9D%B4%ED%8F%B0-15%ED%94%84%EB%A1%9C-128gb-f8hg5z8763so/"
+ },
+ "photo_download_errors": []
+}

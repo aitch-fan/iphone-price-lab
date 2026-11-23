@@ -1,0 +1,136 @@
+{
+ "title": "아이폰 16 블랙 128GB",
+ "price_text": "570000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 블랙 128GB 판매해요.\n사진에서 보시는 것처럼 전반적으로 깔끔한 상태이나 사이드에 찍힘 있습니다. 사용감은 사진 꼼꼼하게 확인 부탁드립니다. \n\n배터리 성능 91% 입니다. \n실사용 2년",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-27T09:56:19.476+09:00",
+ "boosted_at": "2026-11-03T16:54:50.105+09:00",
+ "favorite_count": 7,
+ "chat_count": 5,
+ "view_count": 116,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/bf40de43-5e78-4df8-8819-481679b30df5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/d5cc2f3c-5b31-466d-a422-167dcd50d1b3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/2ada8f76-86a8-4365-973c-b94b8b14330d.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/16a9623e-2234-4631-9de9-2c2f9c85ed70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/edab6318-c953-4ec5-ac93-4be940cbc9bc.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/455c1c4d-706e-4fc6-ba74-be74a7ee7c9b.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/21d153a6-a2cb-4ff2-be71-ab24ef59fc01.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/55661736-b7ae-4f08-b91e-ae00be0a0a5a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/bf40de43-5e78-4df8-8819-481679b30df5.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1279131471\\images\\01.webp",
+   "sha256": "ff986eea2cc5adddd6ee5a58a001b4d1daa04674c5ae29e1a8f5383dd0ab2312",
+   "size_bytes": 112720,
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/d5cc2f3c-5b31-466d-a422-167dcd50d1b3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1279131471\\images\\02.webp",
+   "sha256": "db13124d379320c1a5a20e94a0a573464c767a04e7271c6d0eaa66c273b706b8",
+   "size_bytes": 196868,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/2ada8f76-86a8-4365-973c-b94b8b14330d.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1279131471\\images\\03.webp",
+   "sha256": "a719cf4bb040916a70c64d9fb1acd977ad02646b7b6b607846f028c466ee3ef9",
+   "size_bytes": 301354,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/16a9623e-2234-4631-9de9-2c2f9c85ed70.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1279131471\\images\\04.webp",
+   "sha256": "c6cf286af92a3f8ab4e9a9b5fd7b714f9b7ac3179054f44ce67658048c227790",
+   "size_bytes": 410818,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/edab6318-c953-4ec5-ac93-4be940cbc9bc.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1279131471\\images\\05.webp",
+   "sha256": "4768ef2c47d2182bb818c345c9f20a9540a662e4cf59e72a41f3de29cb01cc2b",
+   "size_bytes": 336296,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/455c1c4d-706e-4fc6-ba74-be74a7ee7c9b.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1279131471\\images\\06.webp",
+   "sha256": "8555b937070f28d0e95dde11439bfa95087ddd9ab9024eb37858657430745b6c",
+   "size_bytes": 284734,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 7,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/21d153a6-a2cb-4ff2-be71-ab24ef59fc01.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/07.webp",
+   "path": "pages\\1279131471\\images\\07.webp",
+   "sha256": "54e84df0b1b1a869670a7d91283cc5774e2043ce3819278308efc84069b354d6",
+   "size_bytes": 455048,
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "index": 8,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/55661736-b7ae-4f08-b91e-ae00be0a0a5a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/08.webp",
+   "path": "pages\\1279131471\\images\\08.webp",
+   "sha256": "23ddde1e234e3d3af2d47829f887f798024d374edc8c514d80b9b94bc81c5d95",
+   "size_bytes": 389598,
+   "width": 1440,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/zvm9exz9ac2v/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "zvm9exz9ac2v",
+ "article_id": "zvm9exz9ac2v",
+ "source_url": "https://www.daangn.com/kr/buy-sell/zvm9exz9ac2v/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/zvm9exz9ac2v/",
+ "legacy_article_id": "1279131471",
+ "input_locations": [
+  "line 459"
+ ],
+ "collected_at": "2026-11-07T23:41:54+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:41:54+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%EB%B8%94%EB%9E%99-128gb-zvm9exz9ac2v/",
+  "dbId": "1279131471",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%EB%B8%94%EB%9E%99-128gb-zvm9exz9ac2v/"
+ },
+ "photo_download_errors": []
+}

@@ -1,0 +1,52 @@
+{
+ "title": "아이폰15 프로 256 화이트 S급",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "케이스/필름 항시 착용하여 외관 깨끗해요\n배터리효율 77% 초기화 완료\n메가커피 화곡중앙점 근처 직거래 희망",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-25T15:56:51.627+09:00",
+ "boosted_at": "2026-10-25T15:56:51.627+09:00",
+ "favorite_count": 2,
+ "chat_count": 2,
+ "view_count": 65,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17929111981659d97743efa18d2318f41ec9441b034cf00d239796a840575dc82aff72a813d9c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17929111981659d97743efa18d2318f41ec9441b034cf00d239796a840575dc82aff72a813d9c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1277765446\\images\\01.webp",
+   "sha256": "2cf4891163c71321173ba0c5f3a080d47f723fc504c359054bb4805f92f7d5dc",
+   "size_bytes": 366714,
+   "width": 1204,
+   "height": 1204
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/77rmid1v8n12/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "77rmid1v8n12",
+ "article_id": "77rmid1v8n12",
+ "source_url": "https://www.daangn.com/kr/buy-sell/77rmid1v8n12/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/77rmid1v8n12/",
+ "legacy_article_id": "1277765446",
+ "input_locations": [
+  "line 609"
+ ],
+ "collected_at": "2026-11-07T23:42:40+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:42:40+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-%ED%94%84%EB%A1%9C-256-%ED%99%94%EC%9D%B4%ED%8A%B8-s%EA%B8%89-77rmid1v8n12/",
+  "dbId": "1277765446",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-%ED%94%84%EB%A1%9C-256-%ED%99%94%EC%9D%B4%ED%8A%B8-s%EA%B8%89-77rmid1v8n12/"
+ },
+ "photo_download_errors": []
+}

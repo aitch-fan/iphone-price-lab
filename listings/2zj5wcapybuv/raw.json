@@ -1,0 +1,147 @@
+{
+ "title": "애플 아이폰 15 블루 풀박스 256",
+ "price_text": "500000.0",
+ "price_source": "public_html:product.price",
+ "description": "애플 아이폰 15 프로 화이트 색상이에요. 제품 박스와 함께 투명 케이스도 포함되어 있어요.배터리효율 87프로 입니다. 256기가고 화이트같은 블루색상 입니다 깔끔하게 썼어요 잔기스도 없습니다\n\n필요시 충전선 넣어드려요 공장초기화 되어있습니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-02T16:32:55.287+09:00",
+ "boosted_at": "2026-11-02T16:32:55.251+09:00",
+ "favorite_count": 6,
+ "chat_count": 1,
+ "view_count": 68,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/8c2f280b-1e3b-433f-9beb-3466f218cb9a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/4b529e31-e118-4e75-b1fc-80b999abcdad.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/6fbd90a5-3f64-4452-a67f-aaf17b2cc1ba.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/680c3ac1-4074-4d64-952a-d4e90b69f1c4.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/2a6406e7-e85c-4776-98b1-1c96ca432ac1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/5d1a2b1c-985b-4497-aa27-74a85a43e8dd.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/65a05f42-c6ea-4b93-b54f-34ccb8523088.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/4e208479-0563-4856-877c-4714523601ff.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1fcbee51-13de-4e4b-86f2-ae49183ea364.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/8c2f280b-1e3b-433f-9beb-3466f218cb9a.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1284189172\\images\\01.webp",
+   "sha256": "2ece3b3606f6a86afb475dc9470f4a6822cecc7eaccc6f5219dde866623197d2",
+   "size_bytes": 225710,
+   "width": 1440,
+   "height": 1080
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/4b529e31-e118-4e75-b1fc-80b999abcdad.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1284189172\\images\\02.webp",
+   "sha256": "48e6a68e12baa80f7cf026a06e061a0a1ed798a5ca51bdbe2dc8288b2f7256e7",
+   "size_bytes": 351508,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/6fbd90a5-3f64-4452-a67f-aaf17b2cc1ba.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1284189172\\images\\03.webp",
+   "sha256": "63aaac52933cdbcfa3bc6ef11a64f4bdb6e2e4019ed4db17af6877986d80f922",
+   "size_bytes": 181054,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/680c3ac1-4074-4d64-952a-d4e90b69f1c4.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1284189172\\images\\04.webp",
+   "sha256": "ebbff8970bf4f78bac024fc705e7cd587e18f1447b4f3fd82b377239cacd50b3",
+   "size_bytes": 289554,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/2a6406e7-e85c-4776-98b1-1c96ca432ac1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1284189172\\images\\05.webp",
+   "sha256": "6d2024e3b65b2c1d4c33892a757eed6c9b4484096fe12fa2b15814e0f67a0f77",
+   "size_bytes": 256290,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/5d1a2b1c-985b-4497-aa27-74a85a43e8dd.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1284189172\\images\\06.webp",
+   "sha256": "e897201d1f82d95fc80e84873ab03027f1b687628b6a9f4a150e483a3566fceb",
+   "size_bytes": 257490,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 7,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/65a05f42-c6ea-4b93-b54f-34ccb8523088.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/07.webp",
+   "path": "pages\\1284189172\\images\\07.webp",
+   "sha256": "c9aa4387c9554784920e9661848696d67715536eacdc610d58ce0bd63c570636",
+   "size_bytes": 295428,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 8,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/4e208479-0563-4856-877c-4714523601ff.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/08.webp",
+   "path": "pages\\1284189172\\images\\08.webp",
+   "sha256": "bee7bee8213fc99f1da68aa61daeedfbeb89c9ef7e02039a36310698df2c1684",
+   "size_bytes": 147260,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 9,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1fcbee51-13de-4e4b-86f2-ae49183ea364.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/09.webp",
+   "path": "pages\\1284189172\\images\\09.webp",
+   "sha256": "f87ee1ea94b2815ab47578ffd86f30e2a938836fdbd3600883a31a6d64b989bf",
+   "size_bytes": 261634,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/2zj5wcapybuv/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "2zj5wcapybuv",
+ "article_id": "2zj5wcapybuv",
+ "source_url": "https://www.daangn.com/kr/buy-sell/2zj5wcapybuv/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/2zj5wcapybuv/",
+ "legacy_article_id": "1284189172",
+ "input_locations": [
+  "추가_첨부텍스트:line 224"
+ ],
+ "collected_at": "2026-11-19T17:06:50+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:06:50+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-15-%EB%B8%94%EB%A3%A8-%ED%92%80%EB%B0%95%EC%8A%A4-256-2zj5wcapybuv/",
+  "dbId": "1284189172"
+ },
+ "photo_download_errors": []
+}

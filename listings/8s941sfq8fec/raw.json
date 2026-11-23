@@ -1,0 +1,121 @@
+{
+ "title": "아이폰16 프로 256GB 내추럴 티타늄",
+ "price_text": "950000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16프로 내추럴티타늄 256GB\n판매합니다.\n\n배터리효율 89%\n제조일: 25년 1월\n첫 사용일: 25년 2월\n\n케이스, 보호필름 끼고 사용해서 스크래치 없습니다.\n(케이스 끼고 빼면서 생긴 미세한 스크래치 제외)\n\n거래는 신방화, 마곡나루역 부근 가능합니다.\n평일 거래는 신사역쪽도 거래 가능합니다.",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-24T16:42:29.366+09:00",
+ "boosted_at": "2026-09-24T16:42:29.365+09:00",
+ "favorite_count": 5,
+ "chat_count": 0,
+ "view_count": 52,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510310ecf1525805100a7e10a1b78f527bbe91a3773e49e947dc49578765058da1981f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510317acb0f876918e77c87437f5bbdd40116ae3aa5e4af003b2dde072fa39c1b96ab90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17902355103218f41d8f829722b0e85ee05f5f94753c56489b76dbb0478a0d7e718d1ca45e2ed0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17902355103253bcc5863a71a482dc127731027c6d38016ab5797ef9a118a7afc7167059f36110.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17902355103285d48a92fb01899823384c06163cb5a292fbbd93e83723782e5e02e01863991540.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510332521391a99b50a9920b401b8d68045d4c7bbe5189b841fa1d3d9040983b7ecaba0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510334308325533fd05ad56cb689f74dea94d773e139216065520ef6949daf4157de5e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510338eb9e34c68c8738e3392ca525137cd648e134d0e507ad61872532772c90e543190.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510310ecf1525805100a7e10a1b78f527bbe91a3773e49e947dc49578765058da1981f0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/01_9dc92b04d4c6.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 159610,
+   "sha256": "300a78f1ccfb218648c689831be9a5083dcabf0a418909eb84aa791dd8f80e5d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510317acb0f876918e77c87437f5bbdd40116ae3aa5e4af003b2dde072fa39c1b96ab90.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/02_f473ce5df74e.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 180224,
+   "sha256": "f6097978546f99285c0ea15564fe7ebe8047f1faeec231131c98b53543e5bd5d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17902355103218f41d8f829722b0e85ee05f5f94753c56489b76dbb0478a0d7e718d1ca45e2ed0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/03_50671c85188b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 45790,
+   "sha256": "27db090f3f14bbf5844518b1d08da5bcf32f1bacb802811121929b201b6f0146"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17902355103253bcc5863a71a482dc127731027c6d38016ab5797ef9a118a7afc7167059f36110.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/04_cab558793c05.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 79944,
+   "sha256": "39ae36cab18ab699b66176eb96e00d752f23307709e6c6745fdea9cbfc4719e7"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17902355103285d48a92fb01899823384c06163cb5a292fbbd93e83723782e5e02e01863991540.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/05_141301b6df82.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 73776,
+   "sha256": "86c28b1c6dbddce7753d6507e1fc07b816c7f9ef149c116a911225af55205798"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510332521391a99b50a9920b401b8d68045d4c7bbe5189b841fa1d3d9040983b7ecaba0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 6,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/06_e22d156dc9e9.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 75440,
+   "sha256": "c1e15aee1b7849fae6a2796d7d5f46894ec60aa58ba1a312ebd06c1ed594d60a"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510334308325533fd05ad56cb689f74dea94d773e139216065520ef6949daf4157de5e0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 7,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/07_f97e2b303ca7.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 73026,
+   "sha256": "f22f8d1ced71c195243ce321ac8f1412bfbd730c7c69050040342790b6a8fe18"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1790235510338eb9e34c68c8738e3392ca525137cd648e134d0e507ad61872532772c90e543190.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 8,
+   "saved": true,
+   "path": "articles/8s941sfq8fec/images/08_1819641f8c42.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 179736,
+   "sha256": "cf359ecb5b17f23f5493e53feb57155288effb530f6e5466e1a1af892f01c280"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/8s941sfq8fec/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "8s941sfq8fec",
+ "article_id": "8s941sfq8fec",
+ "source_url": "https://www.daangn.com/kr/buy-sell/8s941sfq8fec/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/8s941sfq8fec/?share=true",
+ "input_locations": [
+  "조민서!F188"
+ ],
+ "collected_at": "2026-10-06T16:44:25+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 8,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

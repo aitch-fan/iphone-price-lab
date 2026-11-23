@@ -1,0 +1,89 @@
+{
+ "title": "아이폰15프로 256기가 팝니다",
+ "price_text": "850000.0",
+ "price_source": "public_html:product.price",
+ "description": "상태 아주좋아요\n사진보시고 연락주세요~\n직거래 원해요",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "경기도 부천시",
+ "listed_age_text": "",
+ "posted_at": "2026-08-02T18:50:05.752+09:00",
+ "boosted_at": "2026-08-02T18:50:05.750+09:00",
+ "favorite_count": 3,
+ "chat_count": 1,
+ "view_count": 49,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/44r8eu4mu2qn/images/01_2aa78549808b.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 204516,
+   "sha256": "658fa3c33ee4f378317863bac34fee82046d376b076a311b7e296f85b47bf8b9"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_1.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/44r8eu4mu2qn/images/02_00830b42d8e5.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 153082,
+   "sha256": "ff7b6361a3aaa452fab0a7f37b2addd55727e7015a6f1bc346d2c26e3052cd4d"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_2.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/44r8eu4mu2qn/images/03_58170f597e1c.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 131526,
+   "sha256": "0b0a8e272c8ee499a8608148b0a5e2975b793861a5fa15486e77d1042dca976c"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/18c19897cd6cf0e249ff94229123f16884f2120fc65066a08982f1739abcec88_3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/44r8eu4mu2qn/images/04_b1dd0e10cfed.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 185238,
+   "sha256": "ae456b62a6f797dde404ea7f9d5435715aef5ffc7b101d68c3e88c3a80e08a25"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/44r8eu4mu2qn/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "44r8eu4mu2qn",
+ "article_id": "44r8eu4mu2qn",
+ "source_url": "https://www.daangn.com/kr/buy-sell/44r8eu4mu2qn/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/44r8eu4mu2qn/?share=true",
+ "input_locations": [
+  "조민서!D173"
+ ],
+ "collected_at": "2026-10-06T16:43:38+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  3,
+  4
+ ],
+ "review_batch_keys": [
+  "photo_reviews_batch5.json:44r8eu4mu2qn"
+ ],
+ "battery_screen_manufacture_month": "2023-09",
+ "battery_screen_first_use_month": "2023-10",
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 4,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "fields": {
+  "model": "15",
+  "price": 400000,
+  "capacity": 256,
+  "battery": 75,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 1,
+  "note": "풀박스",
+  "battery_cycles": 1139,
+  "color": "pink",
+  "battery_replaced": null,
+  "display_replaced": 1,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": "genuine",
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이블 선 포함",
+  "frame_material": "aluminum",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": 1,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 "
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "400000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "photo:4; Codex visual review 2026-11-02",
+   "quote": "성능 최대치 75%",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1235573931\\images\\04.webp",
+   "sha256": "458e789e9cb44c1c6c278637906258920dc6d5bec244375f708c9be5954ae3c7",
+   "note": "Stored seller photo, not a physical-device inspection"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "사설 수리"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "🍎 아이폰 15 256GB 핑크 (풀박스); - 구성품: 풀박스 (구매 당시 박스 및 미사용 케이블 선 포함)"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이블 선 포함"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "- 수리 참고: 24년 12월에 액정 교체 이력이 있으며, 사설 수리점에서 애플 정품 액정으로 안전하게 교체하여 기능 이상 없이 아주 잘 작동합니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "🍎 아이폰 15 256GB 핑크 (풀박스); - 색상: 핑크"
+  },
+  "display_replaced": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "애플 정품 액정으로 교체 완료",
+   "note": "부품 정품은 판매자 진술이며 실물 검증이 아님"
+  },
+  "display_part_status": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "애플 정품 액정으로 교체 완료",
+   "note": "부품 정품은 판매자 진술이며 실물 검증이 아님"
+  },
+  "cable_included": {
+   "source": "description/title; Codex source review 2026-11-02",
+   "quote": "미사용 케이블 선 포함",
+   "note": "원문 대조 보완"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111831",
+   "quote": "iPhone 15: 알루미늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "battery_cycles": {
+   "source": "photo:4; Codex visual review 2026-11-02",
+   "quote": "사이클 수 1139",
+   "path": "final_project\\02_intake\\mapo_20261012_received_20261102\\pages\\1235573931\\images\\04.webp",
+   "sha256": "458e789e9cb44c1c6c278637906258920dc6d5bec244375f708c9be5954ae3c7",
+   "note": "Stored seller photo, not a physical-device inspection"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "existing_rules_plus_full_source_review_20261102",
+ "review_metadata": {
+  "text_reviewed_at": "2026-11-02",
+  "reviewer": "Codex",
+  "text_review_scope": "Full title and description; no physical inspection",
+  "photos_reviewed_indices": [
+   4
+  ],
+  "photo_review_scope": "Selected duplicate/condition evidence only; not every saved photograph."
+ }
+}

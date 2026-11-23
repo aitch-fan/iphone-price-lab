@@ -1,0 +1,87 @@
+{
+ "title": "아이폰16프로 실버 256",
+ "price_text": "650000.0",
+ "price_source": "public_html:product.price",
+ "description": "카메라 찍힘 살짝있음 배터리 84프로 \n화면 잔기스 있음 신경쓰일정도아님 \n이외 정상 예민하신분 피해주세요 \n직거래원합니다 ",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-16T16:41:05.706+09:00",
+ "boosted_at": "2026-11-16T16:41:05.703+09:00",
+ "favorite_count": 2,
+ "chat_count": 5,
+ "view_count": 68,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/3ec7fcb1-3625-4f06-8efe-2977d55082f3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/499bd340-f896-486b-9793-ab0a70e1f880.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/0a4afd30-3174-4c91-9677-a5a7859fa8be.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/36594189-337e-4047-a24d-ec0517d47c69.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/3ec7fcb1-3625-4f06-8efe-2977d55082f3.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1293381189\\images\\01.webp",
+   "sha256": "72a59c2fa02f225b64c3fdb08b36abbb0173cc5d8144f9da3ff3c165cea89d6a",
+   "size_bytes": 215844,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/499bd340-f896-486b-9793-ab0a70e1f880.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1293381189\\images\\02.webp",
+   "sha256": "35f91479785d0045bb80359c702a24729eed336028367f2c99d0dab529da4121",
+   "size_bytes": 236248,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/0a4afd30-3174-4c91-9677-a5a7859fa8be.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1293381189\\images\\03.webp",
+   "sha256": "0b4fe2643802249d6d8975244bd13fdba78200ecd57e84582562644d7bd2662a",
+   "size_bytes": 128052,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/36594189-337e-4047-a24d-ec0517d47c69.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1293381189\\images\\04.webp",
+   "sha256": "007ce7e543550a37eff479b604ce3283b697accccc47191d3af952464b824809",
+   "size_bytes": 265368,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/kipkpeacs4p3/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "kipkpeacs4p3",
+ "article_id": "kipkpeacs4p3",
+ "source_url": "https://www.daangn.com/kr/buy-sell/kipkpeacs4p3/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/kipkpeacs4p3/",
+ "legacy_article_id": "1293381189",
+ "input_locations": [
+  "추가_첨부텍스트:line 65"
+ ],
+ "collected_at": "2026-11-19T17:05:35+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:05:35+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B016%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-256-kipkpeacs4p3/",
+  "dbId": "1293381189"
+ },
+ "photo_download_errors": []
+}

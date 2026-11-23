@@ -1,0 +1,115 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 800000,
+  "capacity": 256,
+  "battery": 85,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 0,
+  "third_party_repair": null,
+  "note": "기기단품",
+  "battery_cycles": 739,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": 1,
+  "warranty_end": "2026-12-07",
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "800000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능상태 85%"
+  },
+  "battery_cycles": {
+   "source": "description",
+   "quote": "사이클 739"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "(기기단품 입니당"
+  },
+  "applecare": {
+   "source": "title/description",
+   "quote": "애플케어플러스 가입되어있고 26년 12월 7일까지 보증가능 합니다"
+  },
+  "warranty_end": {
+   "source": "title/description",
+   "quote": "애플케어플러스 가입되어있고 26년 12월 7일까지 보증가능 합니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰16프로 256GB 블랙 급처분; 아이폰 16프로 256기가 블랙 모델입니다"
+  },
+  "front_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "액정 화면 하단에 2-3mm 정도 작은 실선 / 왼쪽 하\n단에 살짝 스크레치 있는거",
+   "note": "본문과 재사용 전면 사진의 스크래치 확인. 멍·표시 불량은 미확인"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "본문과 재사용 전면 사진의 스크래치 확인. 멍·표시 불량은 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": "dup_e8504f328966",
+  "duplicate_role": "representative",
+  "duplicate_group_size": 2,
+  "representative_article_id": "vn46devzc8wn",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

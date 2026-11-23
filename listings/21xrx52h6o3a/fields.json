@@ -1,0 +1,117 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 880000,
+  "capacity": 128,
+  "battery": 95,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": 1,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "케이스도 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "880000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128 기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 : 95%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 128 기가 내추럴 티타늄 S급 풀박스"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "케이스도 같이"
+  },
+  "front_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "전체적으로 깔끔하게 사용했으며, 외관에 찍힘이나 기스 없이 상태 좋습니다; 외관 상태 : 찍힘 및 기스 없음"
+  },
+  "back_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "전체적으로 깔끔하게 사용했으며, 외관에 찍힘이나 기스 없이 상태 좋습니다; 외관 상태 : 찍힘 및 기스 없음"
+  },
+  "side_damage": {
+   "source": "description:global_seller_claim",
+   "quote": "전체적으로 깔끔하게 사용했으며, 외관에 찍힘이나 기스 없이 상태 좋습니다; 외관 상태 : 찍힘 및 기스 없음"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 128 기가 내추럴 티타늄 S급 풀박스; 아이폰 16 Pro 128GB 내추럴 티타늄 판매합니다; 색상 : 내추럴 티타늄"
+  },
+  "applecare": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전체적으로 깔끔하게 사용했으며, 외관에 찍힘이나 기스 없이 상태 좋습니다; 외관 상태 : 찍힘 및 기스 없음; 아이폰 16 프로 128 기가 내추럴 티타늄 S급 풀박스\n아이폰 16 Pro 128GB 내추럴 티타늄 판매합니다.\n\n\n\n전체적으로 깔끔하게 사용했으며, 외관에 찍힘이나 기스 없이 상태 좋습니다. \n\n\n\n모델 : 아이폰 16 Pro\n\n용량 : 128GB\n\n색상 : 내추럴 티타늄\n\n배터리 성능 : 95%\n\nAppleCare+ : 9월 30일까지\n\n외관 상태 : 찍힘 및 기스 없음\n\n액정보호필름 부착\n\n박스 및 케이블 보유 중\n\n케이스티파이 메종키츠네 케이스도 같이 보내드립니다\n\n\n직거래는 평일 09:00~19:00 가양역 부근 / 주말 종로구, 은평구 가능합니다.\n\n택배거래도 가능하니 연락 주세요",
+   "note": "게시글 당시 AppleCare 보증 언급. 연도·일자 미명시 부분은 추정하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인",
+  "게시글 당시 AppleCare 보증 언급. 연도·일자 미명시 부분은 추정하지 않음"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "case_included: 케이스티파이 메종키츠네 케이스도 같이 보내드립니다",
+  "case_included": 1,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "21xrx52h6o3a",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

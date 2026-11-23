@@ -1,0 +1,56 @@
+{
+ "title": "아이폰15프로 애플워치7 45mm",
+ "price_text": "700000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15pro 85%    70만\n애플워치7 45mm 스테인리스 그라파이트 15만\n둘 다 정품 구매했을 때 곽 가지고 있습니다\n\n함께 구매 시 80만",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-08-19T09:18:28.476+09:00",
+ "boosted_at": "2026-08-23T11:06:33.474+09:00",
+ "favorite_count": 0,
+ "chat_count": 1,
+ "view_count": 14,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202608/c62cbd52-cc94-46b3-8776-a86cbfd3d92e.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202608/c62cbd52-cc94-46b3-8776-a86cbfd3d92e.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/z4gezbp4rctm/images/01_e1b2eb70953f.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 218000,
+   "sha256": "dc7492d961e9e7097df26f5dba503f50ecb8551ccc3930759752f6fc0245cecc"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/z4gezbp4rctm/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "z4gezbp4rctm",
+ "article_id": "z4gezbp4rctm",
+ "source_url": "https://www.daangn.com/kr/buy-sell/z4gezbp4rctm/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/z4gezbp4rctm/?share=true",
+ "input_locations": [
+  "조민서!D144"
+ ],
+ "collected_at": "2026-10-06T16:42:07+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [
+  1
+ ],
+ "review_batch_keys": [
+  "photo_reviews_batch4.json:z4gezbp4rctm"
+ ],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 1,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

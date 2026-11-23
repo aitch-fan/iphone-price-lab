@@ -1,0 +1,122 @@
+{
+ "fields": {
+  "model": "15pro",
+  "price": 710000,
+  "capacity": 256,
+  "battery": 89,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "",
+  "battery_cycles": 740,
+  "color": "black",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "cable_included": 0
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로"
+  },
+  "price": {
+   "source": "Chrome rendered product h3 + product JSON-LD",
+   "quote": "710000"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "manual_photo",
+   "quote": "설정 화면 성능 최대치 89%와 사이클 740회",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": 2,
+   "photo_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\images\\02.webp",
+   "photo_sha256": "2ba381492ad5dce64bf9e2a9f6bfa69d68676cca2cac45a0f0951b023e134c2c"
+  },
+  "box": {
+   "source": "manual_text",
+   "quote": "판매자 육안상의 전체 흠집 진술. 부위별 판독 부족. 박스 있고 충전선 없음.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "front_damage": {
+   "source": "manual_text",
+   "quote": "판매자 육안상의 전체 흠집 진술. 부위별 판독 부족. 박스 있고 충전선 없음.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "back_damage": {
+   "source": "manual_text",
+   "quote": "판매자 육안상의 전체 흠집 진술. 부위별 판독 부족. 박스 있고 충전선 없음.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "side_damage": {
+   "source": "manual_text",
+   "quote": "판매자 육안상의 전체 흠집 진술. 부위별 판독 부족. 박스 있고 충전선 없음.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 15 프로 256GB 블랙; 아이폰 15 프로 256GB  블랙색상모델이에요"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/111829",
+   "quote": "iPhone 15pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  },
+  "cable_included": {
+   "source": "manual_text",
+   "quote": "판매자 육안상의 전체 흠집 진술. 부위별 판독 부족. 박스 있고 충전선 없음.",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": "",
+   "photo_path": "",
+   "photo_sha256": ""
+  },
+  "battery_cycles": {
+   "source": "manual_photo",
+   "quote": "설정 화면 성능 최대치 89%와 사이클 740회",
+   "raw_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\raw.json",
+   "photo_index": 2,
+   "photo_path": "final_project\\02_intake\\chrome_recovery_20261121\\pages\\uje1htier5ho\\images\\02.webp",
+   "photo_sha256": "2ba381492ad5dce64bf9e2a9f6bfa69d68676cca2cac45a0f0951b023e134c2c"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3_review_guard"
+}

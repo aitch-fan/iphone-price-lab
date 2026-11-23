@@ -1,0 +1,91 @@
+{
+ "title": "아이폰15 블랙 256",
+ "price_text": "600000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰15 블랙 256\n배터리 성능 88% 상태 아주 좋아요🙂\n필름이랑 케이스 필요하시면 같이 드려요!\n네고는 안됩니더,,",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-09-16T16:26:16.775+09:00",
+ "boosted_at": "2026-09-16T16:26:16.730+09:00",
+ "favorite_count": 2,
+ "chat_count": 1,
+ "view_count": 35,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202609/17895435360644f8af657f7e932f922549217970d4d3a757ef162a9ffb65fb95bfab31102e7b80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789543536069e50da15b8fad3ea9762cbe81ee5b5d0c0acd6c7f3f902c4e3837fa93aca248730.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/178954353607426aeae202ca3dfeb16237a0435478d08fdbacd58de4c4046fd57663c290c256b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789543536078b18ca99f14f6746a5d7a156ffa50fa2b2a9dac3912ee05fc25c970c140704bc20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202609/1789543536082c84256b8a851ec4f3e7abc821975dbd3758ec0ba8398b72ce6ae986a1bae13b30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/17895435360644f8af657f7e932f922549217970d4d3a757ef162a9ffb65fb95bfab31102e7b80.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 1,
+   "saved": true,
+   "path": "articles/aoo8fwp8qh1z/images/01_1b77ab073fa3.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 108780,
+   "sha256": "a0b5e9b406ddd6c025173424b7d2de3c5b87fb1cf4eaa75a0d58ead20283bd38"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789543536069e50da15b8fad3ea9762cbe81ee5b5d0c0acd6c7f3f902c4e3837fa93aca248730.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 2,
+   "saved": true,
+   "path": "articles/aoo8fwp8qh1z/images/02_f8c4b4d9c5f5.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 105334,
+   "sha256": "c36196e0ba04dc01428c6ebb08682dc3f6b50fd9d8af1910d7429180071e8ee3"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/178954353607426aeae202ca3dfeb16237a0435478d08fdbacd58de4c4046fd57663c290c256b0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 3,
+   "saved": true,
+   "path": "articles/aoo8fwp8qh1z/images/03_20b567255619.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 40438,
+   "sha256": "ac953260e21e6c96d159af4748298bfbf1f4a529c76da028dd9e2d6899e0b221"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789543536078b18ca99f14f6746a5d7a156ffa50fa2b2a9dac3912ee05fc25c970c140704bc20.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 4,
+   "saved": true,
+   "path": "articles/aoo8fwp8qh1z/images/04_3f5840ef3723.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 85158,
+   "sha256": "f9032893c76739aaaea0afa1e993ac291255ca4a6587a77bb3ec40138c1e9ff1"
+  },
+  {
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202609/1789543536082c84256b8a851ec4f3e7abc821975dbd3758ec0ba8398b72ce6ae986a1bae13b30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "index": 5,
+   "saved": true,
+   "path": "articles/aoo8fwp8qh1z/images/05_1ed6a2cb9656.webp",
+   "mime_type": "image/webp",
+   "size_bytes": 393866,
+   "sha256": "3688f3c95fad8629bac1d912383e4168360bcf2f6f5a33363bf89227b0bb1330"
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/aoo8fwp8qh1z/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "aoo8fwp8qh1z",
+ "article_id": "aoo8fwp8qh1z",
+ "source_url": "https://www.daangn.com/kr/buy-sell/aoo8fwp8qh1z/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/aoo8fwp8qh1z/?share=true",
+ "input_locations": [
+  "조민서!C82"
+ ],
+ "collected_at": "2026-10-06T16:36:25+09:00",
+ "http_status": 200,
+ "photo_reviewed_indices": [],
+ "photo_overview_indices": [],
+ "reaudit_20261011": {
+  "at": "2026-10-11T13:39:37+09:00",
+  "automatic_text_scan": true,
+  "manual_text_focus": false,
+  "ocr_count": 5,
+  "detail_photo_indices": [],
+  "overview_photo_indices": [],
+  "photo_observations": []
+ }
+}

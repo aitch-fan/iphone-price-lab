@@ -1,0 +1,123 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 770000,
+  "capacity": 256,
+  "battery": 88,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": 735,
+  "color": "white",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "770000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256G"
+  },
+  "battery": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치88% / 사이클 수735",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 2,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1287711261\\images\\02.webp",
+   "sha256": "f93a0abee116fee0e7c1c117a92d33f3d8557aaf1675de36ec8db95f1b97d5f1"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "박스 가지고있고 정상적으로 잘쓰다가 폰 바꾸고 판매합니다"
+  },
+  "third_party_repair": {
+   "source": "description",
+   "quote": "수리x"
+  },
+  "battery_replaced": {
+   "source": "description",
+   "quote": "수리x"
+  },
+  "display_replaced": {
+   "source": "description",
+   "quote": "수리x"
+  },
+  "camera_replaced": {
+   "source": "description",
+   "quote": "수리x"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "애플 아이폰 16 프로 화이트 256G; 애플 아이폰 16 프로 화이트 256팝니다"
+  },
+  "battery_cycles": {
+   "source": "manual_photo_review_20261109",
+   "quote": "성능 최대치88% / 사이클 수735",
+   "note": "해당 글 자체 사진의 표시값. 사진 촬영일과 수집일의 실측 일치는 미확인.",
+   "photo_index": 2,
+   "photo_path": "final_project\\02_intake\\user_urls_20261109\\pages\\1287711261\\images\\02.webp",
+   "sha256": "f93a0abee116fee0e7c1c117a92d33f3d8557aaf1675de36ec8db95f1b97d5f1"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "functional_defect: 미확인"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+all_photo_overview+selected_original_size_review",
+ "review_metadata": {
+  "review_date_kst": "2026-11-09",
+  "text_reviewed": true,
+  "photos_reviewed_indices": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "photos_all_overviewed": true,
+  "photo_scope": "All150 new photos overviewed; selected originals reopened for evidence. Not exhaustive physical function, fine-scratch or serial verification.",
+  "condition_notes": "정상적으로 사용했다는 포괄 진술은 보존하되 모든 기능 정상0으로 확대하지 않음. 외관 문제x는 포괄적 진술로 보존. 명시 무기스가 아니어서 모든 외관 등급을0으로 만들지 않음. 케이스·필름 사용은 구성품 제공과 구분.",
+  "training_hold_reason": null
+ }
+}

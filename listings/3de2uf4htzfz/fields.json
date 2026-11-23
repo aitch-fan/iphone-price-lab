@@ -1,0 +1,129 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 800000,
+  "capacity": 256,
+  "battery": 88,
+  "front_damage": 1,
+  "back_damage": null,
+  "side_damage": null,
+  "box": null,
+  "third_party_repair": 0,
+  "note": "",
+  "battery_cycles": null,
+  "color": "natural",
+  "battery_replaced": 0,
+  "display_replaced": 0,
+  "camera_replaced": 0,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": 0,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null,
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 pro"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "800000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 효율은 88%"
+  },
+  "functional_defect": {
+   "source": "description",
+   "quote": "수리내역 없고 정상작동하며, 휴대폰 교체하러 대리점가서 알았을 정도로 액정에 약간의 잔기스 정도 있고 파손은 없습니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 pro 256GB 내추럴티타늄 256GB; 내추럴 티타늄 색상 판매합니다"
+  },
+  "third_party_repair": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리내역 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "battery_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리내역 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "display_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리내역 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "camera_replaced": {
+   "source": "manual_text_review_20261107",
+   "quote": "수리내역 없고",
+   "note": "판매자 수리/교체 없음 진술; 실물 검증과 구분"
+  },
+  "front_damage": {
+   "source": "manual_text_review_20261107",
+   "quote": "액정에 약간의 잔기스",
+   "note": ""
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "front_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules+full_text_review+selected_photo_review + independent_second_pass",
+ "review_metadata": {
+  "text_reviewed": true,
+  "condition_notes": "",
+  "training_hold_reason": null,
+  "photos_reviewed_indices": [
+   1,
+   2
+  ],
+  "photos_all_visually_reviewed": true,
+  "review_completed_date_kst": "2026-11-08",
+  "historical_rule_review_reasons": [
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인",
+   "front_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+  ],
+  "second_pass_date_kst": "2026-11-08",
+  "first_pass_photos_reviewed_indices": [],
+  "photo_review_scope": "All stored images visually overviewed in contact sheets; selected evidence reopened at original size. This is not exhaustive functional/cosmetic/serial verification.",
+  "first_pass_review_reasons": [
+   "back_damage: 미확인",
+   "side_damage: 미확인",
+   "third_party_repair: 미확인",
+   "front_damage: 부정·수리 전 상태·가정·필름 문구를 포함하여 원문 검토 필요"
+  ]
+ }
+}

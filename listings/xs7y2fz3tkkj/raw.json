@@ -1,0 +1,124 @@
+{
+ "title": "아이폰 16 프로 256GB 블랙 풀박스",
+ "price_text": "820000.0",
+ "price_source": "public_html:product.price",
+ "description": "아이폰 16 프로 블랙 색상 256GB 모델입니다.\n배터리 성능 최대치 88% \n수리이력없음\n\n직거래합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-10-23T19:47:43.679+09:00",
+ "boosted_at": "2026-10-28T14:11:26.894+09:00",
+ "favorite_count": 6,
+ "chat_count": 4,
+ "view_count": 165,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792810743228a9f063cc4f128b732f508e32e30ee86d64a3b9e535dcd850eca6e9f78f0c43920.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179316437096619809950473393a0f0421b34a433925099177c1c42322f4b01192f9535f4ce2d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792752297920ff127c48544c14c521eec466c5f5ac8cb7d00c691f29486a3da67db4446092380.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/179275229792301caa2c054bb3d22e79248a3231cb49703ab17343e7388378bc429257fa84fc30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17927522979286e524ebf96a32921d387973cf470e4250db5a894dfb435f16cdf1ee4f163e6ce0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/1792752297932a1ee7970c947b46e746773f724286c32b5ffc216c2c53a34449c17610bf6a8aa0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202610/17928107432336973e6ac527a46b8431e0305b315bc59b7aaaa22b878390748f67ca707fbb51c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792810743228a9f063cc4f128b732f508e32e30ee86d64a3b9e535dcd850eca6e9f78f0c43920.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1276408190\\images\\01.webp",
+   "sha256": "25dd0958e8a1e90111ddc39d818a439b2a6e4fd9a0a03684344e8addd78adba0",
+   "size_bytes": 77632,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179316437096619809950473393a0f0421b34a433925099177c1c42322f4b01192f9535f4ce2d0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1276408190\\images\\02.webp",
+   "sha256": "2bfb7912405542f1c725f4a35c9cd0f60f141c89f0f0e6d714d44b7dc4fe26d8",
+   "size_bytes": 89128,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792752297920ff127c48544c14c521eec466c5f5ac8cb7d00c691f29486a3da67db4446092380.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1276408190\\images\\03.webp",
+   "sha256": "438d5b853089eaf38e775477a00e57f3c487b35b34942bcd0fe2c9931a4db6ce",
+   "size_bytes": 145812,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 4,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/179275229792301caa2c054bb3d22e79248a3231cb49703ab17343e7388378bc429257fa84fc30.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/04.webp",
+   "path": "pages\\1276408190\\images\\04.webp",
+   "sha256": "ac887d9929926f2d6d45ed373c93f5df486dd81138f29107ba08805759f6f0ee",
+   "size_bytes": 178188,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 5,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17927522979286e524ebf96a32921d387973cf470e4250db5a894dfb435f16cdf1ee4f163e6ce0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/05.webp",
+   "path": "pages\\1276408190\\images\\05.webp",
+   "sha256": "06eed925ca7c5d302453a281a2a63571ebfeb6f70c7730096e4174e4b80505b7",
+   "size_bytes": 229162,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 6,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/1792752297932a1ee7970c947b46e746773f724286c32b5ffc216c2c53a34449c17610bf6a8aa0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/06.webp",
+   "path": "pages\\1276408190\\images\\06.webp",
+   "sha256": "1c9d0b8425bf42cf88de22a7d8d7611fa77120bc20c478de011666eaf4ac5c03",
+   "size_bytes": 77396,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 7,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202610/17928107432336973e6ac527a46b8431e0305b315bc59b7aaaa22b878390748f67ca707fbb51c0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/07.webp",
+   "path": "pages\\1276408190\\images\\07.webp",
+   "sha256": "005e4bd351eaf679d3ea7fad552d0463223b5a6f310432f3227414a0a41a372e",
+   "size_bytes": 83650,
+   "width": 582,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/xs7y2fz3tkkj/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "xs7y2fz3tkkj",
+ "article_id": "xs7y2fz3tkkj",
+ "source_url": "https://www.daangn.com/kr/buy-sell/xs7y2fz3tkkj/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/xs7y2fz3tkkj/",
+ "legacy_article_id": "1276408190",
+ "input_locations": [
+  "line 399"
+ ],
+ "collected_at": "2026-11-07T23:16:27+09:00",
+ "collection_batch": "post_exam_received_20261107",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-07T23:16:27+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-256gb-%EB%B8%94%EB%9E%99-%ED%92%80%EB%B0%95%EC%8A%A4-xs7y2fz3tkkj/",
+  "dbId": "1276408190",
+  "href": "https://www.daangn.com/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B0-16-%ED%94%84%EB%A1%9C-256gb-%EB%B8%94%EB%9E%99-%ED%92%80%EB%B0%95%EC%8A%A4-xs7y2fz3tkkj/"
+ },
+ "photo_download_errors": []
+}

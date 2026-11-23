@@ -1,0 +1,75 @@
+{
+ "title": "아이폰15 PRO 256 S급 팝니다",
+ "price_text": "680000.0",
+ "price_source": "public_html:product.price",
+ "description": "최근에 핸드폰 바꾸면서 기존에 사용했던 핸드폰 팝니다.\n\n상시 케이스 착용하여 기스, 파손 1도 없고\n베터리 성능 87%\n수리 이력 1도 없습니다.\n\n화면에 살짝 미세한 실기스(0.5미리?정도) 하나 있는데, 사진으로 보여드리려고 했으나 카메라로는 안보여서 직접 보셔야 할 것같아요\n\n터무니 없는 네고 답장 안합니다",
+ "listing_status": "sold",
+ "status_text": "Closed",
+ "region": "서울특별시 강서구",
+ "listed_age_text": "",
+ "posted_at": "2026-11-10T17:47:26.926+09:00",
+ "boosted_at": "2026-11-13T20:44:00.415+09:00",
+ "favorite_count": 10,
+ "chat_count": 6,
+ "view_count": 172,
+ "image_urls": [
+  "https://img.kr.gcp-karroter.net/origin/article/202611/1794300260073a50636d98b6cd8da041906ea853b44e371daa6c575a1c1534fcb6f4fd9d2fd810.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17943002600765504f86f4b5244b11f957cc2220ab6dcb951031d2e67454437c55e52b8e9d4f50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+  "https://img.kr.gcp-karroter.net/origin/article/202611/17943002630091c66ecaa5c846f0982974d7bd03fb47af393c276e50a589c1bc8f6d26598d5320.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside"
+ ],
+ "images": [
+  {
+   "index": 1,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/1794300260073a50636d98b6cd8da041906ea853b44e371daa6c575a1c1534fcb6f4fd9d2fd810.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/01.webp",
+   "path": "pages\\1289566574\\images\\01.webp",
+   "sha256": "68fd9f50c3af5350aba7e4dc7deadf279b202e43cd5736bc552de2003ef6b504",
+   "size_bytes": 149558,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 2,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17943002600765504f86f4b5244b11f957cc2220ab6dcb951031d2e67454437c55e52b8e9d4f50.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/02.webp",
+   "path": "pages\\1289566574\\images\\02.webp",
+   "sha256": "a96952cafe5a40a79e97f474de2974bb153a05357f6dea25728f24b82b780abf",
+   "size_bytes": 157722,
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "index": 3,
+   "url": "https://img.kr.gcp-karroter.net/origin/article/202611/17943002630091c66ecaa5c846f0982974d7bd03fb47af393c276e50a589c1bc8f6d26598d5320.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
+   "saved": true,
+   "local_path": "images/03.webp",
+   "path": "pages\\1289566574\\images\\03.webp",
+   "sha256": "f00f2f40b8798d3cd19ac49e7298dd75a6d2c686593965a5289bcdf9786020eb",
+   "size_bytes": 173814,
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "visible_url": "https://www.daangn.com/kr/buy-sell/hsvgg6bdm17b/",
+ "collection_method": "public_html_product_json",
+ "page_product_id": "hsvgg6bdm17b",
+ "article_id": "hsvgg6bdm17b",
+ "source_url": "https://www.daangn.com/kr/buy-sell/hsvgg6bdm17b/",
+ "original_url": "https://www.daangn.com/kr/buy-sell/hsvgg6bdm17b/",
+ "legacy_article_id": "1289566574",
+ "input_locations": [
+  "user_message_url 12"
+ ],
+ "collected_at": "2026-11-19T17:02:15+09:00",
+ "collection_batch": "user_urls_20261119",
+ "collector_source": "user_post_exam_URL_text",
+ "user_reported_sold_date": null,
+ "sold_observed_at": "2026-11-19T17:02:15+09:00",
+ "public_product_identifiers": {
+  "id": "/kr/buy-sell/%EC%95%84%EC%9D%B4%ED%8F%B015-pro-256-s%EA%B8%89-%ED%8C%9D%EB%8B%88%EB%8B%A4-hsvgg6bdm17b/",
+  "dbId": "1289566574"
+ },
+ "photo_download_errors": []
+}

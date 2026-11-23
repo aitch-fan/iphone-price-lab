@@ -1,0 +1,114 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 800000,
+  "capacity": 128,
+  "battery": 87,
+  "front_damage": 0,
+  "back_damage": 0,
+  "side_damage": 0,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀 박스",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": "필름 3장 같이",
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "800000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "128GB"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리 성능 87%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "박스와 사용하지 않은 구성품 풀 박스입니다"
+  },
+  "accessories": {
+   "source": "description",
+   "quote": "필름 3장 같이"
+  },
+  "front_damage": {
+   "source": "description",
+   "quote": "액정 스크래치 하나도 없고 전후좌우 모두 스크래치 없습니다"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰16프로 화이트 128 S급 팝니다; 아이폰 16프로 화이트 128GB 입니다"
+  },
+  "back_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전후좌우 모두 스크래치 없",
+   "note": "원문 의미에 맞게 보완. 풀박스 아님만으로 박스 포함을 확정하지 않음"
+  },
+  "side_damage": {
+   "source": "description:Codex_final_reaudit_20261012",
+   "quote": "전후좌우 모두 스크래치 없",
+   "note": "원문 의미에 맞게 보완. 풀박스 아님만으로 박스 포함을 확정하지 않음"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "third_party_repair: 미확인",
+  "원문 의미에 맞게 보완. 풀박스 아님만으로 박스 포함을 확정하지 않음"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "saved_source_reaudit_20261012",
+ "product_scope": {
+  "sale_scope": "phone_with_accessories",
+  "bundle_items": null,
+  "scope_evidence": "film_included: 새보호필름 3장 같이 드려요",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": 1
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "wsa61y6a4cmg",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

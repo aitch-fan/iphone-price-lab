@@ -1,0 +1,103 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 960000,
+  "capacity": 256,
+  "battery": 91,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": null,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "풀박스",
+  "battery_cycles": 350,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": null,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "960000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "256기가"
+  },
+  "battery": {
+   "source": "photo:7",
+   "quote": "성능 최대치 91%"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "풀박스(충전 선은 없음), 9월에 개통한지 1년 됩니다; 애플워치 se2 실버 40mm도(풀박스) 있으니 관심 있으시면 문의 주세요"
+  },
+  "battery_cycles": {
+   "source": "photo:7",
+   "quote": "사이클 수 350"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16프로 256기가 화이트; 아이폰 16 프로 화이트 색상 256GB 입니다"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "front_damage: 미확인",
+  "back_damage: 미확인",
+  "side_damage: 미확인",
+  "third_party_repair: 미확인",
+  "추가 기기 별도 가격: 표시 가격 960000원. 애플워치 함께 구매시 110만원"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v2+Codex_photo_review",
+ "product_scope": {
+  "sale_scope": "phone_with_optional_device",
+  "bundle_items": "애플워치SE2",
+  "scope_evidence": "표시 가격 960000원. 애플워치 함께 구매시 110만원",
+  "case_included": null,
+  "cable_included": 0,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "1gnxhr25h2pb",
+  "price_review_status": "usable",
+  "training_eligible": 1,
+  "training_exclusion_reason": ""
+ }
+}

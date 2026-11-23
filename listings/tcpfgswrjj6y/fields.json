@@ -1,0 +1,108 @@
+{
+ "fields": {
+  "model": "16pro",
+  "price": 930000,
+  "capacity": 512,
+  "battery": 87,
+  "front_damage": null,
+  "back_damage": null,
+  "side_damage": 1,
+  "box": 1,
+  "third_party_repair": null,
+  "note": "배터리효율 87프로고 구매박스 풀박스로 함께 드려요; 액정 카메라 멀쩡하고 밑면에 생활기스 한 두군데 있지만",
+  "battery_cycles": null,
+  "color": "white",
+  "battery_replaced": null,
+  "display_replaced": null,
+  "camera_replaced": null,
+  "battery_part_status": null,
+  "display_part_status": null,
+  "camera_part_status": null,
+  "functional_defect": null,
+  "defect_types": null,
+  "first_use_month": null,
+  "used_months": null,
+  "applecare": null,
+  "warranty_end": null,
+  "market_variant": null,
+  "carrier_unlocked": null,
+  "accessories": null,
+  "frame_material": "titanium",
+  "other_cosmetic_damage": 1,
+  "seller_condition_claim": null
+ },
+ "evidence": {
+  "model": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로"
+  },
+  "price": {
+   "source": "public_html:product.price",
+   "quote": "930000.0"
+  },
+  "capacity": {
+   "source": "title/description",
+   "quote": "512기가"
+  },
+  "battery": {
+   "source": "description",
+   "quote": "배터리효율 87프로"
+  },
+  "box": {
+   "source": "title/description",
+   "quote": "배터리효율 87프로고 구매박스 풀박스로 함께 드려요"
+  },
+  "color": {
+   "source": "title/description",
+   "quote": "아이폰 16 프로 화이트 512기가 100만원에 팔아요; 깔끔한 아이폰 16프로 화이트 색상 512GB 모델이에요"
+  },
+  "side_damage": {
+   "source": "description:Codex_text_review",
+   "quote": "액정 카메라 멀쩡하고 밑면에 생활기스 한 두군데 있지만"
+  },
+  "other_cosmetic_damage": {
+   "source": "description:Codex_reaudit_20261011",
+   "quote": "밑면에 생활기스 한 두군데 있지만"
+  },
+  "frame_material": {
+   "source": "derived:model+Apple_specs",
+   "url": "https://support.apple.com/ko-kr/121031",
+   "quote": "iPhone 16pro: 티타늄 디자인",
+   "note": "기종별 출고 사양. 실제 매물의 교체 하우징·진품 여부를 검증한 값은 아님"
+  }
+ },
+ "review_reasons": [
+  "back_damage: 미확인",
+  "third_party_repair: 미확인",
+  "제목의 100만원과 표시 가격 93만원이 달라 학습 보류. 표시 가격은 변경하지 않음",
+  "제목 가격과 표시 가격이 다름: 제목 100만원 / 수집 표시 가격 930000원",
+  "front_damage: 미확인",
+  "자료 품질: 본문 금액과 표시 가격 불일치: 확인 전 학습 보류"
+ ],
+ "needs_review": true,
+ "dataset_eligible": true,
+ "exclusion_reason": null,
+ "analysis_method": "rules_v3+Codex_text_review+Codex_reaudit_20261011",
+ "product_scope": {
+  "sale_scope": "phone",
+  "bundle_items": null,
+  "scope_evidence": "",
+  "case_included": null,
+  "cable_included": null,
+  "film_included": null
+ },
+ "quality_base": {
+  "dataset_eligible": true,
+  "exclusion_reason": null,
+  "status": "collected"
+ },
+ "quality": {
+  "duplicate_group_id": null,
+  "duplicate_role": "unique",
+  "duplicate_group_size": 1,
+  "representative_article_id": "tcpfgswrjj6y",
+  "price_review_status": "text_conflict",
+  "training_eligible": 0,
+  "training_exclusion_reason": "본문 금액과 표시 가격 불일치: 확인 전 학습 보류"
+ }
+}
